@@ -6,11 +6,14 @@ check request performs read-only probes and cannot create a subscription.
 
 import argparse
 from dataclasses import replace
-from datetime import datetime, time, timedelta
+from datetime import datetime, time, timedelta, timezone
 import json
 import os
 from pathlib import Path
 import re
+from time import perf_counter
+
+import requests
 
 from daily_encouragement import DAILY_MESSAGES
 from deploy_space_preview import PREVIEW_FLAGS, SPACE_ID
@@ -125,6 +128,65 @@ def run_private_test(settings, request, recipient="", send_authorized=False,
     ).state
 
 
+
+class PrivateTestSession(requests.Session):
+    """Record only sanitized metadata for the single private send."""
+
+    def post(self, *args, **kwargs):
+        timestamp = datetime.now(timezone.utc).isoformat(timespec="milliseconds")
+        started = perf_counter()
+        try:
+            response = super().post(*args, **kwargs)
+        except requests.RequestException as exc:
+            elapsed_ms = round((perf_counter() - started) * 1000)
+            print(
+                f"mail_api_exception timestamp_utc={timestamp} "
+                f"exception_type={type(exc).__name__} elapsed_ms={elapsed_ms}",
+                flush=True,
+            )
+            raise
+        elapsed_ms = round((perf_counter() - started) * 1000)
+        content_type = response.headers.get("Content-Type", "").split(";", 1)[0].strip().lower()
+        if content_type not in {"application/json", "application/problem+json", "text/html", "text/plain"}:
+            content_type = "other" if content_type else "missing"
+        print(
+            f"mail_api_response timestamp_utc={timestamp} status={response.status_code} "
+            f"content_type={content_type} elapsed_ms={elapsed_ms}",
+            flush=True,
+        )
+        return response
+
+
+def run_private_transport_test(settings, request, recipient, send_authorized,
+                               event_name, run_attempt, branch_ref, now=None):
+    """Test only the configured private inbox without using subscriber storage."""
+    if (
+        not send_authorized or event_name != "push" or run_attempt != "1"
+        or branch_ref != "refs/heads/feat/daily-encouragement-preview"
+        or not settings.ready or settings.signups_enabled or settings.delivery_enabled
+    ):
+        raise SubscriptionError("Private transport test requires a fresh authorized test-branch push.")
+    now = now or utc_now()
+    try:
+        requested_at = datetime.fromisoformat(request["requested_at"])
+        request_id = request["request_id"]
+        fresh = timedelta(0) <= now - requested_at <= timedelta(minutes=30)
+        if not fresh or not re.fullmatch(r"private-[a-z0-9-]{1,56}", request_id):
+            raise ValueError
+    except (KeyError, OverflowError, TypeError, ValueError):
+        raise SubscriptionError("Private transport test request is invalid or expired.") from None
+    recipient = normalize_email(recipient)
+    with PrivateTestSession() as session:
+        mailer = HostingerMailer(settings.api_token, settings.mailbox_address, session=session)
+        mailer.verify_mailbox()
+        message = "This is a one-time private delivery test for Daily Encouragement."
+        result = mailer.send(
+            recipient, f"Daily Encouragement delivery check ({request_id})",
+            message, f"<p>{message}</p>",
+        )
+    return result.state
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--request", default="email_test_request.json")
@@ -134,6 +196,15 @@ def main():
         from huggingface_hub import HfApi
 
         settings = EmailSettings.from_env()
+        request = json.loads(Path(args.request).read_text(encoding="utf-8"))
+        if request.get("operation") == "transport":
+            result = run_private_transport_test(
+                settings, request, os.environ.get("EMAIL_TEST_RECIPIENT", ""), args.send,
+                os.environ.get("GITHUB_EVENT_NAME"), os.environ.get("GITHUB_RUN_ATTEMPT"),
+                os.environ.get("GITHUB_REF"),
+            )
+            print("Private test outcome: " + result)
+            return 0 if result == "sent" else 1
         token = os.environ.get("HF_TOKEN", "")
         checks = check_configuration(settings, HfApi(token=token) if token else None)
         for label, passed in checks.items():
@@ -141,7 +212,6 @@ def main():
         if not all(checks.values()):
             print("Preflight stopped. No email sent; no subscriber records changed.")
             return 1
-        request = json.loads(Path(args.request).read_text(encoding="utf-8"))
         result = run_private_test(
             settings, request, os.environ.get("EMAIL_TEST_RECIPIENT", ""), args.send,
         )
