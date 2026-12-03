@@ -177,8 +177,8 @@ def run_private_transport_test(settings, request, recipient, send_authorized,
             raise ValueError
     except (KeyError, OverflowError, TypeError, ValueError):
         raise SubscriptionError("Private transport test request is invalid or expired.") from None
-    recipient = normalize_email(recipient)
-    if request.get("operation") == "catchup":
+    operation = request.get("operation")
+    if operation in {"catchup", "subscriber_catchup"}:
         today = now.astimezone(ZoneInfo("America/Denver")).date().isoformat()
         matches = [
             message for message in DAILY_MESSAGES
@@ -195,6 +195,30 @@ def run_private_transport_test(settings, request, recipient, send_authorized,
         subject = f"Daily Encouragement delivery check ({request_id})"
         body = "This is a one-time private delivery test for Daily Encouragement."
         html_body = f"<p>{body}</p>"
+    if operation == "subscriber_catchup":
+        from supabase_email_store import SupabaseSubscriptionStore
+
+        rows = SupabaseSubscriptionStore(settings).active_subscribers()
+        destinations = {normalize_email(row["email"]) for row in rows}
+        if not destinations or len(destinations) != len(rows) or len(rows) != request.get("expected_active_count"):
+            raise SubscriptionError("Subscriber count changed or a duplicate destination exists.")
+        messages = [
+            (normalize_email(row["email"]), subject, *render_email(settings, row, approved, now)[1:])
+            for row in rows
+        ]
+        counts = {"sent": 0, "unknown": 0, "rejected": 0, "deferred": 0}
+        with PrivateTestSession() as session:
+            mailer = HostingerMailer(settings.api_token, settings.mailbox_address, session=session)
+            mailer.verify_mailbox()
+            for destination, title, plain, rich in messages:
+                try:
+                    state = mailer.send(destination, title, plain, rich).state
+                except Exception:
+                    state = "unknown"
+                counts[state if state in counts else "unknown"] += 1
+        print("Subscriber catch-up counts: " + json.dumps(counts, sort_keys=True), flush=True)
+        return "sent" if counts["sent"] == len(messages) else "unknown"
+    recipient = normalize_email(recipient)
     with PrivateTestSession() as session:
         mailer = HostingerMailer(settings.api_token, settings.mailbox_address, session=session)
         mailer.verify_mailbox()
@@ -212,7 +236,7 @@ def main():
 
         settings = EmailSettings.from_env()
         request = json.loads(Path(args.request).read_text(encoding="utf-8"))
-        if request.get("operation") in {"transport", "catchup"}:
+        if request.get("operation") in {"transport", "catchup", "subscriber_catchup"}:
             # Isolate this test locally. Do not change the live Space or repository settings.
             test_settings = replace(settings, signups_enabled=False, delivery_enabled=False)
             result = run_private_transport_test(
