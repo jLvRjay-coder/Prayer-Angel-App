@@ -1,5 +1,6 @@
 {
-  "operation": "transport",
-  "requested_at": "2026-12-03T18:42:38.659Z",
-  "request_id": "private-20261203t184238659z"
+  "operation": "catchup",
+  "message_id": "daily-hope-when-the-fields-are-empty",
+  "requested_at": "2026-12-03T18:47:01.405Z",
+  "request_id": "private-catchup-20261203t184701405z"
 }
