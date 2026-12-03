@@ -1,6 +1,7 @@
 {
-  "operation": "catchup",
+  "operation": "subscriber_catchup",
   "message_id": "daily-hope-when-the-fields-are-empty",
-  "requested_at": "2026-12-03T18:47:01.405Z",
-  "request_id": "private-catchup-20261203t184701405z"
+  "requested_at": "2026-12-03T18:54:41.992Z",
+  "request_id": "private-list-20261203t185441992z",
+  "expected_active_count": 2
 }
