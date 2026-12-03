@@ -198,8 +198,10 @@ def main():
         settings = EmailSettings.from_env()
         request = json.loads(Path(args.request).read_text(encoding="utf-8"))
         if request.get("operation") == "transport":
+            # Isolate this test locally. Do not change the live Space or repository settings.
+            test_settings = replace(settings, signups_enabled=False, delivery_enabled=False)
             result = run_private_transport_test(
-                settings, request, os.environ.get("EMAIL_TEST_RECIPIENT", ""), args.send,
+                test_settings, request, os.environ.get("EMAIL_TEST_RECIPIENT", ""), args.send,
                 os.environ.get("GITHUB_EVENT_NAME"), os.environ.get("GITHUB_RUN_ATTEMPT"),
                 os.environ.get("GITHUB_REF"),
             )
