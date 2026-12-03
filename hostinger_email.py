@@ -1,10 +1,21 @@
 """Hostinger Mail API transport. No inbox access and no automatic POST retries."""
 
+import logging
+import time
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 import requests
+
+
+logger = logging.getLogger("daily_encouragement.mail_api")
+if not logger.handlers:
+    handler = logging.StreamHandler()
+    handler.setFormatter(logging.Formatter("%(asctime)s %(levelname)s %(name)s %(message)s"))
+    logger.addHandler(handler)
+logger.setLevel(logging.INFO)
+logger.propagate = False
 
 
 @dataclass(frozen=True)
@@ -72,16 +83,28 @@ class HostingerMailer:
             "to": [recipient], "displayName": "Angel Chat | Beyond the Message",
             "subject": subject, "text": text, "html": html,
         }
+        started = time.perf_counter()
         try:
             response = self.session.post(
                 f"{self.API_URL}/mailboxes/{self.mailbox_id}/send",
                 headers=self._headers(), json=payload,
                 timeout=(5, 20), allow_redirects=False,
             )
-        except requests.RequestException:
+        except requests.RequestException as exc:
+            logger.warning(
+                "mail_api_exception exception_type=%s elapsed_ms=%s",
+                type(exc).__name__, round((time.perf_counter() - started) * 1000),
+            )
             # The provider might have accepted the message before a timeout.
             # Do not retry an ambiguous send without provider-side reconciliation.
             return SendResult("unknown")
+        content_type = response.headers.get("Content-Type", "").split(";", 1)[0].strip().lower()
+        if content_type not in {"text/html", "application/json", "application/problem+json", "text/plain"}:
+            content_type = "other" if content_type else "missing"
+        logger.info(
+            "mail_api_response status=%s content_type=%s elapsed_ms=%s",
+            response.status_code, content_type, round((time.perf_counter() - started) * 1000),
+        )
         if response.status_code == 204:
             return SendResult("sent")
         if response.status_code == 429:
