@@ -15,7 +15,9 @@ from time import perf_counter
 
 import requests
 
-from daily_encouragement import DAILY_MESSAGES
+from zoneinfo import ZoneInfo
+
+from daily_encouragement import DAILY_MESSAGES, email_preview, email_preview_html
 from deploy_space_preview import PREVIEW_FLAGS, SPACE_ID
 from email_connection_check import check_connections
 from email_subscription import (
@@ -176,14 +178,27 @@ def run_private_transport_test(settings, request, recipient, send_authorized,
     except (KeyError, OverflowError, TypeError, ValueError):
         raise SubscriptionError("Private transport test request is invalid or expired.") from None
     recipient = normalize_email(recipient)
+    if request.get("operation") == "catchup":
+        today = now.astimezone(ZoneInfo("America/Denver")).date().isoformat()
+        matches = [
+            message for message in DAILY_MESSAGES
+            if message["date"] == today and message["id"] == request.get("message_id")
+            and message.get("approved_for_delivery") is True
+        ]
+        if len(matches) != 1:
+            raise SubscriptionError("Private catch-up requires one approved message for today.")
+        approved = matches[0]
+        subject = f"Daily Encouragement — {approved['title']} (catch-up)"
+        body = email_preview(approved)
+        html_body = email_preview_html(approved)
+    else:
+        subject = f"Daily Encouragement delivery check ({request_id})"
+        body = "This is a one-time private delivery test for Daily Encouragement."
+        html_body = f"<p>{body}</p>"
     with PrivateTestSession() as session:
         mailer = HostingerMailer(settings.api_token, settings.mailbox_address, session=session)
         mailer.verify_mailbox()
-        message = "This is a one-time private delivery test for Daily Encouragement."
-        result = mailer.send(
-            recipient, f"Daily Encouragement delivery check ({request_id})",
-            message, f"<p>{message}</p>",
-        )
+        result = mailer.send(recipient, subject, body, html_body)
     return result.state
 
 
@@ -197,7 +212,7 @@ def main():
 
         settings = EmailSettings.from_env()
         request = json.loads(Path(args.request).read_text(encoding="utf-8"))
-        if request.get("operation") == "transport":
+        if request.get("operation") in {"transport", "catchup"}:
             # Isolate this test locally. Do not change the live Space or repository settings.
             test_settings = replace(settings, signups_enabled=False, delivery_enabled=False)
             result = run_private_transport_test(
@@ -205,7 +220,7 @@ def main():
                 os.environ.get("GITHUB_EVENT_NAME"), os.environ.get("GITHUB_RUN_ATTEMPT"),
                 os.environ.get("GITHUB_REF"),
             )
-            print("Private test outcome: " + result)
+            print("Private mail outcome: " + result)
             return 0 if result == "sent" else 1
         token = os.environ.get("HF_TOKEN", "")
         checks = check_configuration(settings, HfApi(token=token) if token else None)
