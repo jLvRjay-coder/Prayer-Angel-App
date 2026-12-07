@@ -1,7 +1,7 @@
-"""Render source-linked LDS Case Files 002–006 PDFs from canonical Markdown.
+"""Render source-linked LDS Case Files 002–007 PDFs from canonical Markdown.
 
 Review/build dependency: reportlab. The live app only reads the checked-in PDF.
-The historical narratives remain owned by belief_case_002.md through belief_case_006.md.
+The historical narratives remain owned by belief_case_002.md through belief_case_007.md.
 """
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ from reportlab.platypus import (
 
 ROOT = Path(__file__).resolve().parents[1]
 CASE_ID = "002"
-TITLES = {"002": "The Book of Mormon Translation", "003": "The Book of Abraham", "004": "Becoming Like God", "005": "The Book of Mormon and DNA", "006": "Priesthood Temples and Women"}
+TITLES = {"002": "The Book of Mormon Translation", "003": "The Book of Abraham", "004": "Becoming Like God", "005": "The Book of Mormon and DNA", "006": "Priesthood Temples and Women", "007": "Mother in Heaven"}
 SOURCE = ROOT / "belief_case_002.md"
 OUTPUT = ROOT / "belief_case_002.pdf"
 

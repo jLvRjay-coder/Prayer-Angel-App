@@ -208,9 +208,108 @@ The central authority question remains. A publication history can show how a tea
 
 From this project's evangelical and Trinitarian perspective, the biblical passages reviewed support the one Creator, the dignity of women and men, and adoption and eternal life through Christ. They do not establish the additional heavenly parent framework. That is a theological judgment grounded in the stated reading of Scripture, distinguished from the historical finding about what early and later Latter-day Saints taught.
 
+## Biblical Verdict
+
+**What does this teaching claim?** Official Latter-day Saint teaching affirms that human beings are spirit children of heavenly parents, including a Heavenly Mother. Early LDS poetry publicly expressed this belief in 1845; later recollections attribute teaching about it to Joseph Smith, and subsequent Church declarations affirm it. The Church acknowledges that no formal revelation to Smith on this doctrine is recorded, while later leaders describe the teaching as revealed. Current instruction directs prayer to Heavenly Father in Jesus Christ's name, not to Heavenly Mother. These are distinct historical and doctrinal claims, and the surviving documents do not independently establish the existence of the divine being described. [2-10]
+
+**What does the New Testament teach?** Acts 17:24–29 describes the one Creator who gives life to all and calls human beings his offspring. John 1:12–13 and Romans 8:14–17 describe receiving Christ, becoming God's children, and adoption through the Spirit. First Corinthians 8:4–6 speaks of one God the Father and one Lord Jesus Christ, through whom all things exist. Ephesians 2:18 describes access to the Father through Christ in one Spirit. The Bible also affirms the equal dignity of female and male humanity in God's image and uses maternal imagery for God's care. These texts must be read in context rather than reduced to slogans about divine family. [12-16, 19]
+
+**Where is the fundamental contradiction?** The issue is **not** whether Scripture values mothers, portrays God's care in maternal terms, or calls human beings God's offspring. It does. The divergence occurs when these passages are taken to establish a **distinct divine Mother**, a heavenly parental couple, and literal premortal spirit parentage within a broader account of divine identity. Beyond the Message, writing from an evangelical and Trinitarian Christian perspective, confesses one eternal Creator—Father, Son, and Holy Spirit—and does not find the added divine-spouse framework authorized by the apostolic witness. The lack of a recorded formal revelation is a historical limitation, **not** proof that Smith knowingly fabricated the teaching. Nor does the mere absence of a later doctrinal label from one verse settle the question without interpreting the texts. [2-5, 12-17]
+
+**Why does this matter for knowing Christ and salvation?** How we understand God's identity shapes what we believe about creation, belonging, prayer, and eternal life. The New Testament does not make access to God depend on recovering an unrecorded divine family history. It directs believers to the Father through Jesus Christ by the Spirit, and locates eternal life in the Son. A person's worth—including the full dignity of women—is grounded in being made in God's image, and Christian adoption and inheritance are received in Christ. Latter-day Saints also affirm Jesus and his Atonement; the disagreement is whether an additional revealed heavenly-parent doctrine belongs to the Christian account of God and salvation. [7-10, 12, 16, 19]
+
+**What should the reader investigate next?** Compare the dated 1845 Phelps and Snow publications with the later account published by Susa Young Gates, keeping the reported event date separate from the publication date. Then compare the Church's *Mother in Heaven* essay, its prayer guidance, and the 1909 and 1995 declarations. The three guided comparisons below place Genesis 1:27, Isaiah 66:13, Acts 17:24–29, John 1:12–13, Romans 8:15–17, 1 Corinthians 8:6, and Ephesians 2:18 in view. Ask what each text explicitly says, what an interpretation infers, and what a later claimed revelation adds. [2-19]
+
+**An invitation to examine Christ.** If you are a Latter-day Saint, we invite you to describe what Heavenly Mother means to you and which sources you find most persuasive. We will not dismiss a belief because it is personally meaningful, or treat its meaning as proof that it is true. We invite you to look with us at the New Testament's testimony about the Father, Jesus Christ, the Holy Spirit, and the life given in the Son. Our conviction is clear; our invitation is offered with respect, without claiming to know your heart.
+
 ## Read compare and discuss
 
-Read the early Phelps reference and Snow's poem alongside the 1911 account attributed to Zina. Put the reported event date and the document date in different columns. Then compare the 1909 statement, the Family proclamation, and Renlund's 2022 explanation. For the biblical assessment, read Genesis 1:26-27, Acts 17:24-29, Romans 8:14-17, and the full context of 1 Corinthians 11:11-12.
+The central readings appear below so you can follow the argument **without leaving this study**. Scripture quotations are from the **King James Version (KJV)** with verse numbers. **LDS sources, poems, and later recollections are clearly labeled plain-language summaries, not verbatim quotations.** Original-source links remain available below for optional verification. We distinguish what the historical documents record, how Latter-day Saints understand them, and our Christian theological assessment.
+
+### Comparison 01 — Do God's image and maternal care establish a distinct Heavenly Mother?
+
+**What the LDS sources say — early teaching and official affirmation (plain-language summary).** William W. Phelps referred to a heavenly Mother in a January 1845 publication, and Eliza R. Snow's later 1845 poem expressed a hoped-for return to divine parents. These are early published expressions, not transcripts of a formal revelation by Joseph Smith. LDS teaching today affirms heavenly parents and understands both women and men as spirit children with divine potential. The Church also acknowledges the absence of a recorded formal Smith revelation on this doctrine. [2-7, 10]
+
+**Genesis 1:27 (KJV), complete verse.** [12]
+
+> 1:27 — So God created man in his own image, in the image of God created he him; male and female created he them.
+
+**Isaiah 66:13 (KJV), complete verse.** [14]
+
+> 66:13 — As one whom his mother comforteth, so will I comfort you; and ye shall be comforted in Jerusalem.
+
+**1 Corinthians 8:6 (KJV), complete verse.** [13]
+
+> 8:6 — But to us there is but one God, the Father, of whom are all things, and we in him; and one Lord Jesus Christ, by whom are all things, and we by him.
+
+**Understand the context.** Genesis affirms that male and female humans alike are made in God's image. Isaiah uses a mother's comfort as a comparison for the LORD's care in a passage also rich with maternal Jerusalem imagery. Paul speaks about the one God and the Lord Jesus Christ amid a discussion of idols and the uniqueness of divine identity. None of these passages explicitly identifies the Father's divine spouse, though the passages supply important themes that Latter-day Saints seek to interpret within their fuller theological framework.
+
+**Examine the difference.** A statement that both women and men reflect God's image does not, by itself, entail a male-and-female pair of divine parents. A maternal simile communicates genuine care without necessarily naming a second divine person. The LDS claim rests on an additional account of revelation and literal premortal parentage; that account must be argued for, not assumed from the biblical images alone.
+
+**The biblical connection.** The Christian reading affirms the full dignity of women and men and God's motherlike comfort while confessing the one Creator revealed through Jesus Christ. Recognizing maternal language does not require adopting an additional divine-parent doctrine.
+
+**A question to consider.** Which part of these verses explicitly describes God's character and humanity's dignity, and what additional premise would be needed to identify a Heavenly Mother as a distinct divine being?
+
+### Comparison 02 — What does it mean that we are God's offspring and children?
+
+**What the LDS sources teach — premortal spirit parentage (plain-language summary).** The 1909 First Presidency statement, the 1995 Family proclamation, and *Gospel Principles* describe human beings as children of heavenly parents, including a premortal identity. Later recollections concerning Joseph Smith are offered in support of the doctrine's early origin, although their publication dates are substantially later than the conversations they report. LDS instruction also ties human destiny to Jesus Christ's Atonement. [5-7, 10]
+
+**Acts 17:24–25 (KJV), complete verses.** [15]
+
+> 17:24 — God that made the world and all things therein, seeing that he is Lord of heaven and earth, dwelleth not in temples made with hands;
+> 17:25 — Neither is worshipped with men's hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things;
+
+**Acts 17:28–29 (KJV), complete verses.** [15]
+
+> 17:28 — For in him we live, and move, and have our being; as certain also of your own poets have said, For we are also his offspring.
+> 17:29 — Forasmuch then as we are the offspring of God, we ought not to think that the Godhead is like unto gold, or silver, or stone, graven by art and man's device.
+
+**John 1:12–13 (KJV), complete verses.** [16]
+
+> 1:12 — But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name:
+> 1:13 — Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.
+
+**Romans 8:15–17 (KJV), complete verses.** [16]
+
+> 8:15 — For ye have not received the spirit of bondage again to fear; but ye have received the Spirit of adoption, whereby we cry, Abba, Father.
+> 8:16 — The Spirit itself beareth witness with our spirit, that we are the children of God:
+> 8:17 — And if children, then heirs; heirs of God, and joint-heirs with Christ; if so be that we suffer with him, that we may be also glorified together.
+
+**Understand the context.** Paul speaks to Athenians about the Maker who gives all people life and uses familiar offspring language to argue against treating God as a manufactured object. John describes those who receive Christ being born of God. Romans speaks of adoption and inheritance through the Spirit. These are not identical uses of the word *children*. The LDS account of literal premortal spirit birth is a separate proposition, which these excerpts do not explicitly describe.
+
+**Examine the difference.** The fact that Scripture calls humans God's offspring must not be erased. But offspring in Acts 17 cannot automatically be expanded into a narrative about two divine parents. Similarly, Christian adoption through Christ does not answer every question an LDS reader raises about premortal existence; the full claim must be compared with its sources.
+
+**The biblical connection.** The Christian reading locates humanity's existence in the Creator and saving sonship in receiving Jesus Christ. God grants believers adoption and inheritance through the Spirit, without requiring the additional account of heavenly spirit parentage.
+
+**A question to consider.** How would you distinguish being dependent on God as Creator, being called his offspring, and being adopted as his child through Christ—and which of those statements establishes a premortal divine mother?
+
+### Comparison 03 — Who receives our prayers, and where does eternal life come from?
+
+**What the LDS sources teach — revelation and prayer (plain-language summary).** Official teaching affirms Heavenly Mother while providing relatively few details. Gordon B. Hinckley's 1991 address and Dale G. Renlund's 2022 address direct prayer to Heavenly Father in the name of Jesus Christ, not to Heavenly Mother. The LDS position is therefore **not** that members are instructed to worship or pray to a goddess. Current teaching associates eternal destiny with heavenly parentage and emphasizes Christ's Atonement; the doctrine's revelatory origin remains a separate claim to evaluate. [2, 7-10]
+
+**Matthew 6:9 (KJV), complete verse.** [19]
+
+> 6:9 — After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name.
+
+**Ephesians 2:18 (KJV), complete verse.** [19]
+
+> 2:18 — For through him we both have access by one Spirit unto the Father.
+
+**1 John 5:11–12 (KJV), complete verses.** [19]
+
+> 5:11 — And this is the record, that God hath given to us eternal life, and this life is in his Son.
+> 5:12 — He that hath the Son hath life; and he that hath not the Son of God hath not life.
+
+**Understand the context.** Jesus teaches his disciples to address the Father. Ephesians explains the common access to the Father made possible through Christ and the Spirit. First John identifies eternal life with the Son. The New Testament also records Stephen calling upon Jesus in Acts 7:59, so Christian prayer practice should not be oversimplified into a ban on every direct address to Christ.
+
+**Examine the difference.** The fact that LDS practice directs prayer to the Father is an important point of accuracy, but prayer instructions alone cannot establish or refute the existence of a Heavenly Mother. The deeper theological question is whether the additional divine-parent account is warranted and necessary for understanding the God revealed in Christ.
+
+**The biblical connection.** Beyond the Message proclaims direct saving access to the Father through Jesus Christ in the Holy Spirit, and eternal life received in the Son. The New Testament presents that relationship positively without requiring knowledge of another divine parent.
+
+**A question to consider.** According to these passages, what gives you access to the Father and eternal life—and what further evidence would make a later teaching about heavenly parentage authoritative?
+
+**For deeper verification, if you choose.** The dated 1845 poems, later recollections, official LDS statements, and full KJV chapters remain linked in the source register. They are offered for checking and further study; the central comparisons are already included above.
+
 
 1. What can the 1845 publications establish without assuming their theology is true?
 2. What does Gates say about her source, and what remains unknown about the earlier conversation?
@@ -223,6 +322,7 @@ Read the early Phelps reference and Snow's poem alongside the 1911 account attri
 A useful opening is: "When you speak of Heavenly Mother, what does that belief mean to you, and which sources matter most to your understanding?" A follow-up is: "Could we compare the different ways these passages speak about being God's children?" Listen to the answer before explaining what you believe Christ gives to those who receive him.
 
 For a group or family study, compare a dated publication with a later family recollection about an earlier event. Discuss why both can be valuable while answering different questions. Then read Genesis 1 and Romans 8, affirming each person's dignity and distinguishing creation from adoption through Christ. Avoid using a participant's grief, marital status, or experience of motherhood as an argument against that person.
+
 
 ## Accuracy notes and further research
 
