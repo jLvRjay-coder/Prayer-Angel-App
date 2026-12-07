@@ -238,9 +238,41 @@ From the Christian perspective used here, the book's teachings also require test
 
 **What does the New Testament teach?** John 1:1–3 and Colossians 1:16 present creation through the divine Word and Son. Hebrews 1:1–4 identifies the Son's unique role in God's revelation. Galatians 3:6–16 understands the promise to Abraham as blessing through faith and fulfillment in Christ; Romans 4:1–5 explains righteousness credited through faith. Galatians 1:6–9 and 1 John 4:1–3 provide a Christian test for a later message. These are the biblical standards of this ministry, not discoveries drawn from the papyri. [21, 22]
 
+**The Scripture in context — read here (KJV).**
+
+**John 1:1, 3 (KJV), complete verses.**
+
+> 1:1 — In the beginning was the Word, and the Word was with God, and the Word was God.
+> 1:3 — All things were made by him; and without him was not any thing made that was made.
+
+**Isaiah 44:6 (KJV), complete verse.**
+
+> 44:6 — Thus saith the LORD the King of Israel, and his redeemer the LORD of hosts; I am the first, and I am the last; and beside me there is no God.
+
+**Romans 4:5 (KJV), complete verse.**
+
+> 4:5 — But to him that worketh not, but believeth on him that justifieth the ungodly, his faith is counted for righteousness.
+
+**Understand the connection.** John identifies the Word as divine and central to creation; Isaiah describes the uniqueness of the Lord; Paul connects righteousness to faith. These are theological standards, not new evidence about Egyptian writing or the contents of missing papyri. The LDS claim is summarized above; these passages supply the ministry's Christian standard, and the three guided comparisons below develop the context further.
+
 **Where is the fundamental contradiction?** The extant Egyptian evidence poses a substantial obstacle to treating the surviving material as a straightforward ancient linguistic source for the English Book of Abraham. That documentary difficulty does not by itself prove deliberate deception or show what was on any lost material. The distinct Christian doctrinal concern arises where accounts of a premortal human society, the plurality of 'the Gods' in creation, or added priesthood requirements alter the one Creator's identity or Christ's sufficiency as taught in the New Testament. Such changes cannot be accepted as authoritative within Beyond the Message's evangelical and Trinitarian Christian standard. Not every extra detail is necessarily a contradiction; each claim needs to be tested in context. [2, 4, 21, 22]
 
-**Why does this matter for knowing Christ and salvation?** The Christian gospel depends on who the Son is, the Creator's relationship to creation, and the sufficiency of Christ's saving work. The apostolic promise to Abraham comes to its fulfillment in Christ, not through an additional claimed translation that redefines the authority through which sinners are reconciled to God. We proclaim salvation in Jesus Christ alone, by grace through faith; see [John 14:6](https://www.biblegateway.com/passage/?search=John+14%3A6&version=KJV), [Acts 4:12](https://www.biblegateway.com/passage/?search=Acts+4%3A12&version=KJV), and [Ephesians 2:8–10](https://www.biblegateway.com/passage/?search=Ephesians+2%3A8-10&version=KJV).
+**Why does this matter for knowing Christ and salvation?** The Christian gospel depends on who the Son is, the Creator's relationship to creation, and the sufficiency of Christ's saving work. The apostolic promise to Abraham comes to its fulfillment in Christ, not through an additional claimed translation that redefines the authority through which sinners are reconciled to God. We proclaim salvation in Jesus Christ alone, by grace through faith. Here are the central passages in full:
+
+**John 14:6 (KJV), complete verse.**
+
+> 14:6 — Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.
+
+**Acts 4:12 (KJV), complete verse.**
+
+> 4:12 — Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.
+
+**Ephesians 2:8–9 (KJV), complete verses.**
+
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+> 2:9 — Not of works, lest any man should boast.
+
+**The biblical connection.** These verses locate salvation in Christ and God's gracious gift, not in a disputed Egyptian artifact or later claimed priesthood authority.
 
 **What should the reader investigate next?** Examine the Church's own descriptions of the surviving papyri and of the missing-papyrus and catalyst explanations. Compare Abraham 3–4 with Genesis 1, Isaiah 44:6, John 1:1–3, and Colossians 1:16, and Abraham 2 with Galatians 3 and Romans 4. Ask which claims the surviving artifacts can actually support, and which require a separate theological case for revelation. The paired readings below provide the central texts without requiring a detour. [2, 4, 21, 22]
 

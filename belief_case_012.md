@@ -244,6 +244,23 @@ This completes the twelve numbered LDS investigations. The next resource is the 
 
 **What does the New Testament teach?** Genesis 1:27 affirms that humanity, male and female, is made in God's image. Acts 10:34–35 records Peter's recognition that God does not show favoritism based on nationality, while Galatians 3:26–29 locates believers' status as God's children and heirs in faith in Christ. Ephesians 2:18 describes shared access to the Father through Christ by the Spirit. James 2:1 warns against partiality, and Galatians 2:11 records Paul confronting Peter's conduct. Hebrews 10:19–22 grounds confident approach to God in Jesus' blood. These passages speak in their original contexts to human dignity, Gentile inclusion, gospel fellowship, and salvation; they do not narrate nineteenth- and twentieth-century LDS temple policies or settle every dispute about church offices. [18-23]
 
+**The Scripture in context — read here (KJV).**
+
+**Galatians 3:26, 28 (KJV), complete verses.**
+
+> 3:26 — For ye are all the children of God by faith in Christ Jesus.
+> 3:28 — There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus.
+
+**Ephesians 2:18 (KJV), complete verse.**
+
+> 2:18 — For through him we both have access by one Spirit unto the Father.
+
+**1 Timothy 2:5 (KJV), complete verse.**
+
+> 2:5 — For there is one God, and one mediator between God and men, the man Christ Jesus;
+
+**Understand the connection.** Paul describes believers' status in Christ across ethnic and social lines, access to the Father, and the one mediator, Jesus. Those passages do not dictate every church-office structure, but they bear directly on whether ancestry can limit saving access or inheritance through Christ. The LDS teaching is summarized above; the guided comparisons below continue the examination without requiring readers to leave this section for the key verses.
+
 **Where is the fundamental contradiction?** The mere fact that a religious policy changed **does not prove** a revelation false; biblical history includes developments in covenant administration. The doctrinal dispute is that a restriction on Black ancestry was presented as a divine rule governing access to ordinances described as eternally consequential, while this ministry's evangelical reading finds no such ancestry barrier in the apostolic gospel. Ancient Israel's lineage-based priesthood cannot simply be mapped onto a later exclusion of people identified as having Black African ancestry. The earlier religious justifications were publicly defended by senior leaders and are now disavowed in their racial explanations. A believer must still explain how the earlier claims of divine authority are to be evaluated; simply relabeling the entire history as private speculation does not account for the evidence. [2-12, 16, 18-23]
 
 **Why does this matter for knowing Christ and salvation?** The question reaches beyond who held a Church office. Black women and men were denied temple access within a religious system that links ordinances to family and eternal blessings. Jane Manning James's own petitions demonstrate how deeply that mattered to a faithful individual. The New Testament offers believers access to the Father through Jesus Christ, the one mediator, without a racial qualification. Beyond the Message therefore rejects ancestry as a condition of receiving Christ's saving grace, while distinguishing this Christian conviction from the historical question of what each LDS leader knew or believed. Today's Latter-day Saints do not inherit personal guilt for earlier policies, and Christians must examine racism in their own institutions by the same standard. [6-8, 15, 17, 20-23]

@@ -1,4 +1,4 @@
-name: Verify LDS 002–012 Verdicts and closing guide inline-reading/PDF parity
+name: Verify self-contained LDS 002–012 Biblical Verdicts and PDF parity
 
 on:
   push:
@@ -66,6 +66,10 @@ jobs:
               md = Path(stem + ".md").read_text(encoding="utf-8")
               assert md.count("## Biblical Verdict") == 1
               assert md.count("### Comparison ") == 3
+              verdict = md.split("## Biblical Verdict", 1)[1].split("## Read compare and discuss", 1)[0]
+              assert verdict.count("\n> ") >= 3, (case, "Verdict missing direct KJV readings")
+              assert "**Understand the connection.**" in verdict, (case, "Verdict missing explanation")
+              assert "](https://www.biblegateway.com" not in verdict, (case, "Verdict has external required reading")
               with fitz.open(stem + ".pdf") as doc:
                   pages = [page.get_text() for page in doc]
                   text = " ".join(" ".join(pages).split())
@@ -76,6 +80,8 @@ jobs:
                       "Biblical Verdict",
                       "What does this teaching claim?",
                       "What does the New Testament teach?",
+                      "The Scripture in context",
+                      "Understand the connection",
                       "Where is the fundamental contradiction?",
                       "What should the reader investigate next?",
                       "Read compare and discuss",

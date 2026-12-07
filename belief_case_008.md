@@ -240,6 +240,20 @@ These conclusions do not prove every religious claim true or false. They do requ
 
 **What does the New Testament teach?** Jesus blesses peacemakers and commands love even toward enemies (Matthew 5:9, 44). Romans 12:17–21 forbids personal vengeance, while Romans 13 treats legitimate authority as accountable to doing good rather than immune from moral judgment. Hebrews 10:10–18 presents Christ's sacrificial offering as decisive; 1 John 1:7 places cleansing from sin in his blood. James 3:1, 17 sets a higher standard for teachers and calls wisdom peaceable and merciful. These are the evangelical Christian standards applied here, not a reconstruction of who signed a nineteenth-century order. [18-21]
 
+**The Scripture in context — read here (KJV).**
+
+**Matthew 5:9, 44 (KJV), complete verses.**
+
+> 5:9 — Blessed are the peacemakers: for they shall be called the children of God.
+> 5:44 — But I say unto you, Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you;
+
+**Hebrews 10:10, 14 (KJV), complete verses.**
+
+> 10:10 — By the which will we are sanctified through the offering of the body of Jesus Christ once for all.
+> 10:14 — For by one offering he hath perfected for ever them that are sanctified.
+
+**Understand the connection.** Jesus blesses peacemaking and commands love for enemies. Hebrews places cleansing in Christ's decisive sacrifice. These provide Christian moral and theological standards, not a substitute for establishing which historical actors were responsible for a particular act. The LDS teaching and historical sources are summarized above; the three guided comparisons below explore these passages and the related claims further.
+
 **Where is the fundamental contradiction?** The existence of persecution or violence by a professing Christian **does not by itself establish that the profession's gospel is false**. The direct theological contradiction arises when religious leaders suggest that shedding an offender's blood supplies a saving atonement additional to Christ's sufficient offering. This ministry rejects that proposal under Hebrews 10 and 1 John 1. Deceiving and murdering people who had been promised safety also contradicts Jesus' commands of neighbor-love and peace, regardless of the perpetrators' church membership. A further historical question concerns how leaders' words, institutional power, and individual actions interacted. The present Church's rejection of blood atonement must be acknowledged without erasing the earlier sermon. [8-11, 18-21]
 
 **Why does this matter for knowing Christ and salvation?** The gospel of Jesus Christ is not a license to sacrifice others to redeem them, or to justify killing by invoking a leader's authority. Forgiveness rests on the saving work of the crucified and risen Christ; repentance and truthful accountability are not substitutes for his sacrifice. For those harmed, their descendants, and those examining a religious movement, honesty about victims and leadership matters. Latter-day Saints are not personally guilty of ancestral crimes, and neither are other Christians exempt from examining failures within their own traditions. Our invitation is to look at the character and finished work of Christ rather than demand allegiance to a flawed leader. [16, 18-22]

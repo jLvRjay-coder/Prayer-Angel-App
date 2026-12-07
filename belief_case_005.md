@@ -189,6 +189,19 @@ From this project's evangelical and Trinitarian Christian perspective, the next 
 
 **What does the New Testament teach?** Luke 1:1–4 presents careful attention to received testimony, and 1 Corinthians 15:3–19 treats the bodily resurrection of Christ as a historical claim essential to the gospel. Acts 17:11 commends testing a message by Scripture, while 1 John 4:1 and Galatians 1:6–9 instruct believers to examine spiritual and gospel claims rather than treating a claimed messenger as self-authenticating. In the evangelical and Trinitarian reading of Beyond the Message, Christ's saving death and resurrection are central. These passages are not genetic studies and cannot be used to certify or disprove a migration. [16-18]
 
+**The Scripture in context — read here (KJV).**
+
+**Acts 17:11 (KJV), complete verse.**
+
+> 17:11 — These were more noble than those in Thessalonica, in that they received the word with all readiness of mind, and searched the scriptures daily, whether those things were so.
+
+**1 Corinthians 15:3–4 (KJV), complete verses.**
+
+> 15:3 — For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;
+> 15:4 — And that he was buried, and that he rose again the third day according to the scriptures:
+
+**Understand the connection.** Acts describes examining a message; Paul proclaims Christ's saving death and resurrection. Neither passage is a genetic test of migration. They show why Christians ask for accountable historical evidence without making a later migration claim a condition of salvation. The LDS claim is summarized above; these passages supply the ministry's Christian standard, and the three guided comparisons below develop the context further.
+
 **Where is the fundamental contradiction?** **DNA evidence alone does not establish a direct doctrinal contradiction with the New Testament.** It presents a serious historical challenge to a *broad* recent Near Eastern ancestry model and leaves a much narrower migration model unproven, not scientifically impossible. The Christian theological conflict arises **if** a claimed later scripture or spiritual confirmation is treated as authority to revise the apostolic teaching about God, Christ, or salvation. This investigation does not claim that every Book of Mormon sentence contradicts the Bible, that genetics proves Joseph Smith knowingly deceived anyone, or that a scientific difficulty proves Christianity. The historical and gospel questions must be tested separately. [2, 6-15, 17-18, 20]
 
 **Why does this matter for knowing Christ and salvation?** A claim about ancient populations matters because readers should be able to ask whether a text presented as history has independent support. Yet the decisive Christian question is still the identity and saving work of Jesus Christ. Paul proclaims that Christ died for our sins and was raised; he does not make salvation depend on affirming a later migration history or a new prophet's authority. Beyond the Message invites readers to trust Christ alone, by grace through faith, and to examine later revelations in the light of the apostolic gospel. Latter-day Saints confess Jesus as Savior; the disagreement is over the authority and content of additional revelation, not a denial that every LDS believer cares about Christ. [15-18]

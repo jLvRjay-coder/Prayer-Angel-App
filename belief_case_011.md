@@ -217,6 +217,26 @@ The appropriate conclusion is specific: the transition is historically documente
 
 **What does the New Testament teach?** First John 4:1 and Galatians 1:8 direct believers to test spiritual and gospel claims rather than treating a messenger's position as self-authenticating. Matthew 5:37 and Ephesians 4:25 require truthful speech. First Timothy 5:8 treats care for one's household as a serious duty; Acts 5:29 and Romans 13:1–2 call for serious examination of conflicts between obedience to God and civil authority. Hebrews 7:24–25 and Ephesians 2:8–10 place saving confidence in Christ's enduring priesthood and God's grace. This is Beyond the Message's evangelical Christian assessment, not a claim that these verses describe the dates of the Manifestos. [11-15]
 
+**The Scripture in context — read here (KJV).**
+
+**Matthew 5:37 (KJV), complete verse.**
+
+> 5:37 — But let your communication be, Yea, yea; Nay, nay: for whatsoever is more than these cometh of evil.
+
+**1 Timothy 5:8 (KJV), complete verse.**
+
+> 5:8 — But if any provide not for his own, and specially for those of his own house, he hath denied the faith, and is worse than an infidel.
+
+**Hebrews 7:24 (KJV), complete verse.**
+
+> 7:24 — But this man, because he continueth ever, hath an unchangeable priesthood.
+
+**Ephesians 2:8 (KJV), complete verse.**
+
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+
+**Understand the connection.** Jesus requires truthful speech, Paul requires care for dependents, and Hebrews and Ephesians direct confidence to Christ's priesthood and grace. These teachings frame the moral and theological questions but do not replace investigation of the distinct 1890 and 1904 records. The LDS teaching is summarized above; the guided comparisons below continue the examination without requiring readers to leave this section for the key verses.
+
 **Where is the fundamental contradiction?** **A change in religious instructions alone is not a logical or biblical contradiction:** the stronger LDS explanation is that the God who permitted an earlier practice could also direct its cessation. The central question is whether either claimed revelation was divinely authorized and whether public statements conveyed the actual conduct of the institution and its leaders accurately. If changing instructions are authenticated solely by the leader's assertion that God will not allow him to lead the Church astray, the authority claim becomes circular. From this ministry's reading, the gospel does not require accepting a later prophet's changing plural-marriage requirements as a condition of receiving Christ's salvation. A historical inconsistency is evidence to examine; it does not on its own prove that every participant knowingly lied. [2-3, 6-8, 11-15]
 
 **Why does this matter for knowing Christ and salvation?** The way a church explains its revelations and accounts for the actions of leaders affects whether people can trust its claims. Families also deserve moral clarity: ending new unions, stopping prohibited cohabitation, honoring obligations to existing spouses and children, and maintaining a religious sealing are distinct questions. The New Testament calls believers to truthfulness and care for dependents without allowing technical definitions to obscure significant conduct. Beyond the Message offers the hope of eternal life through Jesus Christ by grace, not through proving every successive institutional marriage instruction correct. Latter-day Saints can be sincere in trusting God through this history; examining an authority claim is not a verdict on their hearts. [2-8, 12-15]
