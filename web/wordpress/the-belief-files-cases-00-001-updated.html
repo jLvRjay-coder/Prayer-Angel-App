@@ -1,0 +1,539 @@
+<!-- wp:html -->
+<style>
+#btm-belief-files{--ink:#10283c;--gold:#9a712e;--paper:#faf8f3;background:var(--paper);color:#243747;font:16px/1.8 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;max-width:1120px;margin:24px auto;padding:36px;border:1px solid #dedfd9;border-radius:5px;box-sizing:border-box}
+#btm-belief-files *{box-sizing:border-box}
+#btm-belief-files a{color:#795615;text-underline-offset:4px;overflow-wrap:anywhere}
+#btm-belief-files a:focus-visible,#btm-belief-files summary:focus-visible{outline:3px solid #b9914f;outline-offset:5px}
+#btm-belief-files h2,#btm-belief-files h3,#btm-belief-files h4{color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.18;letter-spacing:-.025em}
+#btm-belief-files h2{font-size:34px;margin:0 0 20px}
+#btm-belief-files h3{font-size:26px;margin:0 0 17px}
+#btm-belief-files h4{font-size:22px;margin:0 0 14px}
+#btm-belief-files p{margin:0 0 18px}
+#btm-belief-files .tbf-kicker,#btm-belief-files .eyebrow,#btm-belief-files .document-label{display:block;color:var(--gold);font-size:11px;line-height:1.6;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin:0 0 15px}
+#btm-belief-files .tbf-brand{font:21px/1.3 Georgia,serif;color:var(--ink);padding-bottom:22px;border-bottom:1px solid #d4d9d8;margin-bottom:35px}
+#btm-belief-files .tbf-brand small{display:block;font:10px/1.8 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#536572;margin-top:5px}
+#btm-belief-files .tbf-hero{display:grid;grid-template-columns:1.2fr 1fr;gap:35px;align-items:center;margin-bottom:36px}
+#btm-belief-files .tbf-hero h2{font-size:49px;letter-spacing:-.05em;margin-bottom:23px}
+#btm-belief-files .tbf-hero h2 em{display:block;color:var(--gold)}
+#btm-belief-files .tbf-hero p{color:#526371}
+#btm-belief-files .tbf-actions{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
+#btm-belief-files .tbf-button{display:inline-block;padding:12px 18px;background:var(--ink);color:#fff;text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--ink);border-radius:3px}
+#btm-belief-files .tbf-button.tbf-outline{background:transparent;color:var(--ink);border-color:#b7c0c5}
+#btm-belief-files .tbf-folio{padding:35px 26px;background:var(--ink);color:#f4f0e7;outline:1px solid #b69b64;outline-offset:-10px;text-align:center}
+#btm-belief-files .tbf-folio .tbf-kicker{color:#d4b67b}
+#btm-belief-files .tbf-folio strong{display:block;font:33px/1.2 Georgia,serif;margin:25px 0}
+#btm-belief-files .tbf-folio p{color:#d4b67b;font-size:12px;letter-spacing:.1em;margin:15px 0 0}
+#btm-belief-files .tbf-divider{border-block:1px solid #d4d9d8;padding:17px 0;margin:28px 0 38px;font-size:13px;color:#526371}
+#btm-belief-files .tbf-study{margin:20px 0;background:#fff;border:1px solid #d7dddc;border-radius:3px}
+#btm-belief-files .tbf-study>summary{cursor:pointer;padding:25px 28px;color:var(--ink);font-size:16px;line-height:1.5}
+#btm-belief-files .tbf-study>summary strong{font:27px/1.25 Georgia,serif;display:inline}
+#btm-belief-files .tbf-study>summary .tbf-kicker{margin:0 0 10px}
+#btm-belief-files .tbf-study>summary small{display:block;color:#526371;font-size:13px;margin-top:13px}
+#btm-belief-files .tbf-study[open]>summary{border-bottom:1px solid #d7dddc;background:#f1f1eb}
+#btm-belief-files .tbf-article{padding:28px}
+#btm-belief-files .tbf-article .article-lead{font:21px/1.65 Georgia,serif;color:#344a59}
+#btm-belief-files .tbf-article section{border-top:1px solid #d7dddc;padding-top:30px;margin-top:30px;scroll-margin-top:25px}
+#btm-belief-files .reader-note{background:#f0f0e9;border-left:3px solid var(--gold);padding:20px 23px;margin:25px 0;font-size:14px}
+#btm-belief-files .reader-note p{margin:10px 0 0}
+#btm-belief-files .question-box{background:var(--ink);color:#faf8f3;padding:24px;margin:25px 0}
+#btm-belief-files .question-box .eyebrow{color:#d4b67b}
+#btm-belief-files .question-box p{font:23px/1.5 Georgia,serif;margin:0;color:#faf8f3}
+#btm-belief-files .comparison-item{padding:22px;background:#f8f8f4;border:1px solid #d7dddc;margin-bottom:22px}
+#btm-belief-files .comparison-item p{font-size:15px}
+#btm-belief-files .discussion-prompt{color:#785516;border-top:1px solid #d7dddc;padding-top:15px}
+#btm-belief-files .case-brief{background:#f0f0e9;border-top:2px solid var(--gold);padding:23px;font-size:14px;margin:24px 0}
+#btm-belief-files .case-brief>div+div{margin-top:20px}
+#btm-belief-files .case-brief p{margin-bottom:0}
+#btm-belief-files .tbf-account{border:1px solid #ccd6d8;margin:14px 0;background:#fff}
+#btm-belief-files .tbf-account>summary{padding:17px 20px;cursor:pointer;font:21px/1.35 Georgia,serif;color:var(--ink);background:#f0f2ec}
+#btm-belief-files .tbf-account-body{padding:23px;font-size:15px}
+#btm-belief-files .tbf-account-body p:last-child{margin-bottom:0}
+#btm-belief-files .evidence-grid>div{background:#f0f2ec;padding:22px;margin-bottom:18px}
+#btm-belief-files .explanation-list>div{border-bottom:1px solid #d7dddc;padding:20px 0}
+#btm-belief-files .explanation-list>div>span{display:block;color:var(--gold);font-size:12px;margin-bottom:10px}
+#btm-belief-files ul,#btm-belief-files ol{padding-left:24px;margin:14px 0 24px}
+#btm-belief-files li{padding-left:3px;margin-bottom:13px}
+#btm-belief-files .ref{font-size:11px;font-weight:700;text-decoration:none;white-space:nowrap}
+#btm-belief-files .source-list{font-size:14px}
+#btm-belief-files .source-list span{display:block;color:#526371;font-size:13px;line-height:1.8;margin-top:5px}
+#btm-belief-files .source-note{font-size:12px;color:#526371}
+#btm-belief-files .tbf-library,#btm-belief-files .tbf-method{margin-top:42px;padding-top:32px;border-top:1px solid #d4d9d8}
+#btm-belief-files .tbf-topic-list{list-style:none;padding:0;margin:20px 0}
+#btm-belief-files .tbf-topic-list li{padding:15px 0;border-bottom:1px solid #d7dddc;margin:0}
+#btm-belief-files .tbf-topic-list a{font-weight:600;font-size:15px}
+#btm-belief-files .tbf-topic-list small{display:block;color:#526371;font-size:12px;margin-top:4px}
+#btm-belief-files .tbf-footer{font-size:12px;border-top:1px solid #d4d9d8;padding-top:23px;margin-top:30px;color:#526371}
+@media(max-width:680px){
+#btm-belief-files{padding:23px 18px;margin:18px 0;font-size:16px}
+#btm-belief-files .tbf-hero{grid-template-columns:1fr;gap:24px}
+#btm-belief-files .tbf-hero h2{font-size:40px}
+#btm-belief-files h2{font-size:30px}
+#btm-belief-files h3{font-size:25px}
+#btm-belief-files .tbf-study>summary{padding:22px 18px}
+#btm-belief-files .tbf-study>summary strong{font-size:25px}
+#btm-belief-files .tbf-article{padding:22px 18px}
+#btm-belief-files .tbf-account-body{padding:20px 17px}
+#btm-belief-files .question-box{padding:22px}
+#btm-belief-files .comparison-item{padding:20px}
+#btm-belief-files .tbf-folio{padding:30px 24px}
+}
+</style>
+
+<section id="btm-belief-files" aria-label="The Belief Files research library">
+<div class="tbf-brand">The Belief Files<small>By Beyond the Message</small></div>
+
+<div class="tbf-hero">
+<div>
+<span class="tbf-kicker">Faith. History. Evidence.</span>
+<h2>Know the claim.<em>Examine the evidence.</em></h2>
+<p>Explore religious beliefs through Scripture, historical records, and the questions that deserve a careful answer.</p>
+<div class="tbf-actions">
+<a class="tbf-button" href="#tbf-intro">Begin the LDS collection</a>
+<a class="tbf-button tbf-outline" href="#tbf-library">Explore the topics</a>
+<a class="tbf-button tbf-outline" href="#tbf-islam">Explore Islam</a>
+</div>
+</div>
+<aside class="tbf-folio" aria-label="Featured case file">
+<span class="tbf-kicker">Collection 01 / Latter-day Saints</span>
+<strong>First Vision<br>Accounts</strong>
+<span>The record. The questions.</span>
+<p>1832 &nbsp; 1835 &nbsp; 1838 &nbsp; 1842</p>
+</aside>
+</div>
+
+<p class="tbf-divider"><strong>Our first collection: Latter-day Saints</strong><br>An introductory comparison, 12 case files, and a closing conversation guide. Primary sources you can read for yourself.</p>
+
+<h2>Read the opening studies</h2>
+<p>Tap a study title to open it. Each study includes questions and links to its sources.</p>
+
+<details class="tbf-study" id="tbf-intro">
+<summary>
+<span class="tbf-kicker">Introductory comparison</span>
+<strong>LDS &amp; biblical Christianity</strong>
+<small>God, grace, scripture, and restoration - a careful place to begin.</small>
+</summary>
+
+<div class="tbf-article">
+<p class="article-lead">The most useful starting point is to ask what familiar religious words mean. Latter-day Saints speak of Jesus, grace, scripture, and salvation. This study looks at the authority and beliefs attached to those words, using LDS sources alongside the Bible.</p>
+
+<div class="reader-note">
+<strong>Our comparison lens</strong>
+<p>Beyond the Message approaches this subject from an evangelical Protestant reading of Scripture, affirming the Trinity and salvation by grace through faith in Jesus Christ. When we use “biblical Christianity,” that is the perspective we mean. Catholic, Orthodox, and Protestant Christians share important historic beliefs while differing on other questions.</p>
+</div>
+
+<section id="tbf-lds-identity">
+<p class="eyebrow">01 / Begin with their own account</p>
+<h3>How Latter-day Saints describe their faith</h3>
+<p>The Church of Jesus Christ of Latter-day Saints identifies itself as Christian and centers its religious identity on Jesus Christ. Its official essay describes a restored church, additional scripture, and a rejection of the post–New Testament creeds. These are the Church’s own descriptions, not labels imposed by a critic. <a class="ref" href="#tbf-lds-source-1" aria-label="Source 1">[1]</a></p>
+<p>A respectful comparison can acknowledge that identity and still examine whether the doctrines agree. The question here is the content of the teaching and the basis for accepting its authority.</p>
+</section>
+
+<section id="tbf-lds-authority">
+<p class="eyebrow">02 / The question beneath the questions</p>
+<h3>What has the authority to define belief?</h3>
+<p>The LDS essay points to living prophets and a scriptural collection that includes the Bible, Book of Mormon, Doctrine and Covenants, and Pearl of Great Price. It also explains the LDS belief that priesthood authority was restored through angelic ministry to Joseph Smith. <a class="ref" href="#tbf-lds-source-1" aria-label="Source 1">[1]</a></p>
+<p>Our Protestant position treats the Bible as the final written standard for doctrine. That is a declared theological commitment, not a conclusion reached merely by counting historical documents. It also differs from Catholic and Orthodox accounts of Scripture and tradition.</p>
+<div class="question-box">
+<span class="eyebrow">A question worth asking</span>
+<p>When two claimed revelations disagree, what standard determines which one to trust?</p>
+</div>
+</section>
+
+<section id="tbf-lds-differences">
+<p class="eyebrow">03 / Define the terms</p>
+<h3>Three places to look more closely</h3>
+
+<div class="comparison-stack">
+<div class="comparison-item">
+<h4>The nature of God</h4>
+<p><strong>LDS source:</strong> Doctrine and Covenants 130:22 describes the Father and Son as having tangible bodies, and the Holy Ghost as a personage of spirit. <a class="ref" href="#tbf-lds-source-2">[2]</a></p>
+<p><strong>Our Christian position:</strong> One God eternally exists as Father, Son, and Holy Spirit. We distinguish the Son’s incarnation from the nature of God the Father. Read John 1:1–3, 14 and John 4:24 in context.</p>
+<div class="reader-note"><strong>Guided comparison 01 — Who is God?</strong>
+<p><strong>John 1:1–3 (KJV), complete verses.</strong></p><p>1:1 — In the beginning was the Word, and the Word was with God, and the Word was God.</p>
+<p>1:2 — The same was in the beginning with God.</p>
+<p>1:3 — All things were made by him; and without him was not any thing made that was made.</p>
+<p><strong>John 4:24 (KJV), complete verse.</strong></p><p>4:24 — God is a Spirit: and they that worship him must worship him in spirit and in truth.</p>
+<p><strong>Understand the context.</strong> John describes the eternal Word as divine and active in creation, and Jesus describes worship of God in spirit and truth. The statements do not directly describe Joseph Smith or prove anything about a claimed later vision.</p>
+<p><strong>The biblical connection.</strong> Beyond the Message reads these texts in the larger Trinitarian witness. The point of disagreement with LDS theology is the nature of the Father, Son, and Spirit, not whether an individual Latter-day Saint cares about Jesus.</p></div>
+<p class="discussion-prompt">Ask: What does each tradition mean by “one God”?</p>
+</div>
+
+<div class="comparison-item">
+<h4>The place of grace and obedience</h4>
+<p><strong>LDS source:</strong> Articles of Faith 1:3–4 joins Christ’s atonement with obedience to gospel laws and ordinances, and names faith, repentance, baptism, and laying on of hands. <a class="ref" href="#tbf-lds-source-3">[3]</a></p>
+<p><strong>Our Christian position:</strong> Ephesians 2:8–10 presents salvation as God’s gift through faith, followed by a life of good works. Our interpretation treats those works as the fruit of salvation, rather than its purchase price. <a class="ref" href="#tbf-lds-source-4">[4]</a></p>
+<div class="reader-note"><strong>Guided comparison 02 — What does grace give?</strong>
+<p><strong>Ephesians 2:8–10 (KJV), complete verses.</strong></p><p>2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:</p>
+<p>2:9 — Not of works, lest any man should boast.</p>
+<p>2:10 — For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.</p>
+<p><strong>Understand the context.</strong> Ephesians moves from human need to God's mercy and saving gift, then the good works of those made alive in Christ. LDS teaching also affirms Christ's grace; the traditions must explain which promised outcome they mean and how covenants and ordinances relate to it.</p>
+<p><strong>The biblical connection.</strong> Our Christian interpretation receives obedience as the fruit of God's saving gift rather than its purchase price. Avoid the inaccurate claim that LDS believers think they can save themselves without Christ.</p></div>
+<p class="discussion-prompt">Ask: Are we discussing resurrection, forgiveness, eternal life, or exaltation? Define the outcome before comparing the role of ordinances.</p>
+</div>
+
+<div class="comparison-item">
+<h4>The claim of restoration</h4>
+<p><strong>LDS source:</strong> The Church presents its authority as a restoration of Christ’s Church. <a class="ref" href="#tbf-lds-source-1">[1]</a></p>
+<p><strong>Our investigation:</strong> That claim raises historical questions about what was lost, when it was lost, and what evidence establishes its restoration. It also raises a biblical question: how should a later message be tested against the apostolic gospel?</p>
+<div class="reader-note"><strong>Guided comparison 03 — How should a claimed restoration be tested?</strong>
+<p><strong>Acts 17:11 (KJV), complete verse.</strong></p><p>17:11 — These were more noble than those in Thessalonica, in that they received the word with all readiness of mind, and searched the scriptures daily, whether those things were so.</p>
+<p><strong>Galatians 1:8 (KJV), complete verse.</strong></p><p>1:8 — But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed.</p>
+<p><strong>1 John 4:1 (KJV), complete verse.</strong></p><p>4:1 — Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.</p>
+<p><strong>Understand the context.</strong> The Bereans examined Paul's teaching, Paul warned of a different gospel, and John urged testing the spirits. None of these verses names Joseph Smith or independently establishes the historical validity of a nineteenth-century restoration claim.</p>
+<p><strong>The biblical connection.</strong> Later claims of authority can be examined both historically and against the apostolic message about Jesus. A sincere spiritual experience is not the same thing as independent evidence for every teaching attributed to it.</p></div>
+<p class="discussion-prompt">Ask: Which specific doctrine or authority is said to have disappeared, and which records support that claim?</p>
+</div>
+</div>
+</section>
+
+<section id="tbf-lds-gospel">
+<p class="eyebrow">04 / Examine Christianity’s claims too</p>
+<h3>The apostolic message deserves investigation</h3>
+<p>In 1 Corinthians 15:3–8, Paul reports Christ’s death, burial, resurrection, and appearances, naming some witnesses and describing others as groups. This is early Christian testimony to be assessed; a reference to hundreds of witnesses is not the same as possessing hundreds of independent surviving statements. <a class="ref" href="#tbf-lds-source-5">[5]</a></p>
+<p>The same questions belong in both investigations: When was the account recorded? Who is speaking? Is the witness independent? What could the witness actually observe? What alternative explanation accounts for the evidence?</p>
+<p>Our conviction that Jesus rose from the dead does not excuse careless historical claims. Likewise, a disagreement with LDS doctrine does not establish dishonesty in any individual Latter-day Saint.</p>
+</section>
+
+<section id="tbf-lds-verdict"><p class="eyebrow">Christian conclusion / Case 00</p><h3>Biblical Verdict</h3>
+<p><strong>What does this teaching claim?</strong> The Church of Jesus Christ of Latter-day Saints identifies itself as Christian and teaches an open scriptural canon, living prophets, restored priesthood authority, and ordinances and covenants with eternal significance. Its teachings about the Father, Son, and Holy Ghost include Doctrine and Covenants 130:22. These are claims about doctrine and authority, not findings about any member's sincerity. <a class="ref" href="#tbf-lds-source-1">[1]</a> <a class="ref" href="#tbf-lds-source-2">[2]</a> <a class="ref" href="#tbf-lds-source-3">[3]</a></p>
+<p><strong>What does the New Testament teach?</strong> John 1:1–3 describes the Word as divine and the agent of creation; Ephesians 2:8–10 grounds salvation in God's grace through faith, with good works following. Acts 17:11, Galatians 1:8, and 1 John 4:1 teach the examination of religious messages. The essential KJV passages are already printed in the three guided comparisons above. The interpretation here is evangelical and Trinitarian. <a class="ref" href="#tbf-lds-source-4">[4]</a></p>
+<p><strong>Where is the fundamental contradiction?</strong> The conflict is not that Latter-day Saints mention Jesus, grace, or Scripture insincerely. It concerns the nature of God, the claimed authority of additional revelation, and whether later ordinances and authority are necessary for the highest promised eternal destiny. Beyond the Message does not find those additional requirements established in the apostolic gospel. Similar religious vocabulary is not proof of identical doctrine.</p>
+<p><strong>Why does that difference matter for knowing Christ and salvation?</strong> What a person believes about God and Jesus affects what they trust for forgiveness, adoption, and life with God. Our Christian position is that salvation is God's gracious gift received through faith in Jesus Christ, with obedience as its fruit. Latter-day Saints also affirm Christ and grace; the fruitful question is how covenants, ordinances, and continuing revelation relate to his saving work.</p>
+<p><strong>What should the reader investigate next?</strong> Read the three KJV comparisons on this page and consider their context. Compare the original LDS teaching statements in the source register if you wish. Ask what each text explicitly states, what depends on interpretation, and which historical evidence supports the claim of restored authority. Cases 001–012 explore the individual questions in depth.</p>
+<div class="reader-note"><strong>An invitation to examine Christ</strong><p>If you are a Latter-day Saint, we invite you to describe your faith in your own words and examine these passages with us. Our convictions are clear, but we do not presume your motives or dismiss your devotion to Jesus. Consider whether the Savior described in the New Testament is enough to give you the grace and eternal life he promises.</p></div></section>
+
+<section id="tbf-lds-conversation">
+<p class="eyebrow">05 / Move from a label to a conversation</p>
+<h3>Questions for a thoughtful discussion</h3>
+<ol class="study-questions">
+<li>How would you describe your belief about Jesus without using only familiar religious labels?</li>
+<li>Which source has final authority when your interpretation of the Bible differs from a later revelation?</li>
+<li>What does grace accomplish, and what role do ordinances play in the particular kind of salvation you mean?</li>
+<li>What evidence would you expect for a claim that apostolic authority was lost and then restored?</li>
+<li>What discovery would cause you to reconsider your own interpretation?</li>
+</ol>
+<p>Listen long enough to describe the other person’s belief in terms they recognize. Then examine the specific claim together.</p>
+</section>
+
+<section id="tbf-lds-sources" class="source-section">
+<p class="eyebrow">Open the record</p>
+<h3>Sources and further reading</h3>
+<ol class="source-list">
+<li id="tbf-lds-source-1">
+<a href="https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/christians?lang=eng" target="_blank" rel="noopener noreferrer">Are “Mormons” Christian?</a>
+<span>Official LDS Gospel Topics Essay. Basis for the descriptions of identity, open canon, and restoration.</span>
+</li>
+<li id="tbf-lds-source-2">
+<a href="https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/130?lang=eng&amp;id=p22#p22" target="_blank" rel="noopener noreferrer">Doctrine and Covenants 130:22</a>
+<span>LDS scripture on the Father, Son, and Holy Ghost.</span>
+</li>
+<li id="tbf-lds-source-3">
+<a href="https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng" target="_blank" rel="noopener noreferrer">Articles of Faith 1:3–9</a>
+<span>LDS statement of belief on atonement, ordinances, authority, and revelation.</span>
+</li>
+<li id="tbf-lds-source-4">
+<a href="https://www.biblegateway.com/passage/?search=Ephesians+2&amp;version=KJV" target="_blank" rel="noopener noreferrer">Ephesians 2:8–10, KJV</a>
+<span>Read the chapter for Paul’s argument about grace, faith, and good works.</span>
+</li>
+<li id="tbf-lds-source-5">
+<a href="https://www.biblegateway.com/passage/?search=1+Corinthians+15&amp;version=KJV" target="_blank" rel="noopener noreferrer">1 Corinthians 15:1–19, KJV</a>
+<span>Paul’s report of resurrection testimony and its significance for Christian faith.</span>
+</li>
+<li>
+<a href="https://www.biblegateway.com/passage/?search=John+1&amp;version=KJV" target="_blank" rel="noopener noreferrer">John 1, KJV</a>
+<span>Read alongside John 4:24, Acts 17:11, and Galatians 1:6–9.</span>
+</li>
+</ol>
+<p class="source-note">Adapted from Jamie Dennis’s LDS research packet, PDF pages 67–97. Primary descriptions checked November 5, 2026. Historical description, LDS belief, and Beyond the Message’s theological interpretation are distinguished throughout.</p>
+</section>
+</div>
+</details>
+
+<details class="tbf-study" id="tbf-first-vision">
+<summary>
+<span class="tbf-kicker">Case file 001 / Historical investigation</span>
+<strong>The First Vision</strong>
+<small>Four surviving accounts, competing explanations, and the question of authority.</small>
+</summary>
+
+<div class="tbf-article">
+<p class="article-lead">Joseph Smith’s First Vision is a claim about an encounter with God. It also became a claim about religious authority. This investigation begins with the surviving accounts and asks what they establish, where they differ, and what remains a matter of interpretation.</p>
+
+<div class="case-brief">
+<div>
+<span class="eyebrow">The central claim</span>
+<p>In the account now included in LDS scripture, Smith places the experience in spring 1820 and describes two heavenly personages, a divine introduction of the Son, and an instruction to join none of the existing churches. <a class="ref" href="#tbf-fv-source-4">[4]</a></p>
+</div>
+<div>
+<span class="eyebrow">The evidence in this file</span>
+<p>Four accounts recorded from 1832 to 1842. They preserve Smith’s recollections; they are not four independent eyewitness reports of the encounter.</p>
+</div>
+</div>
+
+<section id="tbf-fv-claim">
+<p class="eyebrow">01 / Establish the question</p>
+<h3>What are we investigating?</h3>
+<p>A historian can examine the existence, dates, wording, and relationships of documents. Whether an experience was a revelation from God involves a further judgment about its cause and theological meaning.</p>
+<p>Keeping those questions distinct helps us avoid two shortcuts: treating a surviving document as proof of a supernatural event, or treating a difference between accounts as automatic proof of deliberate deception.</p>
+<p>The starting question is precise: <strong>how do the earliest surviving accounts describe the experience, and how well do the proposed explanations account for their similarities and differences?</strong></p>
+</section>
+
+<section id="tbf-fv-accounts">
+<p class="eyebrow">02 / Read the documents</p>
+<h3>One reported experience. Four surviving accounts.</h3>
+<p class="section-intro">Open each account to examine it. These are dates of recording, not four separate vision dates.</p>
+
+<details class="tbf-account">
+<summary>1832 - The earliest surviving account</summary>
+<div class="tbf-account-body">
+<p>The 1832 history emphasizes Smith’s concern for his sins and his judgment that existing denominations had departed from New Testament faith. He describes seeing “the Lord” and receiving forgiveness. The text places him in his sixteenth year; the later canonical account places him at fourteen. <a class="ref" href="#tbf-fv-source-2">[2]</a></p>
+<p><strong>Observe carefully:</strong> The Father and Son are not separately identified as two personages in this text. That is an observation about explicit wording, not proof that the author intended to deny a second being.</p>
+<a class="text-link" href="https://www.churchofjesuschrist.org/study/manual/first-vision-accounts/1832-account?lang=eng" target="_blank" rel="noopener noreferrer">Read the 1832 account ↗</a>
+</div>
+</details>
+
+<details class="tbf-account">
+<summary>1835 - Two personages and angels</summary>
+<div class="tbf-account-body">
+<p>In the November 1835 journal account, Smith seeks to learn which religious system is right. He describes difficulty praying, a pillar of fire, one personage followed by another, forgiveness, testimony concerning Jesus Christ, and many angels. He says he was about fourteen. <a class="ref" href="#tbf-fv-source-3">[3]</a></p>
+<p><strong>Observe carefully:</strong> A scribe’s record preserves the account; it does not make the scribe an eyewitness to the reported vision.</p>
+<a class="text-link" href="https://www.churchofjesuschrist.org/study/manual/first-vision-accounts/1835-account?lang=eng" target="_blank" rel="noopener noreferrer">Read the 1835 account ↗</a>
+</div>
+</details>
+
+<details class="tbf-account">
+<summary>1838 - A foundation for the restoration claim</summary>
+<div class="tbf-account-body">
+<p>Joseph Smith—History locates the experience in spring 1820. It describes two personages, identifies the Son through the other personage’s introduction, and reports a command to join none of the churches. This account gives the event a clear role in Smith’s account of the Church’s beginnings. <a class="ref" href="#tbf-fv-source-4">[4]</a></p>
+<p><strong>Observe carefully:</strong> The conventional label “1838 account” refers to its history of composition. Its publication occurred in 1842. <a class="ref" href="#tbf-fv-source-1">[1]</a></p>
+<a class="text-link" href="https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=eng&amp;id=p5-p20#p5" target="_blank" rel="noopener noreferrer">Read Joseph Smith—History 1:5–20 ↗</a>
+</div>
+</details>
+
+<details class="tbf-account">
+<summary>1842 - The Wentworth Letter</summary>
+<div class="tbf-account-body">
+<p>The March 1842 account describes religious disagreement, an appeal to James’s instruction to ask God for wisdom, and a vision of two similar personages. Smith reports being told not to follow the existing denominations and receiving a promise of a future disclosure of the gospel’s fulness. <a class="ref" href="#tbf-fv-source-5">[5]</a></p>
+<p><strong>Observe carefully:</strong> This is a concise presentation intended for readers outside the movement. Brevity and audience should be considered when comparing details.</p>
+<a class="text-link" href="https://www.churchofjesuschrist.org/study/manual/first-vision-accounts/1842-account?lang=eng" target="_blank" rel="noopener noreferrer">Read the 1842 account ↗</a>
+</div>
+</details>
+</section>
+
+<section id="tbf-fv-weigh">
+<p class="eyebrow">03 / Weigh the record</p>
+<h3>What the documents can establish</h3>
+<div class="evidence-grid">
+<div>
+<h4>Documented</h4>
+<ul>
+<li>Accounts from different years survive and can be compared.</li>
+<li>The earliest of these accounts was recorded roughly twelve years after the event as dated in the canonical narrative.</li>
+<li>The texts differ in emphasis, explicit description of the beings, stated age, and presentation of the question about churches.</li>
+</ul>
+</div>
+<div>
+<h4>Still a judgment</h4>
+<ul>
+<li>Whether a difference is an omission, clarification, memory change, or contradiction.</li>
+<li>Whether Smith’s reported experience was divinely caused.</li>
+<li>Whether a claimed encounter establishes the later doctrines or authority attributed to it.</li>
+</ul>
+</div>
+</div>
+<p>The four accounts do not supply a contemporary 1820 transcript. Nor does the existence of multiple retellings turn them into independent confirmation of the event. These are limits of this evidence set, not a finding that the event could not have occurred.</p>
+</section>
+
+<section id="tbf-fv-explanations">
+<p class="eyebrow">04 / Consider competing explanations</p>
+<h3>What could explain the differences?</h3>
+<div class="explanation-list">
+<div>
+<span>01</span>
+<div>
+<h4>A consistent experience, told selectively</h4>
+<p>The official LDS essay explains variation through differing audiences, purposes, and modes of recording. It suggests the 1832 text may focus on Christ’s role or may refer to two beings using the same title. That is a proposed harmonization to test against the wording. <a class="ref" href="#tbf-fv-source-1">[1]</a></p>
+</div>
+</div>
+<div>
+<span>02</span>
+<div>
+<h4>A recollection that developed over time</h4>
+<p>An alternative is that memory and later interpretation shaped how the experience was described. To evaluate this explanation, compare which details appear when, and whether the proposed development explains the full record rather than only one selected difference.</p>
+</div>
+</div>
+<div>
+<span>03</span>
+<div>
+<h4>A narrative constructed or embellished</h4>
+<p>Deliberate invention is a stronger allegation than observing differences. Establishing it would require an argument about intention and the documents that supports that argument. Differences alone do not demonstrate what Smith privately believed.</p>
+</div>
+</div>
+</div>
+<div class="reader-note">
+<strong>About motives</strong>
+<p>Money, power, belonging, and personal cost can be relevant investigative questions when supported by records. This file does not infer a motive from the mere existence of a later institution, benefit, or controversy.</p>
+</div>
+</section>
+
+<section id="tbf-fv-scripture">
+<p class="eyebrow">05 / Compare with Scripture</p>
+<h3>A historical question and a theological test</h3>
+<p>Our Christian position is that a claimed revelation must be tested against the apostolic gospel. Prayer for wisdom and examination of teaching belong together. Read James 1:5, 1 John 4:1, Acts 17:11, and Galatians 1:6–9 in their literary settings.</p>
+<p>John 1:1–3 identifies the Word with God and as the agent of creation. Ephesians 2:8–10 joins salvation by grace through faith with a life of good works. Those texts form part of the theological standard this project uses; a document count cannot settle their interpretation. <a class="ref" href="#tbf-fv-source-6">[6]</a></p>
+<p>Paul’s account in 1 Corinthians 15:3–8 names resurrection appearances and refers to groups of witnesses. It deserves the same questions about dating, access, dependence, and testimony. Paul’s report of a group is not hundreds of surviving independent depositions. <a class="ref" href="#tbf-fv-source-7">[7]</a></p>
+<div class="comparison-stack">
+<div class="comparison-item"><h4>Guided comparison 01 — Prayer and examination</h4><p><strong>What is under investigation.</strong> Smith described seeking wisdom through prayer; the 1838 account refers to James. The record establishes what Smith later said, not a contemporary independent confirmation of what happened. <a class="ref" href="#tbf-fv-source-4">[4]</a></p><div class="reader-note"><strong>Read the central KJV verses here</strong>
+<p><strong>James 1:5 (KJV), complete verse.</strong></p><p>1:5 — If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.</p>
+<p><strong>Acts 17:11 (KJV), complete verse.</strong></p><p>17:11 — These were more noble than those in Thessalonica, in that they received the word with all readiness of mind, and searched the scriptures daily, whether those things were so.</p>
+<p><strong>Understand the context.</strong> James invites prayer for wisdom amid trials; the Bereans test a message by Scripture. They do not promise that every later claim of vision or authority can be taken as historically verified.</p>
+<p><strong>The biblical connection.</strong> Prayer and evidence both matter. The historical question is what the surviving accounts record; the theological question is how to evaluate the message.</p></div>
+<p class="discussion-prompt">Ask: What can sincere prayer establish, and what additional evidence would establish a specific historical event?</p></div>
+<div class="comparison-item"><h4>Guided comparison 02 — Testing a claimed revelation</h4><p><strong>What is under investigation.</strong> Four retellings from 1832–1842 describe one reported vision with different emphases. The surviving documents can be compared but do not independently verify its supernatural cause. <a class="ref" href="#tbf-fv-source-1">[1]</a></p><div class="reader-note"><strong>Read the central KJV verses here</strong>
+<p><strong>1 John 4:1 (KJV), complete verse.</strong></p><p>4:1 — Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.</p>
+<p><strong>Galatians 1:8 (KJV), complete verse.</strong></p><p>1:8 — But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed.</p>
+<p><strong>Understand the context.</strong> John instructs believers to test spiritual claims and Paul warns against a different gospel. Neither writer names Joseph Smith; the texts provide a general standard for later claims of religious authority.</p>
+<p><strong>The biblical connection.</strong> Our Christian conclusion distinguishes a person's reported experience from the authority attributed to its message. Differences in records do not automatically prove conscious deception.</p></div>
+<p class="discussion-prompt">Ask: Even if a vision were sincere, what evidence would establish the authority of the teaching attributed to it?</p></div>
+<div class="comparison-item"><h4>Guided comparison 03 — Christ and the apostolic gospel</h4><p><strong>What is under investigation.</strong> The First Vision is used to support a claimed restoration. Christians should examine what the New Testament says about Jesus and salvation in its own right, not assume that problems for another tradition establish Christianity. <a class="ref" href="#tbf-fv-source-6">[6]</a> <a class="ref" href="#tbf-fv-source-7">[7]</a></p><div class="reader-note"><strong>Read the central KJV verses here</strong>
+<p><strong>John 1:1–3 (KJV), complete verses.</strong></p><p>1:1 — In the beginning was the Word, and the Word was with God, and the Word was God.</p>
+<p>1:2 — The same was in the beginning with God.</p>
+<p>1:3 — All things were made by him; and without him was not any thing made that was made.</p>
+<p><strong>Ephesians 2:8–10 (KJV), complete verses.</strong></p><p>2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:</p>
+<p>2:9 — Not of works, lest any man should boast.</p>
+<p>2:10 — For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.</p>
+<p><strong>1 Corinthians 15:3–4 (KJV), complete verses.</strong></p><p>15:3 — For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;</p>
+<p>15:4 — And that he was buried, and that he rose again the third day according to the scriptures:</p>
+<p><strong>Understand the context.</strong> John describes the eternal Word; Ephesians teaches grace and the resulting good works; Paul announces Christ's saving death and resurrection. His longer account reports appearances, not hundreds of independent surviving written statements.</p>
+<p><strong>The biblical connection.</strong> Beyond the Message confesses the eternal Son and salvation by grace through him. Any later prophetic claim must be compared with that apostolic witness.</p></div>
+<p class="discussion-prompt">Ask: What does the New Testament place at the center of your hope, and how does it test any later message?</p></div>
+</div>
+
+<div class="question-box">
+<span class="eyebrow">The question beyond the experience</span>
+<p>Even if a person sincerely reports a vision, what establishes the authority of the message attributed to it?</p>
+</div>
+</section>
+
+<section id="tbf-fv-assessment">
+<p class="eyebrow">06 / State the finding carefully</p>
+<h3>Our assessment</h3>
+<p>The accounts establish that Smith’s vision claim was recorded in several forms over time. The differences are substantive enough to examine, especially where a later account is used to support a doctrine or an authority claim. The earliest account does not state the later two-personage description with the same explicitness.</p>
+<p>That finding does not by itself establish fraud, disprove a supernatural event, or prove the LDS harmonization. Our evangelical Christian conclusion is that prophetic authority requires more than a claimed experience: its teaching must agree with the gospel and God revealed in Scripture. The historical record and the theological evaluation should remain visible as distinct parts of that conclusion.</p>
+</section>
+
+<section id="tbf-fv-verdict"><p class="eyebrow">Christian conclusion / Case 001</p><h3>Biblical Verdict</h3>
+<p><strong>What does this teaching claim?</strong> The later canonical account of Joseph Smith's First Vision describes two heavenly personages and a command to join none of the existing churches. Four surviving accounts from 1832–1842 record different details of one claimed experience, not four independent witnesses. The 1832 account does not explicitly distinguish two personages as the 1838 history does. <a class="ref" href="#tbf-fv-source-1">[1]</a> <a class="ref" href="#tbf-fv-source-2">[2]</a> <a class="ref" href="#tbf-fv-source-4">[4]</a></p>
+<p><strong>What does the New Testament teach?</strong> James 1:5 invites prayer for wisdom, Acts 17:11 commends scriptural examination, and 1 John 4:1 and Galatians 1:8 call for testing religious messages. John 1:1–3, Ephesians 2:8–10, and 1 Corinthians 15:3–4 describe Christ's divine identity and the saving gospel. The central KJV texts are printed in the guided comparisons above.</p>
+<p><strong>Where is the fundamental contradiction?</strong> Differences between remembered accounts do not, by themselves, prove fraud or a contradiction of the New Testament. The substantive theological conflict comes if authority claimed from the vision is used to replace or revise the apostolic teaching about God, Jesus, or salvation. This ministry's evangelical and Trinitarian conclusion is that the surviving vision accounts are not independent proof of the divine authority claimed for a later restoration. Historical description and theological evaluation must remain separate.</p>
+<p><strong>Why does that difference matter for knowing Christ and salvation?</strong> The question affects whether trust for eternal life rests in the Son who died and rose or in acceptance of a later disputed authority claim. Latter-day Saints also affirm Jesus as Savior; examining the historical basis for a claimed restoration is not a judgment on every individual's faith or motive.</p>
+<p><strong>What should the reader investigate next?</strong> Compare the accounts from 1832, 1835, 1838, and 1842 using their dated summaries and primary-source links above. Ask which differences are explicitly documented, which explanations are possible, and which claims cannot be settled by those documents. Then read the KJV comparisons here and ask whether the message attributed to the vision agrees with Christ's apostolic gospel.</p>
+<div class="reader-note"><strong>An invitation to examine Christ</strong><p>If the First Vision is important in your faith, we invite you to explain it and examine the surviving records together. We will listen respectfully while distinguishing historical evidence from revelation claims. Above all, consider the Jesus revealed in the New Testament and the salvation he offers.</p></div></section>
+
+<section id="tbf-fv-discuss">
+<p class="eyebrow">For individual or group study</p>
+<h3>Read, compare, discuss</h3>
+<ol class="study-questions">
+<li>Read the 1832 and canonical accounts in full. Which differences are clear observations, and which require interpretation?</li>
+<li>What would make an omission important rather than merely selective?</li>
+<li>Which explanation best accounts for both similarities and differences? What evidence could weaken your preferred explanation?</li>
+<li>How would you apply the same standard to Paul’s testimony and the Gospel accounts?</li>
+<li>Which parts of your conclusion are historical findings, and which depend on theological commitments?</li>
+</ol>
+<p class="conversation-line">A respectful opening: “Could we read the earliest account and the later account together, then talk about what we each notice?”</p>
+</section>
+
+<section id="tbf-fv-sources" class="source-section">
+<p class="eyebrow">Follow the evidence</p>
+<h3>Primary sources and reading</h3>
+<ol class="source-list">
+<li id="tbf-fv-source-1">
+<a href="https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/first-vision-accounts?lang=eng" target="_blank" rel="noopener noreferrer">First Vision Accounts</a>
+<span>Official LDS Gospel Topics Essay. The Church’s explanation of the accounts and their differences.</span>
+</li>
+<li id="tbf-fv-source-2">
+<a href="https://www.churchofjesuschrist.org/study/manual/first-vision-accounts/1832-account?lang=eng" target="_blank" rel="noopener noreferrer">Circa Summer 1832 History</a>
+<span>Church-published transcription with regularized spelling and punctuation.</span>
+</li>
+<li id="tbf-fv-source-3">
+<a href="https://www.churchofjesuschrist.org/study/manual/first-vision-accounts/1835-account?lang=eng" target="_blank" rel="noopener noreferrer">Journal, 9–11 November 1835</a>
+<span>Church-published transcription of Smith’s journal retelling.</span>
+</li>
+<li id="tbf-fv-source-4">
+<a href="https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=eng&amp;id=p5-p20#p5" target="_blank" rel="noopener noreferrer">Joseph Smith—History 1:5–20</a>
+<span>The account included in the Pearl of Great Price.</span>
+</li>
+<li id="tbf-fv-source-5">
+<a href="https://www.churchofjesuschrist.org/study/manual/first-vision-accounts/1842-account?lang=eng" target="_blank" rel="noopener noreferrer">“Church History,” 1 March 1842</a>
+<span>The account commonly called the Wentworth Letter.</span>
+</li>
+<li id="tbf-fv-source-6">
+<a href="https://www.biblegateway.com/passage/?search=John+1&amp;version=KJV" target="_blank" rel="noopener noreferrer">John 1, KJV</a>
+<span>Read alongside <a href="https://www.biblegateway.com/passage/?search=Ephesians+2&amp;version=KJV" target="_blank" rel="noopener noreferrer">Ephesians 2:8–10, KJV</a>, and the discernment passages listed above.</span>
+</li>
+<li id="tbf-fv-source-7">
+<a href="https://www.biblegateway.com/passage/?search=1+Corinthians+15&amp;version=KJV" target="_blank" rel="noopener noreferrer">1 Corinthians 15, KJV</a>
+<span>Paul’s resurrection testimony and his argument for its significance.</span>
+</li>
+<li>
+<a href="https://www.josephsmithpapers.org/paper-summary/history-circa-summer-1832/3" target="_blank" rel="noopener noreferrer">Joseph Smith Papers: 1832 manuscript</a>
+<span>Consult the manuscript images and diplomatic transcription when exact wording or handwriting matters.</span>
+</li>
+</ol>
+<p class="source-note">Adapted from Jamie Dennis’s LDS research packet, PDF pages 99–128. Primary accounts checked November 5, 2026. This first case file addresses the accounts themselves; a detailed revival chronology, five secondhand accounts, and manuscript-access history require separate investigations.</p>
+</section>
+</div>
+</details>
+
+<section class="tbf-library" id="tbf-library">
+<span class="tbf-kicker">The full LDS collection</span>
+<h2>The LDS research library</h2>
+<p>Begin with the two opening studies on this page. The remaining Beyond the Message investigations and closing conversation guide open in Angel Chat. Original LDS source essays remain linked for side-by-side reading and comparison.</p>
+<ul class="tbf-topic-list">
+<li><a href="#tbf-intro">00 · Start Here — LDS &amp; biblical Christianity</a><small>Beyond the Message introduction · Read on this page</small></li>
+<li><a href="#tbf-first-vision">001 · The First Vision</a><small>Beyond the Message investigation · Read on this page</small></li>
+<li><a href="https://angel.beyondthemessage.org/?v=belief&amp;collection=lds&amp;case=002" target="_blank" rel="noopener noreferrer">002 · The Book of Mormon translation</a><small>Beyond the Message investigation · <a href="https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/book-of-mormon-translation?lang=eng" target="_blank" rel="noopener noreferrer">Official LDS source essay</a></small></li>
+<li><a href="https://angel.beyondthemessage.org/?v=belief&amp;collection=lds&amp;case=003" target="_blank" rel="noopener noreferrer">003 · The Book of Abraham</a><small>Beyond the Message investigation · <a href="https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/translation-and-historicity-of-the-book-of-abraham?lang=eng" target="_blank" rel="noopener noreferrer">Official LDS source essay</a></small></li>
+<li><a href="https://angel.beyondthemessage.org/?v=belief&amp;collection=lds&amp;case=004" target="_blank" rel="noopener noreferrer">004 · Becoming like God</a><small>Beyond the Message investigation · <a href="https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/becoming-like-god?lang=eng" target="_blank" rel="noopener noreferrer">Official LDS source essay</a></small></li>
+<li><a href="https://angel.beyondthemessage.org/?v=belief&amp;collection=lds&amp;case=005" target="_blank" rel="noopener noreferrer">005 · The Book of Mormon and DNA</a><small>Beyond the Message investigation · <a href="https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/book-of-mormon-and-dna-studies?lang=eng" target="_blank" rel="noopener noreferrer">Official LDS source essay</a></small></li>
+<li><a href="https://angel.beyondthemessage.org/?v=belief&amp;collection=lds&amp;case=006" target="_blank" rel="noopener noreferrer">006 · Priesthood, temples and women</a><small>Beyond the Message investigation · <a href="https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/joseph-smiths-teachings-about-priesthood-temple-and-women?lang=eng" target="_blank" rel="noopener noreferrer">Official LDS source essay</a></small></li>
+<li><a href="https://angel.beyondthemessage.org/?v=belief&amp;collection=lds&amp;case=007" target="_blank" rel="noopener noreferrer">007 · Mother in Heaven</a><small>Beyond the Message investigation · <a href="https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/mother-in-heaven?lang=eng" target="_blank" rel="noopener noreferrer">Official LDS source essay</a></small></li>
+<li><a href="https://angel.beyondthemessage.org/?v=belief&amp;collection=lds&amp;case=008" target="_blank" rel="noopener noreferrer">008 · Peace and violence in the nineteenth century</a><small>Beyond the Message investigation · <a href="https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/peace-and-violence-among-19th-century-latter-day-saints?lang=eng" target="_blank" rel="noopener noreferrer">Official LDS source essay</a></small></li>
+<li><a href="https://angel.beyondthemessage.org/?v=belief&amp;collection=lds&amp;case=009" target="_blank" rel="noopener noreferrer">009 · Plural marriage in Kirtland and Nauvoo</a><small>Beyond the Message investigation · <a href="https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/plural-marriage-in-the-church-of-jesus-christ-of-latter-day-saints?lang=eng" target="_blank" rel="noopener noreferrer">Official LDS source essay</a></small></li>
+<li><a href="https://angel.beyondthemessage.org/?v=belief&amp;collection=lds&amp;case=010" target="_blank" rel="noopener noreferrer">010 · Plural marriage and families in early Utah</a><small>Beyond the Message investigation · <a href="https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/plural-marriage-in-the-church-of-jesus-christ-of-latter-day-saints?lang=eng" target="_blank" rel="noopener noreferrer">Official LDS source essay</a></small></li>
+<li><a href="https://angel.beyondthemessage.org/?v=belief&amp;collection=lds&amp;case=011" target="_blank" rel="noopener noreferrer">011 · The Manifesto and the end of plural marriage</a><small>Beyond the Message investigation · <a href="https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/the-manifesto-and-the-end-of-plural-marriage?lang=eng" target="_blank" rel="noopener noreferrer">Official LDS source essay</a></small></li>
+<li><a href="https://angel.beyondthemessage.org/?v=belief&amp;collection=lds&amp;case=012" target="_blank" rel="noopener noreferrer">012 · Race and the priesthood</a><small>Beyond the Message investigation · <a href="https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/race-and-the-priesthood?lang=eng" target="_blank" rel="noopener noreferrer">Official LDS source essay</a></small></li>
+<li><a href="https://angel.beyondthemessage.org/?v=belief&amp;collection=lds&amp;case=conversation" target="_blank" rel="noopener noreferrer">Closing guide · A Christian Conversation Guide for LDS Friends</a><small>Beyond the Message resource · Thoughtful questions, listening, and sharing the gospel respectfully</small></li>
+</ul>
+</section>
+
+<section class="tbf-library" id="tbf-islam">
+<span class="tbf-kicker">Collection 02 / Islam</span>
+<h2>Islam &amp; biblical Christianity</h2>
+<p>Explore the foundational comparison and the first published historical investigation. Read the complete studies and their supporting sources in Angel Chat. Additional case files will be included as they are published.</p>
+<ul class="tbf-topic-list">
+<li><a href="https://angel.beyondthemessage.org/?v=belief&amp;collection=islam" target="_blank" rel="noopener noreferrer">Explore the Islam collection</a><small>Collection overview · Angel Chat</small></li>
+<li><a href="https://angel.beyondthemessage.org/?v=belief&amp;collection=islam&amp;case=00" target="_blank" rel="noopener noreferrer">00 · Start Here — Islam &amp; biblical Christianity</a><small>Foundational comparison of God, Jesus, salvation, Scripture, and authority</small></li>
+<li><a href="https://angel.beyondthemessage.org/?v=belief&amp;collection=islam&amp;case=001" target="_blank" rel="noopener noreferrer">001 · Muhammad and the Prophetic Claim</a><small>Historical investigation and biblical assessment</small></li>
+</ul>
+</section>
+
+<section class="tbf-method" id="tbf-method">
+<span class="tbf-kicker">Our approach</span>
+<h2>Careful with the evidence.<br>Respectful toward people.</h2>
+<ol>
+<li><strong>Understand the claim.</strong> Define the words, read the original source in context, and represent a belief in terms its followers recognize.</li>
+<li><strong>Examine the record.</strong> Ask who recorded it, when it was recorded, and what the witness could know. Consider the strongest competing explanations.</li>
+<li><strong>Compare with Scripture.</strong> Read passages in context, explain the theological standard being used, and apply careful historical questions to Christianity too.</li>
+</ol>
+<div class="reader-note">
+<strong>Our perspective</strong>
+<p>Beyond the Message writes from an evangelical Protestant and Trinitarian Christian position, affirming salvation by grace through faith in Jesus Christ. "Biblical Christianity" refers to that stated lens. Historical findings, religious self-identification, and theological conclusions remain distinguishable.</p>
+</div>
+<p>Use these studies on your own, with your family, or around a table with people willing to read and ask honest questions.</p>
+<a class="tbf-button" href="https://angel.beyondthemessage.org/?v=angel" target="_blank" rel="noopener noreferrer">Explore Angel Chat</a>
+</section>
+
+<p class="tbf-footer">A Beyond the Message resource. Opening studies adapted from Jamie Dennis's research. Primary descriptions checked November 5, 2026. Questions or source-supported corrections: <a href="mailto:contact@beyondthemessage.org">contact@beyondthemessage.org</a>.</p>
+</section>
+<!-- /wp:html -->
