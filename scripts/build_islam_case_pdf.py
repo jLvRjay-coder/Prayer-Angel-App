@@ -193,7 +193,7 @@ def build() -> None:
         canvas.drawString(72, 755, "BEYOND THE MESSAGE  /  THE BELIEF FILES")
         canvas.setFont("BtM-Sans", 7)
         canvas.setFillColor(INK)
-        canvas.drawString(72, 40, "Islam " + CASE_ID + " · " + CASE_TITLE)
+        canvas.drawString(72, 40, "Islam " + CASE_ID + " · " + CASE_TITLE[:49])
         canvas.drawRightString(540, 40, str(doc.page))
         canvas.restoreState()
 
