@@ -183,9 +183,94 @@ The limitations invoked in a smaller LDS model are also real. They prevent a cla
 
 From this project's evangelical and Trinitarian Christian perspective, the next issue is the authority of the text and its message about Christ. That assessment draws on Scripture and historical investigation together. This case leaves the reader with a defined evidential question rather than a claim that a single laboratory result has settled every religious issue.
 
+## Biblical Verdict
+
+**What does this teaching claim?** The Book of Mormon presents ancient migrations to the Americas, including Lehi's family, as actual history. The current introduction describes Lamanites as being *among* the ancestors of American Indians rather than the principal ancestors of all Indigenous peoples. The Church's DNA essay argues that a small migration might leave a genetic contribution that later becomes hard to identify. That mechanism is possible in principle, but the studies examined here do not independently identify a Book of Mormon population or confirm the narrated voyage. The LDS religious claim also includes the book's authority as ancient scripture received through Joseph Smith; DNA cannot directly measure inspiration. [2-6, 10-12, 14]
+
+**What does the New Testament teach?** Luke 1:1–4 presents careful attention to received testimony, and 1 Corinthians 15:3–19 treats the bodily resurrection of Christ as a historical claim essential to the gospel. Acts 17:11 commends testing a message by Scripture, while 1 John 4:1 and Galatians 1:6–9 instruct believers to examine spiritual and gospel claims rather than treating a claimed messenger as self-authenticating. In the evangelical and Trinitarian reading of Beyond the Message, Christ's saving death and resurrection are central. These passages are not genetic studies and cannot be used to certify or disprove a migration. [16-18]
+
+**Where is the fundamental contradiction?** **DNA evidence alone does not establish a direct doctrinal contradiction with the New Testament.** It presents a serious historical challenge to a *broad* recent Near Eastern ancestry model and leaves a much narrower migration model unproven, not scientifically impossible. The Christian theological conflict arises **if** a claimed later scripture or spiritual confirmation is treated as authority to revise the apostolic teaching about God, Christ, or salvation. This investigation does not claim that every Book of Mormon sentence contradicts the Bible, that genetics proves Joseph Smith knowingly deceived anyone, or that a scientific difficulty proves Christianity. The historical and gospel questions must be tested separately. [2, 6-15, 17-18, 20]
+
+**Why does this matter for knowing Christ and salvation?** A claim about ancient populations matters because readers should be able to ask whether a text presented as history has independent support. Yet the decisive Christian question is still the identity and saving work of Jesus Christ. Paul proclaims that Christ died for our sins and was raised; he does not make salvation depend on affirming a later migration history or a new prophet's authority. Beyond the Message invites readers to trust Christ alone, by grace through faith, and to examine later revelations in the light of the apostolic gospel. Latter-day Saints confess Jesus as Savior; the disagreement is over the authority and content of additional revelation, not a denial that every LDS believer cares about Christ. [15-18]
+
+**What should the reader investigate next?** Distinguish the narrative of 1 Nephi 1 and 18, the current introduction, and the Church's DNA essay. Ask exactly which population, time, place, and genetic contribution are predicted, then compare the ancient-genome evidence and the limitations of inheritance. Read Luke 1:1–4, 1 Corinthians 15:3–4, Acts 17:11, 1 John 4:1, and Galatians 1:8 together. The three comparisons below include the central KJV text and source-grounded summaries here, so no outside reading is required to follow the argument. [2-18, 20]
+
+**An invitation to examine Christ.** If you are a Latter-day Saint, we invite you to state your strongest historical explanation and your understanding of the Book of Mormon's witness of Jesus. We will take both seriously without presuming your motives. We also invite you to ask what the New Testament's testimony says Christ has accomplished for sinners, and whether that gospel needs a later text or authority to make its promise complete.
+
 ## Read compare and discuss
 
-Read the present Book of Mormon introduction, 1 Nephi 1 and 18, and the Church's DNA essay. Compare the Anzick study's abstract and the explanations of founder effect and drift. Then read Luke 1:1-4 and 1 Corinthians 15:3-19. Keep three columns of notes: the claim, the observation, and the inference.
+The essential comparisons are provided here. **Biblical passages are reproduced from the King James Version (KJV); LDS source claims and genetics papers are presented as clearly labeled, source-grounded summaries, not fabricated quotations.** The source links remain available for optional verification. A genetic conclusion, a historical inference, and a Christian theological judgment answer different questions; none should be passed off as the other.
+
+### Comparison 01 — What ancestry claim can the genetic evidence actually test?
+
+**What the sources say — the Book of Mormon ancestry claim (plain-language summary).** First Nephi narrates Lehi's family departing Jerusalem and crossing the sea to a promised land. The current Book of Mormon introduction identifies Lamanites as *among* the ancestors of American Indians. The Church's DNA essay explains that a small founder group, unknown genetic profile, existing American populations, drift, and later population loss could make a specific genetic signal undetectable. Ancient and modern studies reviewed in this case instead establish substantial deep ancestral relationships with populations of Siberia and northeast Asia. A model in which recent Near Eastern immigrants became the **principal** ancestors of two continents therefore faces a serious genetic problem; the evidence does not establish or exclude every proposed tiny migration. [2-10, 12-14, 19-20]
+
+**Luke 1:1–4 (KJV), complete verses.** [16]
+
+> 1:1 — Forasmuch as many have taken in hand to set forth in order a declaration of those things which are most surely believed among us,
+> 1:2 — Even as they delivered them unto us, which from the beginning were eyewitnesses, and ministers of the word;
+> 1:3 — It seemed good to me also, having had perfect understanding of all things from the very first, to write unto thee in order, most excellent Theophilus,
+> 1:4 — That thou mightest know the certainty of those things, wherein thou hast been instructed.
+
+**Understand the context.** Luke describes his approach to received testimony and an orderly account; he neither discusses Native American ancestry nor authorizes treating an unverified migration as proven. Genetics tests inherited population relationships, not the theological status of a book. A large claimed founding contribution and a very small absorbed group make different testable predictions.
+
+**Examine the difference.** A real inheritance mechanism can show that missing DNA is **not decisive proof of nonexistence**. It cannot supply affirmative evidence that the missing group was Lehi's family. Likewise, an ancient Siberian connection should not be relabeled Near Eastern ancestry merely because it has distant western Eurasian affinities.
+
+**The biblical connection.** Christian claims about events deserve careful attention to evidence and testimony. Beyond the Message applies that principle to its own religious sources as well as to LDS history without treating the Bible as a genetics textbook.
+
+**A question to consider.** What specific genetic or historical observation would favor the Book of Mormon's proposed migration over any other small migration that might also be genetically difficult to detect?
+
+### Comparison 02 — How do we distinguish a possible story from demonstrated evidence?
+
+**What the scientific sources report — ancient genomes and lost lineages (plain-language summary).** The approximately 12,600-year-old Anzick individual and approximately 24,000-year-old Mal'ta individual illuminate ancestry that long predates the narrative's setting around 600 BC. Regional ancient-genome studies show complex deep population histories. At the same time, studies of ancient mitochondrial DNA reveal maternal lineages absent from modern comparison samples, and ordinary inheritance can make a remote family-tree ancestor genetically undetectable. These findings support both the strength of broad population-history evidence and the limits of ruling out an unobserved individual. None of the reviewed studies identifies a known Nephite, Lamanite, or Israelite founder genome in the Americas. [6-14, 19-20]
+
+**Acts 17:11 (KJV), complete verse.** [16]
+
+> 17:11 — These were more noble than those in Thessalonica, in that they received the word with all readiness of mind, and searched the scriptures daily, whether those things were so.
+
+**Proverbs 18:13 (KJV), complete verse.** [18]
+
+> 18:13 — He that answereth a matter before he heareth it, it is folly and shame unto him.
+
+**Proverbs 18:17 (KJV), complete verse.** [18]
+
+> 18:17 — He that is first in his own cause seemeth just; but his neighbour cometh and searcheth him.
+
+**Understand the context.** Acts commends the Bereans' examination of Paul's message. Proverbs warns against premature judgment and against hearing only one side. They are principles of discernment and honesty; they do not predict the results of DNA research.
+
+**Examine the difference.** A scientifically possible small migration is not the same as a documented migration. Conversely, the absence of an identifiable ancient marker does not make every distant genealogical connection impossible. Fair arguments keep those two limits visible together.
+
+**The biblical connection.** Truthfulness matters even when a result is inconvenient to the position we favor. A Christian should neither exaggerate the evidence against the Book of Mormon nor present a hypothetical population as if it had been found.
+
+**A question to consider.** Can you name one piece of **positive evidence** for the specific migration—apart from an explanation of why contrary genetic evidence might be missing?
+
+### Comparison 03 — Can an inward witness replace examining a claimed revelation?
+
+**What the LDS source teaches — Moroni 10:3–5 (plain-language summary).** Moroni asks readers to remember God's mercy, ponder the record, and sincerely pray to the Father in Christ's name with faith and real intent; the passage describes receiving a witness through the Holy Ghost. This is more serious than a casual emotional reaction. The question is whether an inward spiritual conviction independently validates a proposed ancestry history or authorizes any teaching that conflicts with the New Testament gospel. [2, 15]
+
+**1 John 4:1 (KJV), complete verse.** [18]
+
+> 4:1 — Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
+
+**Galatians 1:8 (KJV), complete verse.** [18]
+
+> 1:8 — But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed.
+
+**1 Corinthians 15:3–4 (KJV), complete verses.** [17]
+
+> 15:3 — For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;
+> 15:4 — And that he was buried, and that he rose again the third day according to the scriptures:
+
+**Understand the context.** First John calls its readers to test spiritual claims with attention to the truth about Jesus Christ. Paul warns the Galatians against a different gospel, including one attributed to an extraordinary messenger. First Corinthians places Christ's saving death and resurrection at the center of the proclamation. These passages do not discuss Joseph Smith by name or offer genetic evidence for or against Lehi.
+
+**Examine the difference.** Personal religious experience is not a population-genetic measurement. Nor is a genetic challenge by itself a theological disproof of every teaching in a book. The separate Christian test is whether the message preserves the identity and saving work of Jesus proclaimed by the apostles.
+
+**The biblical connection.** Beyond the Message invites prayer and serious investigation, while receiving the apostolic gospel of Christ as its standard for any later claim to divine authority. Its Christian conviction is that salvation is through Jesus alone, not the acceptance of a newly asserted ancient text.
+
+**A question to consider.** When a powerful spiritual experience and a contested historical claim are offered together, how would you examine each without treating either as proof of what it cannot actually establish?
+
+**For deeper verification, if you choose.** The official LDS essay, the Book of Mormon passages, each cited genetics study, and the complete KJV chapters are linked in the source register. Those links are optional, not prerequisites for understanding these comparisons.
+
 
 1. Are you evaluating principal population ancestry, a small migration, or one remote genealogical relationship?
 2. What places, dates, and numbers would make the claim more testable?
@@ -198,6 +283,7 @@ Read the present Book of Mormon introduction, 1 Nephi 1 and 18, and the Church's
 A useful opening with an LDS friend is: "What ancestry claim do you understand the Book of Mormon to make?" A follow-up is: "If a small group could be difficult to detect, what positive evidence leads you to identify that group with this narrative?" Allow a substantive response before explaining your Christian conviction.
 
 For group or family study, compare a drawing of a family tree with the particular inherited lines represented by mitochondrial DNA. Explain that no small illustration captures an entire population history. The lesson is to distinguish kinds of evidence, not to perform an ancestry test or assign anyone an identity.
+
 
 ## Accuracy notes and further research
 
