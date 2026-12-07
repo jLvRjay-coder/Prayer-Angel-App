@@ -68,6 +68,11 @@ STYLES = {
         "CaseSmall", fontName="BtM-Sans", fontSize=7.7, leading=12,
         textColor=INK, spaceAfter=8,
     ),
+    "passage": ParagraphStyle(
+        "CasePassage", fontName="BtM-Serif", fontSize=9.5, leading=16,
+        textColor=INK, leftIndent=14, rightIndent=10, backColor=PALE,
+        borderColor=GOLD, borderWidth=0.6, borderPadding=8, spaceAfter=5,
+    ),
     "table": ParagraphStyle(
         "CaseTable", fontName="BtM-Sans", fontSize=7.3, leading=11.5,
         textColor=INK, spaceAfter=0, wordWrap="CJK",
@@ -123,6 +128,13 @@ def build() -> None:
             i += 1
             continue
 
+        if line.startswith("> "):
+            while i < len(lines) and lines[i].strip().startswith("> "):
+                story.append(Paragraph(inline(lines[i].strip()[2:]), STYLES["passage"]))
+                i += 1
+            story.append(Spacer(1, 8))
+            continue
+
         if line.startswith("|"):
             raw_rows = []
             while i < len(lines) and lines[i].strip().startswith("|"):
@@ -160,7 +172,7 @@ def build() -> None:
         if not is_list:
             while i + 1 < len(lines):
                 next_line = lines[i + 1].strip()
-                if not next_line or next_line.startswith(("#", "|")) or re.match(r"^(?:[-*] |\d+\. )", next_line):
+                if not next_line or next_line.startswith(("#", "|", "> ")) or re.match(r"^(?:[-*] |\d+\. )", next_line):
                     break
                 i += 1
                 parts.append(next_line)
