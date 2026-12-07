@@ -98,7 +98,7 @@ jobs:
               for excerpt in (
                   "Guided Reading 01", "Guided Reading 02", "Guided Reading 03",
                   "And you hath he quickened", "For by grace are ye saved through faith",
-                  "The Word was made flesh", "Christ died for our sins",
+                  "the Word was made flesh", "Christ died for our sins",
                   "searched the scriptures daily", "Sources and reading",
                   "Using the upgraded case files",
               ):
