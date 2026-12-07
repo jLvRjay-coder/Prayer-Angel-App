@@ -38,9 +38,9 @@ class CollectionContentTests(unittest.TestCase):
     def test_islam_landing_only_offers_published_readers(self):
         document = Document(islam_library_html(href))
         links = [parse_qs(urlsplit(attrs["href"]).query) for tag, attrs in document.elements if tag == "a"]
-        self.assertEqual([link["case"][0] for link in links if "case" in link], ["00", "001", "002"])
+        self.assertEqual([link["case"][0] for link in links if "case" in link], ["00", "001", "002", "003"])
         self.assertTrue(all(link.get("collection") == ["islam"] for link in links if "case" in link))
-        self.assertIn("Cases 001–002 are available", document.text)
+        self.assertIn("Cases 001–003 are available", document.text)
         self.assertIn("Research Packet 001", document.text)
 
     def test_every_published_section_and_source_is_preserved_and_ships(self):
@@ -147,7 +147,7 @@ class CollectionAppTests(unittest.TestCase):
 
     def test_unknown_scopes_and_unpublished_case_ids_recover_without_opening_another_collection(self):
         for params, expected in (({"collection": "untrusted", "case": "002"}, "Choose a collection"),
-                                 ({"collection": "islam", "case": "003"}, "The collection is growing"),
+                                 ({"collection": "islam", "case": "004"}, "The collection is growing"),
                                  ({"collection": "islam", "case": "conversation"}, "The collection is growing"),
                                  ({"collection": "lds", "case": "001"}, "The First Vision")):
             self.at.query_params.clear()

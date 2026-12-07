@@ -1,4 +1,4 @@
-"""Render Islam Cases 001–002 PDFs from their canonical Markdown.
+"""Render Islam Cases 001–003 PDFs from their canonical Markdown.
 
 Review/build dependency: reportlab. The app reads checked-in PDFs.
 The manuscripts remain canonical.
@@ -193,7 +193,7 @@ def build() -> None:
         canvas.drawString(72, 755, "BEYOND THE MESSAGE  /  THE BELIEF FILES")
         canvas.setFont("BtM-Sans", 7)
         canvas.setFillColor(INK)
-        canvas.drawString(72, 40, "Islam " + CASE_ID + " · " + CASE_TITLE)
+        canvas.drawString(72, 40, "Islam " + CASE_ID + " · " + CASE_TITLE[:49])
         canvas.drawRightString(540, 40, str(doc.page))
         canvas.restoreState()
 
@@ -210,6 +210,7 @@ if __name__ == "__main__":
     for number, title in (
         ("001", "Muhammad and the Prophetic Claim"),
         ("002", "The Qur'an: Revelation, Collection, and Transmission"),
+        ("003", "The Qur'an and Earlier Scripture: Torah, Gospel, and the Claim of Corruption"),
     ):
         CASE_ID = number
         CASE_TITLE = title

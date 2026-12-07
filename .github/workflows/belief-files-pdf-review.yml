@@ -1,10 +1,11 @@
-name: Verify Islam 00–002 inline readings and PDF parity
+name: Verify Islam 00–003 inline readings and PDF parity
 
 on:
   push:
     branches:
       - editorial/inline-scripture-islam-2026-12
       - 'editorial/islam-case-002-*'
+      - 'editorial/islam-case-003-*'
     paths:
       - .github/workflows/belief-files-pdf-review.yml
       - scripts/build_islam_intro_pdf.py
@@ -12,6 +13,7 @@ on:
       - belief_case_islam_00.md
       - belief_case_islam_001.md
       - belief_case_islam_002.md
+      - belief_case_islam_003.md
       - belief_islam.py
       - deploy_space_preview.py
       - belief_files.py
@@ -36,7 +38,7 @@ jobs:
           python-version: '3.11'
       - name: Install review-only PDF tooling
         run: python -m pip install reportlab==4.4.9 pymupdf==1.26.7
-      - name: Build all three PDFs from their canonical source manuscripts
+      - name: Build Islam 00–003 PDFs from their canonical source manuscripts
         run: |
           python scripts/build_islam_intro_pdf.py
           python scripts/build_islam_case_pdf.py
@@ -50,6 +52,7 @@ jobs:
               ("belief_case_islam_00", "Islam & biblical Christianity", 8000),
               ("belief_case_islam_001", "Muhammad and the Prophetic Claim", 18000),
               ("belief_case_islam_002", "The Qur'an: Revelation, Collection, and Transmission", 12000),
+              ("belief_case_islam_003", "The Qur'an and Earlier Scripture: Torah, Gospel, and the Claim of Corruption", 15000),
           ):
               markdown = Path(name + ".md").read_text(encoding="utf-8")
               assert markdown.count("## Biblical Verdict") == 1, name + ": missing or duplicate verdict"
@@ -71,6 +74,8 @@ jobs:
                   ("the Seal of the Prophets", "Why are not portents sent down", "Christ died for our sins")
                   if name.endswith("_001") else
                   ("Birmingham", "common early written archetype", "Christ died for our sins")
+                  if name.endswith("_002") else
+                  ("Codex Sinaiticus", "The biblical connection", "Christ died for our sins")
               )
               for excerpt in excerpts:
                   assert excerpt in plain, (name, "missing reproduced text", excerpt)
@@ -90,7 +95,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add belief_case_islam_00.pdf belief_case_islam_001.pdf belief_case_islam_002.pdf
+          git add belief_case_islam_00.pdf belief_case_islam_001.pdf belief_case_islam_002.pdf belief_case_islam_003.pdf
           if git diff --cached --quiet; then
             echo "PDFs already match the current manuscripts."
           else
