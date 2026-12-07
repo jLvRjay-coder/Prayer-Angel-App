@@ -20,6 +20,7 @@ RUNTIME_FILES = (
     "belief_case_islam_002.md", "belief_case_islam_002.pdf",
     "belief_case_islam_003.md", "belief_case_islam_003.pdf",
     "belief_case_islam_004.md", "belief_case_islam_004.pdf",
+    "belief_case_islam_005.md", "belief_case_islam_005.pdf",
     "belief_case_islam_001_research.pdf",
     "belief_files.py", "belief_case_002.md", "belief_case_002.pdf",
     "belief_case_003.md", "belief_case_003.pdf",
