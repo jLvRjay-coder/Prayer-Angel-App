@@ -245,3 +245,192 @@ The historical case for Roman execution under Pilate is strong. The earlier Chri
 
 The theological disagreement ultimately concerns whether Jesus is the divine Son and whether his saving death and resurrection are central to reconciliation with God. Beyond the Message holds the New Testament's account to be authoritative and cannot accept an incompatible later correction of it. This Christian verdict is offered without imputing dishonesty to Muslims or concealing the historical and interpretive questions each tradition must answer. [Q5-Q9; B1; B3-B6]
 
+## Biblical Verdict
+
+**What does this teaching claim?** Islam honors Jesus as Mary's son, the Messiah, a messenger and miracle worker by God's permission, but rejects the historic Trinitarian understanding of his eternal divine Sonship. In mainstream Islamic interpretation, Qur'an 4:157–158 denies that Jesus was crucified by his opponents and affirms that God raised him; exegetical accounts about substitution and the timing of his death differ, and the Qur'an does not name a substitute. This distinction between scriptural wording, later interpretation and historical event is essential. [Q1-Q11; I1; M1; M2]
+
+**What does the New Testament teach?** John calls Jesus the divine Word become flesh and records Thomas addressing him as Lord and God. Mark narrates his Roman crucifixion and death; Paul says that Christ died for sins, was buried, rose, and was seen by named people and groups; Matthew narrates an empty-tomb announcement. The texts preserve Christian claims and deserve historical examination. Beyond the Message affirms that they testify truthfully to the eternal Son who saves through death and resurrection. The essential KJV passages appear directly in the comparisons below. [B1; B3-B5]
+
+**Where is the fundamental contradiction?** **Muslim and historic Trinitarian Christian teaching cannot both be right about Jesus' divine Sonship and saving crucifixion in the same sense.** The usual Islamic reading denies Jesus' execution, while a substantial body of earlier historical evidence supports Roman crucifixion; it also rejects identifying Jesus as the eternal divine Son. The Christian conclusion is not that the Qur'an fails to honor Jesus or that all Muslim commentators have one interpretation. Rather, this ministry cannot accept a later religious claim as a divine correction of the apostolic proclamation that Jesus died for sins and rose. [Q5-Q9; B1; B3-B6; M1-M5]
+
+**Why does this matter for knowing Christ and salvation?** The Christian gospel is not only an inspiring message about a respected teacher. It announces the identity and saving work of Jesus Christ, his death for sins, and God's vindication of him in resurrection. If these are removed, the relationship between God's mercy, sin, reconciliation and eternal life is interpreted differently. Christian confidence rests in Christ, not in the impossibility of historical debate. A Muslim reader deserves a fair explanation of the disagreement and an invitation to examine its grounds without coercion or misrepresentation. [B1; B4-B6]
+
+**What should the reader investigate next?** Read Qur'an 3:45–51 and 19:16–36 for what Islam affirms, then Qur'an 4:171, 5:72–75 and 4:157–158 for the contested identity and cross. Compare those passages with John 1:1–14, Mark 15, 1 Corinthians 15:3–8 and Matthew 28:5–6. Examine the scholarly account of Jesus' Roman execution alongside Tacitus's notice, then distinguish early Christian appearance claims from a direct scientific demonstration of the resurrection. The next three guided comparisons give the key KJV text and context without requiring the reader to leave the page. [Q1-Q9; M3-M5; B1; B3-B5]
+
+**An invitation to examine Christ.** If you are a Muslim reader, we invite you to explain why you honor Jesus as Messiah, what you understand Qur'an 4:157 to deny, and how you interpret God's raising of him. We want to hear your position accurately, not reduce it to a caricature. We also invite you to examine the New Testament's account of the Son who became flesh, suffered under Roman power, died for sins and rose again. Our conviction is clear; our invitation is respectful and leaves room for honest questions.
+
+## Read compare and discuss
+
+**Read the essential biblical passages here.** Qur'anic passages and tafsir are presented as **plain-language summaries**, not invented verbatim English quotations. The Christian texts below are **King James Version (KJV)**, with chapter-and-verse labels. Selections are identified as selections; the source register supplies optional full contexts. Historical observation, Muslim interpretation and Beyond the Message's Christian theological assessment are kept separate.
+
+### Comparison 01 — Is Jesus a messenger, or the eternal Word become flesh?
+
+**What the Islamic texts teach (plain-language summary).** Qur'an 3:45–51, 19:16–36 and 5:110 present Jesus as Messiah, son of Mary, divinely enabled messenger and miracle worker. Qur'an 3:59 compares his extraordinary creation to Adam, while 4:171 and 5:72–75 argue against treating him as God in the Christian sense. The Qur'an calls him a word from God but does not thereby affirm the Christian doctrine of the preexistent Son. Christian teaching does not make Mary a member of the Trinity or imply biological procreation in God. [Q1-Q6; Q10]
+
+**John 1:1–3 (KJV), complete verses.** [B1]
+
+> 1:1 — In the beginning was the Word, and the Word was with God, and the Word was God.
+> 1:2 — The same was in the beginning with God.
+> 1:3 — All things were made by him; and without him was not any thing made that was made.
+
+**John 1:14 (KJV), complete verse.** [B1]
+
+> 1:14 — And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.
+
+**John 20:28, 31 (KJV), selected complete verses.** [B1]
+
+> 20:28 — And Thomas answered and said unto him, My Lord and my God.
+> 20:31 — But these are written, that ye might believe that Jesus is the Christ, the Son of God; and that believing ye might have life through his name.
+
+**Understand the context.** John's prologue presents the divine Word who became human; the closing chapter identifies Jesus as Lord and God within the narrative and states the Gospel's purpose. Muslim readers may challenge the historical authority or theological reading of John. Such disagreement needs a textual argument rather than an assertion that the Qur'an does not respect Jesus.
+
+**Examine the difference.** The shared titles *Messiah* and *Word* belong to different doctrinal explanations. A miraculous birth does not independently settle deity; the eternal Word creating all things is a distinct Christian claim. We should ask what each account explicitly teaches instead of translating one tradition's meaning into the other's.
+
+**The biblical connection.** Beyond the Message confesses Jesus as the eternal Son who took on our humanity. He is not a second competing god or a physical offspring of God; our Christian faith identifies him in the one divine life of Father, Son and Spirit.
+
+**A question to consider.** What does John mean when it says the Word both was with God and was God, and how does that compare with the Qur'an's explanation of Jesus as a word from God?
+
+### Comparison 02 — Was Jesus crucified, and what does that death mean?
+
+**What the Qur'an and Muslim commentary report (plain-language summary).** Qur'an 4:157–158 denies the opponents' claim that they killed and crucified Jesus and affirms God's raising of him. The usual Sunni account denies that Jesus himself was crucified, while later exegetes describe substitutes and some scholars consider opponents-focused alternative readings. **The Qur'anic verse does not identify Judas or any other substitute.** [Q7; I1; M1; M2]
+
+**Mark 15:24, 37 (KJV), selected complete verses from the passion narrative.** [B3]
+
+> 15:24 — And when they had crucified him, they parted his garments, casting lots upon them, what every man should take.
+> 15:37 — And Jesus cried with a loud voice, and gave up the ghost.
+
+**1 Corinthians 15:3–4 (KJV), complete verses.** [B4]
+
+> 15:3 — For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;
+> 15:4 — And that he was buried, and that he rose again the third day according to the scriptures:
+
+**Romans 5:8 (KJV), complete verse.** [B6]
+
+> 5:8 — But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.
+
+**Understand the context.** Mark narrates Roman execution and death; Paul's first-century letter reports the received Christian gospel and interprets the death as saving. Scholars assess the historical execution from multiple sources, including a later Roman notice in Tacitus, while assessing the atoning meaning of the event as a further theological claim. Ancient Christian narratives should not be used to assign collective blame to Jewish people for a Roman execution.
+
+**Examine the difference.** The conventional Muslim account and the Christian account are not merely using different labels for one uncontested sequence. Nor is the historical support for a Roman execution identical to a laboratory proof of atonement. A strong comparison states both propositions separately.
+
+**The biblical connection.** Beyond the Message regards Jesus' voluntary saving death as central to the love and reconciliation God reveals. The cross is not expendable background detail; Paul announces it as belonging to the gospel itself.
+
+**A question to consider.** If the evidence points strongly to Roman execution under Pilate, what would justify receiving a later religious report as a correction, and what does the New Testament claim the death accomplished?
+
+### Comparison 03 — What is the evidence for resurrection and why does it matter?
+
+**What Muslim accounts say (plain-language summary).** Qur'an 4:158 speaks of God raising Jesus, and 3:55, 19:33 and 5:117 raise questions about taking, dying, being raised and later vindication. The usual Islamic account does **not** describe crucifixion, burial and Jesus' third-day resurrection as the New Testament does. Muslim interpretations of his eventual death and return differ; the shared language of divine raising does not make the underlying narratives identical. [Q7-Q11; M2]
+
+**1 Corinthians 15:5–8 (KJV), complete verses.** [B4]
+
+> 15:5 — And that he was seen of Cephas, then of the twelve:
+> 15:6 — After that, he was seen of above five hundred brethren at once; of whom the greater part remain unto this present, but some are fallen asleep.
+> 15:7 — After that, he was seen of James; then of all the apostles.
+> 15:8 — And last of all he was seen of me also, as of one born out of due time.
+
+**Matthew 28:5–6 (KJV), complete verses.** [B5]
+
+> 28:5 — And the angel answered and said unto the women, Fear not ye: for I know that ye seek Jesus, which was crucified.
+> 28:6 — He is not here: for he is risen, as he said. Come, see the place where the Lord lay.
+
+**Galatians 1:8 (KJV), complete verse.** [B6]
+
+> 1:8 — But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed.
+
+**Understand the context.** Paul identifies people and groups to whom appearances were reported, including his own claimed experience. His words do not constitute individually preserved sworn testimonies by five hundred people. Matthew provides a Christian narrative of an empty-tomb announcement, and Galatians offers the apostolic standard for theological messages. These are valuable historical texts, but the conclusion that God raised Jesus remains a Christian faith claim to examine and explain.
+
+**Examine the difference.** The historian can document early proclamation, texts and reported experiences, and evaluate their possible explanations. A Christian draws the further conclusion that Jesus bodily rose from the dead; a Muslim may affirm God's raising of Jesus while understanding the events differently. Neither reader should substitute the other's meaning of *resurrection* or *raising* without discussion.
+
+**The biblical connection.** Beyond the Message proclaims Jesus risen and alive, the Savior whose death and resurrection belong together. Christian confidence rests in him rather than the mere existence of an early document.
+
+**A question to consider.** What do Paul's early appearance claims establish historically, what must still be evaluated, and why does the Christian gospel insist on Jesus' resurrection after his saving death?
+
+### Questions to discuss after the comparisons
+
+1. Which titles for Jesus do the Qur'an and New Testament share, and what different meanings do they give them?
+2. Does a miraculous virgin birth alone establish the Christian doctrine of Jesus' deity?
+3. Why does a Christian reject the idea that the Trinity includes Mary, and what does Qur'an 5:116 actually challenge?
+4. Does Qur'an 4:157 name a substitute, or does that detail come from later commentary?
+5. How do 3:55, 19:33 and 5:117 affect interpretation of Jesus' death and being raised?
+6. What can Tacitus establish about Roman execution, and what can he not tell us about resurrection?
+7. What does Paul's appearance list document, and why is it not hundreds of independently preserved eyewitness statements?
+8. What historical evidence supports Jesus' execution more securely than every detail of his trial?
+9. How does a disagreement about Jesus' death and identity change what each tradition believes about salvation?
+
+**A respectful conversation opening.** Could we begin with what the Qur'an teaches you to admire about Jesus—his birth, mission and miracles—then examine what the New Testament says about his identity, death and resurrection? I'd like to understand your reading before explaining mine.
+
+## Accuracy notes and further research
+
+- **Source hierarchy:** Qur'anic verses, Muslim exegetical explanations, Christian writings, Roman historiography and contemporary scholarship are different kinds of evidence; none is passed off as an eyewitness statement to everything it describes. [Q1-Q12; I1; M1-M6]
+- **Substitution:** the Qur'an does not name a substitute; named or anonymous substitution stories belong to later interpretation. The conventional non-crucifixion view remains influential, but alternatives have been discussed. [Q7; I1; M1; M2]
+- **Raising:** the Qur'an's divine raising of Jesus is not automatically the New Testament's crucifixion–burial–third-day resurrection sequence. Arabic vocabulary in 3:55, 5:117 and 19:33 is debated. [Q7-Q11; M2]
+- **Trinity:** historic Trinitarian theology neither deifies Mary nor treats God as biologically producing a child. The Qur'an's critiques and the Christian doctrine should be represented in their actual forms. [Q5; Q6; Q10; B1]
+- **Historical execution:** Pilate's Roman role is historically important; specific passion-narrative trial details are subject to scholarship, and later readers must not assign collective guilt to Jews. [B3; M3; M4]
+- **Resurrection evidence:** 1 Corinthians 15 is an early Christian source, not hundreds of preserved independent witness statements; Tacitus does not testify to resurrection. [B4; M4; M5]
+- **Faith and history:** this investigation does not pretend that material evidence alone settles deity, atonement, or a miracle, nor does it require rejection of historical findings merely because a religious text interprets them differently.
+- **No motive invention:** a critique of doctrinal authority is not a finding of deliberate fraud by Muhammad, Muslim readers, Christian evangelists or modern scholars.
+
+## Sources and reading
+
+**Source-review date: December 6, 2026.** The source codes distinguish Qur'anic primary passages (Q), Muslim tafsir (I), manuscript/historical scholarship (M), and KJV biblical comparisons (B). Qur'anic and tafsir passages are **paraphrased**, not reproduced as if a particular modern English translation were an original quotation. The KJV verses used in the guided comparisons appear above with their numbers. Linked sources are optional verification.
+
+### Qur'anic primary passages
+
+**Q1** Qur'an 3:45–51, annunciation to Mary, Jesus as Messiah and a word from God, and miraculous acts by God's permission. A religious account, not independent physical verification of miracles. [Read](https://quran.com/3/45-51)
+
+**Q2** Qur'an 19:16–36, Mary, Jesus' miraculous birth, infant declaration of servanthood and prophethood and reference to life and death. [Read](https://quran.com/19/16-36)
+
+**Q3** Qur'an 5:110, Jesus' miracles explicitly attributed to God's permission, including healing and giving life. [Read](https://quran.com/5/110)
+
+**Q4** Qur'an 3:59, comparison of Jesus' creation with Adam. Relevant to Islamic arguments against divinity from unusual birth. [Read](https://quran.com/3/59)
+
+**Q5** Qur'an 4:171–172, Messiah and messenger, the language of Word and Spirit, and warnings concerning divinity and sonship. [Read](https://quran.com/4/171-172)
+
+**Q6** Qur'an 5:72–75, Jesus, divine oneness, religious claims of divinity and reference to Jesus' and Mary's eating. [Read](https://quran.com/5/72-75)
+
+**Q7** Qur'an 4:157–158, rejection of opponents' killing/crucifixion claim and God's raising of Jesus. No substitute named in the passage. [Read](https://quran.com/4/157-158)
+
+**Q8** Qur'an 3:55, divine taking/causing to die and raising in relation to Jesus; the interpretation of the Arabic verb is contested. [Read](https://quran.com/3/55)
+
+**Q9** Qur'an 19:33, Jesus' statement about birth, death and being raised alive; sequence and interpretation are disputed. [Read](https://quran.com/19/33)
+
+**Q10** Qur'an 5:116–118, divine question about the taking of Jesus and Mary as gods and Jesus' response; not a complete description of the Nicene Trinity. Also contains vocabulary concerning God's taking Jesus. [Read](https://quran.com/5/116-118)
+
+**Q11** Qur'an 4:159, ambiguous timing and witness language concerning Jesus, interpreted in different ways by Muslim commentators. [Read](https://quran.com/4/159)
+
+**Q12** Qur'an 5:48, the Qur'an's claimed role in relation to earlier revelation; Case 003 investigates that authority claim at length. [Read](https://quran.com/5/48)
+
+### Muslim exegetical explanation
+
+**I1** Tafsir Ibn Kathir on Qur'an 4:157, selected traditional substitution explanation. This is a **later commentary**, not the Qur'an's own naming of a substitute. [Read tafsir](https://quran.com/4%3A157/tafsirs/en-tafisr-ibn-kathir)
+
+### Historical and scholarly research
+
+**M1** *The Qurʾānic Cross and the Missing Substitute in Early Muslim–Christian Polemics: Tracing the Qurʾānic Crucifixion (Q 4:157–158) before the Rise of the Substitution Narrative*, academic monograph, De Gruyter, 2025, chapter “The Prooftext: Situating the Qurʾānic Crucifixion Passage.” An argument about textual and reception history; not a declaration that all Muslims agree. [Read scholarly chapter](https://www.degruyterbrill.com/document/doi/10.1515/9783111341415-007/html)
+
+**M2** Gabriel Said Reynolds, “The Muslim Jesus: Dead or Alive?”, *Bulletin of the School of Oriental and African Studies* 72 (2009), pp. 237–258, DOI 10.1017/S0041977X09000500. Examines Jesus' death and raising in Qur'anic passages and classical Muslim exegesis. [Read journal record](https://doi.org/10.1017/S0041977X09000500)
+
+**M3** *The Trial and Death of Jesus*, St Andrews Encyclopaedia of Theology, scholarly survey. Contextualizes Roman execution under Pilate, the Gospel trial narratives, and the debated Josephan notice; distinguishes stable historical points from shaped narrative details. [Read scholarly survey](https://www.saet.ac.uk/Christianity/TrialandDeathofJesus)
+
+**M4** *Roman Execution of Jesus*, Posen Library of Jewish Culture and Civilization, presentation of Tacitus, *Annals* 15.44. The Roman historian's notice was written decades after Jesus' death and does not mention resurrection appearances. [Read primary text and context](https://www.posenlibrary.com/entry/roman-execution-jesus)
+
+**M5** James Ware, “The Resurrection of Jesus in the Pre-Pauline Formula of 1 Cor 15.3–5,” *New Testament Studies* 60 (2014), pp. 475–498. An academic contribution on the early resurrection formula, not independent eyewitness validation of a miracle. [Read academic record](https://www.cambridge.org/core/journals/new-testament-studies/article/resurrection-of-jesus-in-the-prepauline-formula-of-1-cor-1535/B98A7CB0EDE64897CAFEE83263BE6289)
+
+**M6** Codex Sinaiticus Project, institutional manuscript presentation of a fourth-century Greek Bible containing the earliest surviving complete New Testament, with correction history. Its pre-Islamic text witness informs transmission questions; it does not prove divine authorship. [Examine manuscript](https://codexsinaiticus.org/en/codex/default.aspx)
+
+### Biblical comparison
+
+**B1** John 1:1–14; 20:28–31 (KJV), divine Word and incarnation, Thomas's confession and the evangelist's stated purpose. [Read John 1](https://www.biblegateway.com/passage/?search=John+1%3A1-14&version=KJV) · [Read John 20](https://www.biblegateway.com/passage/?search=John+20%3A28-31&version=KJV)
+
+**B2** Luke 1:26–38 (KJV), annunciation and conception of Jesus; context for comparison with Qur'anic birth narratives. [Read](https://www.biblegateway.com/passage/?search=Luke+1%3A26-38&version=KJV)
+
+**B3** Mark 15:21–39 (KJV), Jesus' Roman crucifixion and death within the Gospel's passion narrative. [Read](https://www.biblegateway.com/passage/?search=Mark+15%3A21-39&version=KJV)
+
+**B4** 1 Corinthians 15:1–11 (KJV), early Christian proclamation of death, burial, resurrection and appearance reports. Paul's report is not a set of individually preserved statements by all named people. [Read](https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A1-11&version=KJV)
+
+**B5** Matthew 28:1–10 (KJV), Christian empty-tomb announcement and resurrection narrative. [Read](https://www.biblegateway.com/passage/?search=Matthew+28%3A1-10&version=KJV)
+
+**B6** Romans 5:6–11 and Galatians 1:6–12 (KJV), the saving meaning Christians attribute to Jesus' death and the apostolic warning against a contrary gospel. [Romans](https://www.biblegateway.com/passage/?search=Romans+5%3A6-11&version=KJV) · [Galatians](https://www.biblegateway.com/passage/?search=Galatians+1%3A6-12&version=KJV)
+
+## Collection notes
+
+This case follows Islam Case 003's investigation of earlier Scripture, focusing now on **who Jesus is and what happened to him**. Its historical method recognizes strong evidence for Roman execution while distinguishing that finding from the theological claim that Jesus bodily rose for salvation. The next case should examine **sin, mercy, grace and the conditions of salvation in Islam and the New Testament** without implying Islam lacks mercy or that Christian ethical obedience is irrelevant. The established editorial sequence remains sourced history, strongest alternative view, evidence boundaries, Christian Biblical Verdict, three direct KJV comparisons, PDF parity, tests and reviewed publication.
