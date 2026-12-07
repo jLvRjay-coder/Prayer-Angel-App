@@ -147,3 +147,101 @@ The Gospel resurrection narratives provide additional Christian testimonies abou
 
 **The meaningful distinction:** *historical early Christian belief in resurrection* and *Jesus was bodily raised by God* are not identical propositions. The Christian verdict affirms the latter while documenting the grounds and limits of the former.
 
+## Assessing the witnesses and sources
+
+**Qur'anic primary texts (Q1–Q12).** The Qur'an is the primary evidence for Islam's scriptural description of Jesus. Its claims about God's actions, miracles, and the fate of Jesus are religious assertions; the text alone is not an independent Roman record of the first century. Reading 4:157–159 together and comparing 3:55, 19:33 and 5:117 helps guard against selective quotation. [Q7-Q11]
+
+**Muslim interpretation (I1).** Ibn Kathir's commentary illustrates a familiar substitution explanation, but medieval exegesis should not be misrepresented as the wording of the Qur'anic verse itself. Neither should a single commentator be represented as exhausting all Muslim views. [I1; M1; M2]
+
+**Specialist study of Qur'anic interpretation (M1–M2).** The study of the crucifixion passage in early Muslim-Christian polemics examines the history and timing of the substitution explanation, while Reynolds analyzes Jesus' death and raising across multiple Qur'anic texts and Islamic commentaries. These are interpretive arguments; disagreement between specialists requires evidence, not the invention of a universal scholarly consensus. [M1; M2]
+
+**New Testament witnesses (B1–B5).** Mark narrates a Roman execution; Paul passes on death, burial, and appearance claims; John identifies Jesus as the Word who became flesh and has Thomas address him as Lord and God; Matthew narrates the risen-Jesus announcement. These sources witness Christian beliefs and reported events, not identical firsthand diaries of every actor. Their dating, literary features, and textual histories require criticism. [B1; B3-B5; M5; M6]
+
+**A Roman non-Christian witness (M4).** Tacitus reports the execution under Pilate from an early second-century vantage. He does not report a personal eyewitness visit to Golgotha or resurrection appearances. His hostile view of Christians reduces the likelihood that his notice was written as Christian devotion; it does not establish his precise source of information. [M4]
+
+**Modern historiography (M3, M5).** The scholarly survey on trial and death separates the relatively secure execution from details of Gospel dramatic scenes; Ware analyzes pre-Pauline resurrection formula. Neither is a certificate for an unquestioned miracle; both help determine what can be argued historically and what requires further theological judgment. [M3; M5]
+
+**Manuscript foundation (M6).** Pre-Islamic Greek New Testament witnesses show that Christian testimony did not first arise to answer the Qur'an. Their scribal corrections and textual variants are real; the age of a manuscript is evidence of transmission and wording, not independent proof of a supernatural event. [M6]
+
+## The strongest Muslim argument
+
+The strongest mainstream Islamic presentation starts with sincere religious conviction, not a claim that Muslims are indifferent to Jesus. God's revelation honors Jesus as Messiah, a miraculous sign and prophet; the unparalleled conception demonstrates divine power without implying God begot a child. Jesus heals and raises the dead **by God's permission**, which supports monotheism rather than independent divinity. The Gospel accounts, from this viewpoint, contain both valuable earlier memory and interpretations that a later divine revelation is authorized to correct. [Q1-Q6; Q12]
+
+On the conventional reading of Qur'an 4:157–158, Jesus' enemies did not succeed in killing or crucifying him. God vindicated and raised his messenger. Some Muslims adopt a substitution account through exegetical tradition; others are careful not to claim the Qur'an explicitly describes a substitute; some academic and Muslim interpreters consider the denial to refer principally to what the opponents claimed to accomplish. Allah's knowledge, not the majority vote of human witnesses, may be viewed as the decisive criterion if one has prior reasons for accepting Qur'anic revelation. [Q7-Q11; I1; M1; M2]
+
+A thoughtful Muslim reader can also challenge the Christian inference from reported resurrection appearances to a miracle, question the historical independence of Gospel narratives, and insist that a person's firm monotheism or prophetic mission cannot simply be dismissed because later Christians defined the Trinity. These are legitimate topics for historical and theological examination, not reasons to mock Islamic faith. [M2-M6]
+
+**The limit of the historical case:** the Qur'an's theological confidence is not a contemporary physical witness to the Roman execution, and a substitution account without early independent corroboration does not erase earlier execution testimony. If the claim is that God superseded those accounts by revelation, the argument for prophetic and scriptural authority must be stated separately. Cases 001–003 supply the related investigations. [Q7; Q12; B3; M3; M4]
+
+## Competing explanations
+
+### The conventional Islamic non-crucifixion and raising account
+
+Jesus, honored as a messenger, was saved from his enemies, and God raised him. Later accounts sometimes posit a substitute. This resolves the Qur'an's claim under the assumption of divine revelation and explains an Islamic hope of Jesus' continued special role. It must confront the early Christian testimony and later Roman notice about execution; a substitute named in commentaries is not an independently demonstrated historical person. [Q7-Q11; I1; M1; M2; M4]
+
+### A Qur'anic denial of hostile ownership of the killing
+
+Some interpret Qur'an 4:157 in its polemic against boasting opponents and argue that the verse primarily denies their victory or culpable claim rather than Roman execution as an occurrence. The reading can reduce a historical clash but is debated as Arabic exegesis, remains a minority view against familiar conventional readings, and does not by itself establish the Christian account of atonement and resurrection. [Q7; M1; M2]
+
+### Christian proclamation of a Roman death and bodily resurrection
+
+Early Christian texts connect Jesus' Roman death with saving significance and claim encounters after his death. On Christian belief God genuinely raised him; historians can investigate the transmission and nature of the reports but vary in their judgments about the miraculous conclusion. A gospel narrative of an empty tomb and an appearance report remain different kinds of claims that should not be merged into unqualified certainty. [B3-B5; M3; M5]
+
+### A historical execution with non-supernatural explanations of resurrection reports
+
+A historical account may accept that Pilate executed Jesus and early believers reported visions or experiences, yet explain the resurrection belief in psychological, social, visionary, or other non-supernatural terms. Such proposals need to account for what the surviving sources actually say and for the early proclamation, not invent individually documented mental states of every alleged witness. Christians may argue those natural explanations are insufficient without claiming that scholarship can simply prove a supernatural event by definition. [B3-B5; M3; M5]
+
+### Late-antique reception and reinterpretation
+
+An academic historian may examine Qur'anic Christology within the Jewish, Christian, and other late-antique traditions circulating in its setting. Such a method can illuminate how words and narratives were understood without measuring the truth of revelation. Neither literary resemblance nor disagreement independently proves calculated fraud by Muhammad or the Gospel writers. [M1; M2; Q1-Q12]
+
+## Motives benefits and costs
+
+A claim to interpret Jesus' identity and death carries major religious authority. It can distinguish communal commitments and shape religious teaching, but those benefits do not establish that an author knowingly invented a revelation. Likewise the social cost to early Christian believers is evidence of commitment, not automatic proof every resurrection claim was true.
+
+New Testament passion narratives were composed in political and religious contexts and have sometimes been weaponized to blame Jews collectively. The Roman governor's authority and the ancient context should be identified without turning later antisemitic interpretations into a historical conclusion. A Christian may condemn such prejudice while continuing to affirm Jesus' voluntary saving death as a matter of faith. [M3; B3]
+
+This case supplies no source allowing an inference about the private honesty of all Muslims, all Christians, a named historical individual at every moment, or the entire set of Jews in first-century Judea. Good research refuses to turn disagreement about Jesus into collective moral accusation.
+
+## A biblical assessment
+
+### What the Word becoming flesh means
+
+John 1:1–3 and 14 gives the Christian account of the Word's preexistence, divine identity, creative role, and incarnation. John 20:28 and 31 joins the address of Jesus as Lord and God with the Gospel's purpose of believing Jesus is the Christ and Son of God. The Christian reading does not require God to have a physical spouse or to produce a child through biological procreation. It asserts the eternal Son's unique relation to the Father. [B1]
+
+The Qur'an's Jesus is called a word from God, but that term is explained in its Islamic setting as the creative command and miraculous origin, not automatically as the same metaphysical claim made by John. Our Christian conclusion must arise from the actual content and context of the two texts, not from equating words while ignoring their meanings. [Q1; Q4-Q6]
+
+### What is at stake at the cross
+
+Mark 15 records Roman crucifixion and Jesus' death. Paul reports that Christ died for sins, was buried, rose, and appeared. Romans 5:8 connects Christ's death to God's love. The Christian gospel therefore does not regard the execution as a shameful historical accident that can be discarded without affecting salvation; it interprets the crucifixion within God's saving purpose. [B3; B4; B6]
+
+A historical judgment that Jesus was executed has strong evidential support. But whether his death atones for sins, whether Jesus chose it freely in the full theological sense, and whether God raised him bodily are additional Christian claims. We should explain them and invite evaluation rather than suggesting Tacitus personally verified Christian soteriology. [M3-M5]
+
+### Resurrection as the gospel's proclamation
+
+The early formula and reports in 1 Corinthians 15 matter because they show resurrection belief within the first generations of Christianity. The Christian faith affirms that these reports bear witness to God raising Jesus. A Muslim may view God's raising in Qur'an 4:158 without accepting the crucifixion-and-third-day-resurrection sequence; the mere shared word *raised* is not equivalent agreement. [Q7-Q9; B4; M5]
+
+**Our evangelical conclusion:** Jesus is the eternal Son who became human, was crucified for sins, and was raised. A later message that denies those essential claims cannot be treated as a divinely authorized correction of the apostolic gospel simply because it names Jesus reverently. [B1; B3-B6]
+
+## Findings and confidence
+
+| Finding | Confidence | Evidence and boundary |
+| --- | --- | --- |
+| Qur'an describes Jesus as Messiah, Mary's son, a messenger and worker of extraordinary signs | High as description of its scripture | Qur'an 3:45–51; 19:16–36; 5:110; not independent evidence of miracles. [Q1-Q3] |
+| Conventional Islamic interpretation rejects Jesus' crucifixion | High as broad theological history | Qur'an 4:157–158 and the history of tafsir; not every Muslim agrees on its mechanics. [Q7; I1; M1; M2] |
+| Qur'an 4:157 explicitly names the substitute's identity | False as a description of the verse | Later explanatory stories should not be quoted as original Qur'anic wording. [Q7; I1] |
+| Scholars discuss non-denial or opponents-focused interpretations | High as existence of an interpretive debate | Published studies document competing construals; this is not a statement that the conventional position disappeared. [M1; M2] |
+| Jesus was executed under Roman authority by crucifixion under Pilate | High as historical conclusion | Early Christian narrative and Pauline witness, Roman notice in Tacitus, contextual historical analysis. [B3; B4; M3; M4] |
+| Every exact detail of Jesus' Roman hearings can be reconstructed confidently | Not established | The Gospel narratives are theologically shaped and vary in details. [M3] |
+| Paul's letter contains early resurrection proclamation and reported appearances | High as textual-historical observation | First Corinthians 15:3–8; exact experiences of each named witness are not separately documented. [B4; M5] |
+| A historian can demonstrate God's raising of Jesus solely from the existence of an early report | Not established by manuscript evidence alone | The Christian miracle claim requires additional philosophical, historical and theological judgment. [B4; B5; M5] |
+| Christianity and conventional Islam hold the same teaching of Jesus' identity, crucifixion and resurrection | False as description of their doctrines | They honor Jesus differently and disagree about divine sonship and the cross. [Q5-Q9; B1; B3-B5] |
+
+## Overall assessment
+
+Islam's portrait of Jesus contains genuine reverence: Messiah, miraculous birth, divine signs, and a distinctive mission. It also resists the Christian description of Jesus as the incarnate eternal Son and generally rejects the Christian historical sequence of crucifixion and resurrection. The related Qur'anic verses about taking, dying, and raising have attracted serious internal Muslim and academic interpretation. Neither the later substitution story nor a more recent minority harmonization should be presented as the plain, undisputed wording of Qur'an 4:157–158. [Q1-Q11; I1; M1; M2]
+
+The historical case for Roman execution under Pilate is strong. The earlier Christian report of death, burial, resurrection and appearances must be studied for what it does and does not establish; it provides evidence of early proclamation, not hundreds of preserved eyewitness depositions. Tacitus corroborates execution from a later Roman perspective, not the resurrection. [B3-B5; M3-M5]
+
+The theological disagreement ultimately concerns whether Jesus is the divine Son and whether his saving death and resurrection are central to reconciliation with God. Beyond the Message holds the New Testament's account to be authoritative and cannot accept an incompatible later correction of it. This Christian verdict is offered without imputing dishonesty to Muslims or concealing the historical and interpretive questions each tradition must answer. [Q5-Q9; B1; B3-B6]
+
