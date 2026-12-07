@@ -200,6 +200,23 @@ The theological question remains. A well-preserved early document is still a doc
 
 **What does the New Testament teach?** Hebrews 1:1–3 centers God's final self-disclosure on his Son. First Corinthians 15:3–4 declares Christ's death for sins and resurrection. Galatians 1:8 and 1 John 4:1 require discernment about messages that claim extraordinary authority. The Christian Scriptures themselves were transmitted by human hands and must be studied with honest textual methods; their apostolic proclamation about Christ is the governing standard this ministry affirms. [B1; B2; B3; B4]
 
+**The Scripture in context — read here (KJV).**
+
+**Hebrews 1:2 (KJV), complete verse.**
+
+> 1:2 — Hath in these last days spoken unto us by his Son, whom he hath appointed heir of all things, by whom also he made the worlds;
+
+**1 Corinthians 15:3–4 (KJV), complete verses.**
+
+> 15:3 — For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;
+> 15:4 — And that he was buried, and that he rose again the third day according to the scriptures:
+
+**Galatians 1:8 (KJV), complete verse.**
+
+> 1:8 — But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed.
+
+**Understand the connection.** Hebrews centers God's revelation on the Son; Paul presents the gospel of Christ's death and resurrection and warns about a contrary message. These verses do not date manuscripts or prove that a text was copied correctly; they identify the distinct theological question of its authority. The Islamic teaching and historical claims are summarized above; the guided comparisons below develop the differences further.
+
 **Where is the fundamental contradiction?** **The existence of manuscript variants is not itself the fundamental contradiction between Christianity and Islam.** The central disagreement is that the Qur'an claims authority regarding earlier revelation yet, in ordinary Muslim interpretation, rejects the divine sonship and saving crucifixion of Jesus as the New Testament proclaims them. Beyond the Message, following its evangelical and Trinitarian reading of Scripture, cannot receive the Qur'an as a divinely authorized correction of that apostolic gospel. Good evidence for early Qur'anic copying does not resolve that conflict in the Qur'an's favor; neither does a variant prove dishonesty. [Q4; Q5; Q6; B1; B2; B3]
 
 **Why does this matter for knowing Christ and salvation?** The gospel is not ultimately about the age of a manuscript but the person and saving work of Jesus Christ. If Christ is the eternal Son who died for sins and rose again, a later text that denies those elements cannot serve as the Christian community's final correction. We invite readers to examine this claim carefully, compare the writings without double standards, and place their confidence in Christ rather than a simplistic preservation argument. [B2; B3]
