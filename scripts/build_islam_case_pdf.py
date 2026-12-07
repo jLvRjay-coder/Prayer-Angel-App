@@ -103,7 +103,10 @@ def inline(text: str) -> str:
 
 def build() -> None:
     source = SOURCE.read_text(encoding="utf-8")
-    if source.count("## Biblical Verdict") != 1:
+    if CASE_ID == "Guide":
+        if source.count("## Read a passage rather than trade slogans") != 1 or source.count("### Guided Reading ") != 3:
+            raise ValueError("The conversation guide must contain three self-contained guided readings")
+    elif source.count("## Biblical Verdict") != 1:
         raise ValueError("The canonical case must contain exactly one Biblical Verdict")
     story = []
     lines = source.splitlines()
