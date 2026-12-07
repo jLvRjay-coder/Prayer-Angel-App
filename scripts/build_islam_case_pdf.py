@@ -1,7 +1,7 @@
-"""Render the source-linked Islam Case File 001 PDF from its canonical Markdown.
+"""Render Islam Cases 001–002 PDFs from their canonical Markdown.
 
-Review/build dependency: reportlab. The live app only reads the checked-in PDF.
-The historical narrative remains owned by belief_case_islam_001.md.
+Review/build dependency: reportlab. The app reads checked-in PDFs.
+The manuscripts remain canonical.
 """
 from __future__ import annotations
 
@@ -20,6 +20,8 @@ from reportlab.platypus import (
 )
 
 ROOT = Path(__file__).resolve().parents[1]
+CASE_ID = "001"
+CASE_TITLE = "Muhammad and the Prophetic Claim"
 SOURCE = ROOT / "belief_case_islam_001.md"
 OUTPUT = ROOT / "belief_case_islam_001.pdf"
 
@@ -191,18 +193,26 @@ def build() -> None:
         canvas.drawString(72, 755, "BEYOND THE MESSAGE  /  THE BELIEF FILES")
         canvas.setFont("BtM-Sans", 7)
         canvas.setFillColor(INK)
-        canvas.drawString(72, 40, "Islam 001 · Muhammad and the Prophetic Claim")
+        canvas.drawString(72, 40, "Islam " + CASE_ID + " · " + CASE_TITLE)
         canvas.drawRightString(540, 40, str(doc.page))
         canvas.restoreState()
 
     doc = SimpleDocTemplate(
         str(OUTPUT), pagesize=letter, topMargin=65, bottomMargin=65,
         leftMargin=72, rightMargin=72,
-        title="Islam 001 | Muhammad and the Prophetic Claim",
+        title="Islam " + CASE_ID + " | " + CASE_TITLE,
         author="Beyond the Message",
     )
     doc.build(story, onFirstPage=page, onLaterPages=page)
     print(f"Generated {OUTPUT.name}: {OUTPUT.stat().st_size} bytes")
 
 if __name__ == "__main__":
-    build()
+    for number, title in (
+        ("001", "Muhammad and the Prophetic Claim"),
+        ("002", "The Qur'an: Revelation, Collection, and Transmission"),
+    ):
+        CASE_ID = number
+        CASE_TITLE = title
+        SOURCE = ROOT / f"belief_case_islam_{number}.md"
+        OUTPUT = ROOT / f"belief_case_islam_{number}.pdf"
+        build()

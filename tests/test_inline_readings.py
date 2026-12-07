@@ -1,4 +1,4 @@
-"""Inline reading contract for the first two Islam Belief Files.
+"""Inline reading contract for the Islam Belief Files.
 
 Readers must receive the cited primary passages and the interpretation without
 being required to open a second website or leave the app.
@@ -6,14 +6,14 @@ being required to open a second website or leave the app.
 from pathlib import Path
 import unittest
 
-from belief_files import manuscript_sections, reader_html
+from belief_files import case_href, manuscript_sections, reader_html
 from belief_islam import ISLAM_CASE_FILES
 from test_belief_files import Document, href
 
 
 class InlineReadingTests(unittest.TestCase):
     def test_primary_text_passages_are_rendered_as_accessible_quotes(self):
-        for case_id in ("00", "001"):
+        for case_id in ("00", "001", "002"):
             sections = manuscript_sections(case_id, collection="islam")
             discussion = sections["Read compare and discuss"]
             self.assertEqual(discussion.count("### Comparison "), 3, case_id)
@@ -58,6 +58,23 @@ class InlineReadingTests(unittest.TestCase):
             "try the spirits whether they are of God",
         ):
             self.assertIn(anchor, text)
+
+    def test_islam_002_manuscripts_verdict_source_codes_and_routes(self):
+        sections = manuscript_sections("002", collection="islam")
+        self.assertIn("Exhibit four Early manuscripts and dating", sections)
+        self.assertIn("Exhibit five Readings and the Sana'a palimpsest", sections)
+        self.assertIn("early manuscript evidence", sections["Overall assessment"])
+        self.assertEqual(sections["Read compare and discuss"].count("### Comparison "), 3)
+        text = Document(reader_html(href, "discuss", case_id="002", collection="islam")).text
+        for phrase in ("Birmingham", "Sana'a", "Pickthall", "Christ died for our sins",
+                       "an angel from heaven", "The biblical connection"):
+            self.assertIn(phrase.lower(), text.lower())
+        sources = Document(reader_html(href, "sources", case_id="002", collection="islam")).text
+        for phrase in ("Sahih al-Bukhari 4987", "University of Birmingham", "Marijn van Putten"):
+            self.assertIn(phrase, sources)
+        url = case_href(href, "verdict", case_id="002", collection="islam")
+        for part in ("collection=islam", "case=002", "section=verdict"):
+            self.assertIn(part, url)
 
     def test_existing_reader_chapters_sources_and_pdf_assets_are_kept(self):
         for case_id, case in ISLAM_CASE_FILES.items():
