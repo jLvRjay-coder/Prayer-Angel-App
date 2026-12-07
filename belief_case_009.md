@@ -202,7 +202,106 @@ Some private details remain unresolved. Precision requires resisting both sensat
 
 From this case's Christian perspective, the claim to restore authorized plural marriage is not established by the cited biblical precedents or the surviving historical documents. The central authority question remains: why should a later prophet's claim control the interpretation of marriage, conscience, and eternal life? That question can be asked firmly while respecting the people who answer differently.
 
+## Biblical Verdict
+
+**What does this teaching claim?** The official LDS account describes Joseph Smith's plural marriages in Kirtland and Nauvoo as the difficult implementation of a divine command, connected to restored priesthood sealing authority and eternal family blessings. The sources establish much more securely that he practiced and authorized plural marriage than that the practice was commanded by God. A contemporary letter to the Whitney family, transmitted marriage instructions, the 1843 revelation, and later participant accounts provide different kinds of evidence. The July 1843 revelation includes both first-wife consent language and an exemption; Helen Mar Kimball's later testimony describes a sealing at fourteen, religious promises, willingness, and emotional cost. The surviving evidence does not establish identical sexual or household arrangements for every sealing or independently verify the reported angelic command. [2-6, 9-14]
+
+**What does the New Testament teach?** Jesus points to the creation pattern of two becoming one flesh when teaching about marriage in Matthew 19:4–6. Ephesians 5:25 commands husbands to love their wives sacrificially, and 1 Timothy 3:2 describes an overseer as the husband of one wife. Galatians 1:8 and 1 John 4:1 instruct Christians to test extraordinary religious messages. Ephesians 2:8–10 and 1 John 5:11–12 locate saving grace and eternal life in Jesus Christ, rather than a private relationship authorized by a later religious leader. This is the stated evangelical Christian reading of Beyond the Message, not a claim that each verse answers every Old Testament polygamy question by itself. [17-20]
+
+**Where is the fundamental contradiction?** The Old Testament records and regulates plural households; a careful Christian reading must acknowledge that. The disagreement is **not** simply that a biblical narrative mentions more than one wife. It is that a later claimed revelation makes plural marriage and the authority to seal particular relationships part of a restored eternal covenant, including warnings, exceptions to consent, and promises affecting a family's exaltation. The Christian biblical assessment here finds no New Testament warrant for reinstating polygyny as a divine command or for making a leader's personal marriage request a measure of faithfulness to God. An asserted angelic command must be tested; its retelling is not independent verification. Historical evidence of a relationship and theological evidence of God's authorization are separate questions. [2-6, 15-20]
+
+**Why does this matter for knowing Christ and salvation?** The question concerns whether hope of eternal life rests in the Son or becomes tied to accepting a prophet's disputed authorization and an intimate covenant involving that prophet. Promises affecting a family's eternal destiny carry particular weight when made to a young person or by someone who holds spiritual authority. We should hear participants' own accounts—including later defenses—without ignoring age, secrecy, power differences, uncertainty about private conduct, and the effects of consent provisions. Beyond the Message affirms that salvation is God's gift through Jesus Christ, and that religious leadership must be accountable to the gospel rather than exempt from it. [4-6, 9-11, 17-21]
+
+**What should the reader investigate next?** Compare the original and transmitted Whitney records, the July 1843 revelation in its full consent-and-exemption context, Helen's 1881 recollection, and the distinct circumstances of already-married women. Then read Exodus 21:10, Matthew 19:4–6, 1 Timothy 3:2, Ephesians 5:25, Galatians 1:8, 1 John 4:1, Ephesians 2:8–10, and 1 John 5:11–12. Ask which source establishes what happened, which speaks about a participant's experience, and which is offered to prove divine authorization. The central passages and comparisons appear immediately below. [2-21]
+
+**An invitation to examine Christ.** If you are a Latter-day Saint, we invite you to explain the strongest reasons you understand plural marriage as a temporary divine command and how you distinguish it from misuse of spiritual authority. We will not presume to know the motives of those involved or require you to defend undocumented private details. We also invite you to consider the New Testament's account of Jesus, his care for those under religious authority, and the eternal life promised in him. Our Christian conclusion is clear; our conversation should remain truthful and respectful.
+
 ## Read compare and discuss
+
+These comparisons put the central biblical text in front of you instead of requiring a detour. **Biblical quotations are from the King James Version (KJV), with verse numbers. LDS revelations, participant accounts, and archival correspondence are explicitly summarized in plain language rather than reproduced as purported verbatim quotations.** The original documents remain linked in the source register for optional checking. Historical attribution, questions of consent, and Christian theological evaluation must remain distinguishable.
+
+### Comparison 01 — Does biblical precedent establish a command to restore plural marriage?
+
+**What the LDS sources claim — authorized exception (plain-language summary).** The Church's essay presents monogamy as the ordinary rule while describing plural marriage as a difficult divine command for a period of restoration. LDS interpreters point to polygynous biblical patriarchs, Jacob 2's stated exception when God commands, and Doctrine and Covenants 132's claimed authority for eternal sealing. An honest Christian comparison must acknowledge the Old Testament's recorded and regulated plural households rather than suggesting they never occurred. Whether any later prophet was authorized to revive the arrangement is a further question. [2, 4, 15-18]
+
+**Exodus 21:10 (KJV), complete verse.** [16]
+
+> 21:10 — If he take him another wife; her food, her raiment, and her duty of marriage, shall he not diminish.
+
+**Matthew 19:4–6 (KJV), complete verses.** [17]
+
+> 19:4 — And he answered and said unto them, Have ye not read, that he which made them at the beginning made them male and female,
+> 19:5 — And said, For this cause shall a man leave father and mother, and shall cleave to his wife: and they twain shall be one flesh?
+> 19:6 — Wherefore they are no more twain, but one flesh. What therefore God hath joined together, let not man put asunder.
+
+**1 Timothy 3:2 (KJV), complete verse.** [18]
+
+> 3:2 — A bishop then must be blameless, the husband of one wife, vigilant, sober, of good behaviour, given to hospitality, apt to teach;
+
+**Understand the context.** Exodus protects material and marital obligations in a household where another wife is taken; regulation does not by itself command everyone to take multiple wives. Jesus cites creation while responding to a dispute about divorce; his words are not a direct transcript of a modern argument about polygyny. Paul's qualification for an overseer also raises interpretive questions about fidelity and remarriage. These contexts need to be considered together.
+
+**Examine the difference.** That a practice appears in an ancient narrative or law does not establish that a nineteenth-century leader was instructed by God to reinstate it. A Christian must account for the Old Testament honestly, and an LDS explanation must provide reasons that a particular later claimed exception was divinely authorized.
+
+**The biblical connection.** Beyond the Message reads the creation pattern and Christ's teaching as favoring marriage characterized by faithful, sacrificial union, not an additional commanded system of plural sealings that binds salvation to a later prophet's authority.
+
+**A question to consider.** What is the difference between Scripture recording or regulating plural marriage and Scripture commanding a new religious movement to restore it?
+
+### Comparison 02 — How should a claimed revelation be tested when consent and authority are at stake?
+
+**What the records report — the Whitney correspondence, Helen, and the 1843 revelation (plain-language summary).** The surviving August 1842 Whitney letter requests a discreet family visit and destruction of the letter, while Smith was also facing possible arrest. The Whitney marriage instruction survives through later copies, not an extant original. Doctrine and Covenants 132 discusses a first wife's consent and a subsequent exemption, so refusal cannot simply be called an unconditional veto. Helen Mar Kimball was fourteen when sealed to Smith; decades later she described family-related promises, willingness, and emotional costs. Her testimony deserves careful attention, but neither it nor the phrase *eternity only* independently settles every question about private sexual conduct. Accounts of a threatening angel are reports of what Smith said, not independent sightings of an angel by each participant. [2-6, 9-10, 13-14]
+
+**1 John 4:1 (KJV), complete verse.** [19]
+
+> 4:1 — Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
+
+**Galatians 1:8 (KJV), complete verse.** [19]
+
+> 1:8 — But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed.
+
+**James 3:1 (KJV), complete verse.** [21]
+
+> 3:1 — My brethren, be not many masters, knowing that we shall receive the greater condemnation.
+
+**Ephesians 5:25 (KJV), complete verse.** [18]
+
+> 5:25 — Husbands, love your wives, even as Christ also loved the church, and gave himself for it;
+
+**Understand the context.** First John and Galatians address testing teachings in their own apostolic circumstances, not Joseph Smith by name. James warns that teachers carry serious responsibility, and Ephesians calls husbands to sacrificial love. Applying those principles to later religious authority requires examining the content of the claim, the evidence, and the vulnerability of the people asked to comply.
+
+**Examine the difference.** A claim of supernatural authorization does not become self-validating because a person with influence reports it. Nor does criticism justify inventing motives, erasing a woman's retrospective defense, or asserting a sexual history that sources do not establish. The full consent provisions, youth, spiritual promises, and power differences deserve moral scrutiny without pretending that uncertainty proves either guilt of a particular private act or complete absence of pressure.
+
+**The biblical connection.** Christian teachers are accountable to the gospel they proclaim. Beyond the Message rejects using a later leader's private advantage, claimed angel, or promised reward as an exemption from testing a message against Christ and treating others with sacrificial care.
+
+**A question to consider.** How could a person asked to accept a spiritually consequential marriage request evaluate its truth and give meaningful consent when the authority making the request also benefits from it?
+
+### Comparison 03 — Does eternal life depend on a particular sealing or on Christ?
+
+**What the LDS sources teach — eternal sealing and exaltation (plain-language summary).** Doctrine and Covenants 132 links authorized marriage sealings and exaltation with promises affecting eternal families; the historical Whitney and Kimball accounts also connect marriages with religious blessings. LDS believers understand these arrangements within a larger Christ-centered account of covenants and continuing revelation, not as salvation without Jesus. The question is whether the additional claim—that acceptance of particular marital covenants through restored authority determines the highest eternal destiny—has adequate biblical warrant. The detailed history of plural families in Utah and later discontinuation belongs in Cases 010 and 011. [2-5, 9, 20, 22]
+
+**Ephesians 2:8–10 (KJV), complete verses.** [20]
+
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+> 2:9 — Not of works, lest any man should boast.
+> 2:10 — For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.
+
+**1 John 5:11–12 (KJV), complete verses.** [20]
+
+> 5:11 — And this is the record, that God hath given to us eternal life, and this life is in his Son.
+> 5:12 — He that hath the Son hath life; and he that hath not the Son of God hath not life.
+
+**Matthew 22:30 (KJV), complete verse.** [17]
+
+> 22:30 — For in the resurrection they neither marry, nor are given in marriage, but are as the angels of God in heaven.
+
+**Understand the context.** Ephesians distinguishes God's saving gift from the good works of a changed life. First John names the Son as the source of eternal life. In Matthew, Jesus responds to a question about marriage in the resurrection. LDS interpreters distinguish marriages contracted after resurrection from sealings entered into before death; traditional Christian readers question whether that distinction arises from Jesus' answer. The competing interpretations should be stated accurately.
+
+**Examine the difference.** Faithfulness, service, marriage, and covenant commitments may matter deeply to Christians. The disputed proposition is that a later authorized sealing system—especially one permitting plural marriages with extraordinary spiritual promises—has been made necessary to secure a higher eternal destiny. The New Testament passages cited here do not positively institute that system.
+
+**The biblical connection.** Beyond the Message proclaims that reconciliation with God and eternal life are received in Jesus Christ by grace through faith. Confidence should rest in the Son rather than in an unverified promise tied to a religious leader's personal marriage request.
+
+**A question to consider.** If 1 John identifies eternal life as being in the Son, what additional biblical basis would be needed before telling someone that their family's eternal blessing depended on accepting a later plural marriage request?
+
+**For deeper verification, if you choose.** The Joseph Smith Papers, official LDS essay, historical participant accounts, complete Doctrine and Covenants passages, and full KJV chapters are linked below. They are optional verification, not prerequisites for understanding the comparisons here.
 
 1. Which source most directly establishes an actual instruction rather than a later interpretation?
 2. How does the Whitney revelation's copy history affect what we should call the surviving document?
@@ -216,6 +315,7 @@ From this case's Christian perspective, the claim to restore authorized plural m
 For a conversation with an LDS friend, begin with a source rather than an accusation: Would you be willing to read the marriage revelation with me and explain how you understand its authority? Listen to the distinction your friend makes between a prophet, a policy, and a personal mistake.
 
 Then explain positively why you trust Christ for eternal life and why Scripture governs your response to later claims. Do not ask your friend to defend unknown details of every marriage. A useful conversation can be honest about uncertainty while still reaching a clear theological disagreement. First Peter 3:15-16 and James 3 require that our manner remain accountable to the faith we profess. [21]
+
 
 ## Accuracy notes and further research
 
