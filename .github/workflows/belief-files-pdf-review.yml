@@ -17,6 +17,7 @@ on:
       - belief_files.py
       - tests/test_inline_readings.py
       - tests/test_belief_files.py
+      - tests/test_belief_collections.py
 
 permissions:
   contents: write
