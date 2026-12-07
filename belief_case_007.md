@@ -214,6 +214,22 @@ From this project's evangelical and Trinitarian perspective, the biblical passag
 
 **What does the New Testament teach?** Acts 17:24–29 describes the one Creator who gives life to all and calls human beings his offspring. John 1:12–13 and Romans 8:14–17 describe receiving Christ, becoming God's children, and adoption through the Spirit. First Corinthians 8:4–6 speaks of one God the Father and one Lord Jesus Christ, through whom all things exist. Ephesians 2:18 describes access to the Father through Christ in one Spirit. The Bible also affirms the equal dignity of female and male humanity in God's image and uses maternal imagery for God's care. These texts must be read in context rather than reduced to slogans about divine family. [12-16, 19]
 
+**The Scripture in context — read here (KJV).**
+
+**1 Corinthians 8:6 (KJV), complete verse.**
+
+> 8:6 — But to us there is but one God, the Father, of whom are all things, and we in him; and one Lord Jesus Christ, by whom are all things, and we by him.
+
+**John 1:12 (KJV), complete verse.**
+
+> 1:12 — But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name:
+
+**Ephesians 2:18 (KJV), complete verse.**
+
+> 2:18 — For through him we both have access by one Spirit unto the Father.
+
+**Understand the connection.** Paul identifies one God the Father and one Lord Jesus Christ, John describes believers becoming God's children through receiving Christ, and Ephesians describes access to the Father through Christ in one Spirit. These statements do not themselves establish an additional divine being called Heavenly Mother. The LDS teaching and historical sources are summarized above; the three guided comparisons below explore these passages and the related claims further.
+
 **Where is the fundamental contradiction?** The issue is **not** whether Scripture values mothers, portrays God's care in maternal terms, or calls human beings God's offspring. It does. The divergence occurs when these passages are taken to establish a **distinct divine Mother**, a heavenly parental couple, and literal premortal spirit parentage within a broader account of divine identity. Beyond the Message, writing from an evangelical and Trinitarian Christian perspective, confesses one eternal Creator—Father, Son, and Holy Spirit—and does not find the added divine-spouse framework authorized by the apostolic witness. The lack of a recorded formal revelation is a historical limitation, **not** proof that Smith knowingly fabricated the teaching. Nor does the mere absence of a later doctrinal label from one verse settle the question without interpreting the texts. [2-5, 12-17]
 
 **Why does this matter for knowing Christ and salvation?** How we understand God's identity shapes what we believe about creation, belonging, prayer, and eternal life. The New Testament does not make access to God depend on recovering an unrecorded divine family history. It directs believers to the Father through Jesus Christ by the Spirit, and locates eternal life in the Son. A person's worth—including the full dignity of women—is grounded in being made in God's image, and Christian adoption and inheritance are received in Christ. Latter-day Saints also affirm Jesus and his Atonement; the disagreement is whether an additional revealed heavenly-parent doctrine belongs to the Christian account of God and salvation. [7-10, 12, 16, 19]
