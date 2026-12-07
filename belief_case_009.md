@@ -208,6 +208,22 @@ From this case's Christian perspective, the claim to restore authorized plural m
 
 **What does the New Testament teach?** Jesus points to the creation pattern of two becoming one flesh when teaching about marriage in Matthew 19:4–6. Ephesians 5:25 commands husbands to love their wives sacrificially, and 1 Timothy 3:2 describes an overseer as the husband of one wife. Galatians 1:8 and 1 John 4:1 instruct Christians to test extraordinary religious messages. Ephesians 2:8–10 and 1 John 5:11–12 locate saving grace and eternal life in Jesus Christ, rather than a private relationship authorized by a later religious leader. This is the stated evangelical Christian reading of Beyond the Message, not a claim that each verse answers every Old Testament polygamy question by itself. [17-20]
 
+**The Scripture in context — read here (KJV).**
+
+**Matthew 19:5 (KJV), complete verse.**
+
+> 19:5 — And said, For this cause shall a man leave father and mother, and shall cleave to his wife: and they twain shall be one flesh?
+
+**Ephesians 5:25 (KJV), complete verse.**
+
+> 5:25 — Husbands, love your wives, even as Christ also loved the church, and gave himself for it;
+
+**1 John 5:11 (KJV), complete verse.**
+
+> 5:11 — And this is the record, that God hath given to us eternal life, and this life is in his Son.
+
+**Understand the connection.** Jesus invokes the one-flesh marriage pattern, Paul commands sacrificial care within marriage, and John locates eternal life in the Son. These verses do not erase Old Testament plural households, but they are central to examining a later marriage requirement and its promises about salvation. The LDS teaching and historical sources are summarized above; the three guided comparisons below explore these passages and the related claims further.
+
 **Where is the fundamental contradiction?** The Old Testament records and regulates plural households; a careful Christian reading must acknowledge that. The disagreement is **not** simply that a biblical narrative mentions more than one wife. It is that a later claimed revelation makes plural marriage and the authority to seal particular relationships part of a restored eternal covenant, including warnings, exceptions to consent, and promises affecting a family's exaltation. The Christian biblical assessment here finds no New Testament warrant for reinstating polygyny as a divine command or for making a leader's personal marriage request a measure of faithfulness to God. An asserted angelic command must be tested; its retelling is not independent verification. Historical evidence of a relationship and theological evidence of God's authorization are separate questions. [2-6, 15-20]
 
 **Why does this matter for knowing Christ and salvation?** The question concerns whether hope of eternal life rests in the Son or becomes tied to accepting a prophet's disputed authorization and an intimate covenant involving that prophet. Promises affecting a family's eternal destiny carry particular weight when made to a young person or by someone who holds spiritual authority. We should hear participants' own accounts—including later defenses—without ignoring age, secrecy, power differences, uncertainty about private conduct, and the effects of consent provisions. Beyond the Message affirms that salvation is God's gift through Jesus Christ, and that religious leadership must be accountable to the gospel rather than exempt from it. [4-6, 9-11, 17-21]
