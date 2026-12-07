@@ -152,7 +152,7 @@ class CollectionAppTests(unittest.TestCase):
     def test_unknown_scopes_and_unpublished_case_ids_recover_without_opening_another_collection(self):
         for params, expected in (({"collection": "untrusted", "case": "002"}, "Choose a collection"),
                                  ({"collection": "islam", "case": "013"}, "Complete Islam collection"),
-                                 ({"collection": "islam", "case": "conversation"}, "The collection is growing"),
+                                 ({"collection": "islam", "case": "conversation"}, "A Christian Conversation Guide for Muslim Friends"),
                                  ({"collection": "lds", "case": "001"}, "The First Vision")):
             self.at.query_params.clear()
             self.at.query_params.update({"v": "belief", **params})
