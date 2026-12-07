@@ -97,7 +97,7 @@ class LdsVerdictAndReadingsTests(unittest.TestCase):
         markup = reader_html(href, "gospel", case_id="conversation")
         rendered = Document(markup)
         blocks = [attrs for tag, attrs in rendered.elements if tag == "blockquote"]
-        self.assertGreaterEqual(len(blocks), 20)
+        self.assertGreaterEqual(len(blocks), 8)  # Consecutive KJV verses share a reading block.
         self.assertTrue(all(attrs.get("class") == "bf-reading" for attrs in blocks))
         for quote in ("And you hath he quickened", "For by grace are ye saved through faith",
                       "the Word was made flesh", "Christ died for our sins",
