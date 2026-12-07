@@ -66,6 +66,20 @@ Our recurring questions are practical: What happened? Who reports it? When was t
 
 Motives receive the same care. Documented authority, wealth, relationships, hardship, and sacrifice may matter to an investigation. Benefit alone does not establish fraud; suffering alone does not authenticate revelation. Disagreement with a religious claim does not provide a medical diagnosis or direct access to a founder's intentions.
 
+## Biblical Verdict
+
+**What does this teaching claim?** Islam confesses God's oneness and honors Jesus as Messiah and messenger, while Qur'an 4:171 rejects divine sonship and the ordinary Islamic reading of Qur'an 4:157–158 denies that Jesus' opponents crucified him. It also presents Muhammad's later prophetic authority as a governing revelation. These are claims about Jesus and the gospel—not a claim that Muslims lack religious seriousness or deny every teaching about Jesus. [Q2; Q3; Q4]
+
+**What does the New Testament teach?** John 1:1–18 identifies the Word as God who became flesh; Hebrews 1:1–4 presents the Son's unique divine identity and revelatory role. First Corinthians 15:1–19 proclaims Christ's death for our sins, burial, and resurrection as central to the gospel. Ephesians 2:1–10 describes salvation by God's grace through faith and works that follow as its fruit. From our evangelical, Trinitarian confession, Jesus is not merely a messenger pointing away from himself: he is the incarnate Son and risen Savior. [B1; B2; B3; B5]
+
+**Where is the fundamental contradiction?** These accounts cannot both describe Jesus' identity and saving work in the same sense. The New Testament announces the incarnate Son who died and rose for sinners; the ordinary Islamic account rejects central elements of that proclamation. Beyond the Message therefore does **not** regard the Islamic account as an interchangeable continuation of the apostolic gospel. Our Christian conclusion is that a later revelation contradicting these claims does not possess authority to replace them. Galatians 1:6–12 provides the governing Christian test; it is not a prediction naming Muhammad, and this judgment does not establish anyone's private motive. [Q3; Q4; B2; B4]
+
+**Why does this matter for knowing Christ and salvation?** The distinction is not merely how two traditions classify a prophet. If Jesus is the eternal Son whose death and resurrection reconcile sinners to God, then who he is and what he accomplished are indispensable to the gospel. Jesus' words in [John 14:6](https://www.biblegateway.com/passage/?search=John+14%3A6&version=KJV) and the apostolic witness in [Acts 4:12](https://www.biblegateway.com/passage/?search=Acts+4%3A12&version=KJV) anchor our conviction that salvation is through Christ alone. This is the clear Christian position of this ministry, not a historical inference that can be established simply by comparing two religious labels.
+
+**What should the reader investigate next?** Read Qur'an 4:171 and 4:157–158 alongside John 1:1–18 and 1 Corinthians 15:1–19. Then examine the reasons offered for Muhammad's prophetic authority in Case File 001. Ask which message preserves the original apostolic proclamation about Jesus, and examine the sources on both sides rather than taking either claim on assertion alone. [Q3; Q4; B1; B2]
+
+**An invitation to examine Christ.** Whether you already follow Jesus, practice Islam, or are still considering the evidence, we invite you to read the Gospel of John and the New Testament's resurrection testimony carefully. Our conviction is that Jesus Christ is the Son of God and the only Savior; our invitation is to encounter his claims directly, ask difficult questions, and consider what it would mean to trust him. We do not presume to know an individual reader's heart or final standing before God.
+
 ## Read compare and discuss
 
 For a first conversation, use three paired readings. Take one pair at a time and allow the other person to explain the source they recognize.

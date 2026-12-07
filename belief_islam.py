@@ -15,6 +15,7 @@ INTRO_CHAPTERS = (
     ("salvation", "Cross and grace", ("The cross resurrection and salvation",)),
     ("authority", "Scripture and authority", ("Scripture revelation and authority",)),
     ("history", "History and sources", ("Origins and the evidence we examine",)),
+    ("verdict", "Biblical Verdict", ("Biblical Verdict",)),
     ("discuss", "Read and discuss", ("Read compare and discuss",)),
     ("next", "Your next step", ("Continue the investigation",)),
     ("sources", "Sources", ("Sources and reading",)),
@@ -27,6 +28,7 @@ CASE_CHAPTERS = (
     ("explanations", "Explanations", ("The strongest Muslim argument", "Competing explanations", "Motives benefits and costs")),
     ("scripture", "Scripture", ("A biblical assessment",)),
     ("assessment", "Assessment", ("Findings and confidence", "Overall assessment")),
+    ("verdict", "Biblical Verdict", ("Biblical Verdict",)),
     ("discuss", "Discuss", ("Read compare and discuss", "Accuracy notes and further research")),
     ("sources", "Sources", ("Sources and reading",)),
 )

@@ -1,0 +1,78 @@
+name: Build & verify Islam Belief Files PDFs (editorial review)
+
+on:
+  push:
+    branches:
+      - editorial/biblical-verdict-islam-2026-12
+    paths:
+      - .github/workflows/belief-files-pdf-review.yml
+      - scripts/build_islam_intro_pdf.py
+      - scripts/build_islam_case_pdf.py
+      - belief_case_islam_00.md
+      - belief_case_islam_001.md
+
+permissions:
+  contents: write
+
+jobs:
+  pdf-parity:
+    if: github.repository == 'jLvRjay-coder/Prayer-Angel-App'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install review-only PDF tooling
+        run: python -m pip install reportlab==4.4.9 pymupdf==1.26.7
+      - name: Build both PDFs from the updated source manuscripts
+        run: |
+          python scripts/build_islam_intro_pdf.py
+          python scripts/build_islam_case_pdf.py
+      - name: Confirm verdict, source text, and PDF page integrity
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import fitz
+
+          for name, title, minimum in (
+              ("belief_case_islam_00", "Islam & biblical Christianity", 8000),
+              ("belief_case_islam_001", "Muhammad and the Prophetic Claim", 18000),
+          ):
+              markdown = Path(name + ".md").read_text(encoding="utf-8")
+              assert markdown.count("## Biblical Verdict") == 1, name + ": missing or duplicate verdict"
+              pdf = fitz.open(name + ".pdf")
+              pages = [page.get_text() for page in pdf]
+              full = "\n".join(pages)
+              assert len(pages) >= 3, (name, "incomplete PDF")
+              assert all(len(text.strip()) >= 60 for text in pages), (name, "blank or broken page")
+              assert "Biblical Verdict" in full, name + ": missing verdict in PDF"
+              assert "What does this teaching claim?" in full, name + ": missing first verdict question"
+              assert "What does the New Testament teach?" in full, name + ": missing NT standard"
+              assert "Where is the fundamental contradiction?" in full, name + ": missing contradiction"
+              assert "What should the reader investigate next?" in full, name + ": missing invitation to examine"
+              assert "Sources and reading" in full, name + ": missing bibliography"
+              assert len(full) > minimum, (name, len(full))
+              print(name, len(pages), "pages", len(full), "PDF text characters: VERIFIED")
+          PY
+      - name: Exercise Angel Chat Belief Files chapters and existing routes
+        env:
+          EMAIL_SIGNUPS_ENABLED: 'false'
+          EMAIL_DELIVERY_ENABLED: 'false'
+        run: |
+          python -m pip install -r requirements.txt
+          python -m unittest discover -s tests -p 'test_belief*.py' -v
+      - name: Commit reviewed PDF pair to draft branch only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add belief_case_islam_00.pdf belief_case_islam_001.pdf
+          if git diff --cached --quiet; then
+            echo "PDFs already match the current manuscripts."
+          else
+            git commit -m "Regenerate both Islam PDFs with Biblical Verdict chapters"
+            git push origin HEAD:refs/heads/editorial/biblical-verdict-islam-2026-12
+          fi
