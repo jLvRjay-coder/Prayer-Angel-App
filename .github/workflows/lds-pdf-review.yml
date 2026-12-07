@@ -1,4 +1,4 @@
-name: Verify LDS 002–011 inline readings and Biblical Verdict PDFs
+name: Verify LDS 002–012 inline readings and Biblical Verdict PDFs
 
 on:
   push:
@@ -17,6 +17,7 @@ on:
       - belief_case_009.md
       - belief_case_010.md
       - belief_case_011.md
+      - belief_case_012.md
       - belief_files.py
       - tests/test_lds_inline_readings.py
       - tests/test_belief_files.py
@@ -57,6 +58,7 @@ jobs:
               ("009", ("Helen Mar Kimball", "they twain shall be one flesh", "this life is in his Son")),
               ("010", ("Emmeline B. Wells", "Let the husband render unto the wife", "this life is in his Son")),
               ("011", ("Woodruff", "let your communication be", "an unchangeable priesthood")),
+              ("012", ("Jane Manning James", "male and female created he them", "one mediator between God and men")),
           ):
               stem = "belief_case_" + case
               md = Path(stem + ".md").read_text(encoding="utf-8")
@@ -94,10 +96,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add belief_case_002.pdf belief_case_003.pdf belief_case_004.pdf belief_case_005.pdf belief_case_006.pdf belief_case_007.pdf belief_case_008.pdf belief_case_009.pdf belief_case_010.pdf belief_case_011.pdf
+          git add belief_case_002.pdf belief_case_003.pdf belief_case_004.pdf belief_case_005.pdf belief_case_006.pdf belief_case_007.pdf belief_case_008.pdf belief_case_009.pdf belief_case_010.pdf belief_case_011.pdf belief_case_012.pdf
           if git diff --cached --quiet; then
             echo "Reviewed PDFs already match the manuscripts."
           else
-            git commit -m "Regenerate LDS 002-011 PDFs with Biblical Verdict readings"
+            git commit -m "Regenerate LDS 002-012 PDFs with Biblical Verdict readings"
             git push origin HEAD:"$GITHUB_REF"
           fi

@@ -238,7 +238,107 @@ The evangelical assessment is that the restriction lacks adequate biblical warra
 
 This completes the twelve numbered LDS investigations. The next resource is the separate Christian conversation guide: how to listen, define shared words, discuss the evidence honestly, explain the gospel, and maintain a relationship when agreement does not follow.
 
+## Biblical Verdict
+
+**What does this teaching claim?** For many decades, the Church of Jesus Christ of Latter-day Saints restricted priesthood ordination for men of Black African descent and denied temple endowment and sealing to Black women and men. This was not an unchanged rule from the Church's founding: Elijah Able held recognized priesthood in 1836. Brigham Young publicly associated the restriction with ancestry in 1852, and leadership statements in 1949 and 1969 defended it through appeals to divine authority. Jane Manning James repeatedly sought temple and family blessings that were withheld from her during her lifetime. In 1978 the Church removed the racial restrictions, and its present essay disavows earlier racial explanations and condemns racism. The records document belief, exclusion, change, and testimony; they do not independently verify a divine source for the restriction or its removal. [2-15]
+
+**What does the New Testament teach?** Genesis 1:27 affirms that humanity, male and female, is made in God's image. Acts 10:34–35 records Peter's recognition that God does not show favoritism based on nationality, while Galatians 3:26–29 locates believers' status as God's children and heirs in faith in Christ. Ephesians 2:18 describes shared access to the Father through Christ by the Spirit. James 2:1 warns against partiality, and Galatians 2:11 records Paul confronting Peter's conduct. Hebrews 10:19–22 grounds confident approach to God in Jesus' blood. These passages speak in their original contexts to human dignity, Gentile inclusion, gospel fellowship, and salvation; they do not narrate nineteenth- and twentieth-century LDS temple policies or settle every dispute about church offices. [18-23]
+
+**Where is the fundamental contradiction?** The mere fact that a religious policy changed **does not prove** a revelation false; biblical history includes developments in covenant administration. The doctrinal dispute is that a restriction on Black ancestry was presented as a divine rule governing access to ordinances described as eternally consequential, while this ministry's evangelical reading finds no such ancestry barrier in the apostolic gospel. Ancient Israel's lineage-based priesthood cannot simply be mapped onto a later exclusion of people identified as having Black African ancestry. The earlier religious justifications were publicly defended by senior leaders and are now disavowed in their racial explanations. A believer must still explain how the earlier claims of divine authority are to be evaluated; simply relabeling the entire history as private speculation does not account for the evidence. [2-12, 16, 18-23]
+
+**Why does this matter for knowing Christ and salvation?** The question reaches beyond who held a Church office. Black women and men were denied temple access within a religious system that links ordinances to family and eternal blessings. Jane Manning James's own petitions demonstrate how deeply that mattered to a faithful individual. The New Testament offers believers access to the Father through Jesus Christ, the one mediator, without a racial qualification. Beyond the Message therefore rejects ancestry as a condition of receiving Christ's saving grace, while distinguishing this Christian conviction from the historical question of what each LDS leader knew or believed. Today's Latter-day Saints do not inherit personal guilt for earlier policies, and Christians must examine racism in their own institutions by the same standard. [6-8, 15, 17, 20-23]
+
+**What should the reader investigate next?** Compare Elijah Able's 1836 certificate with Brigham Young's February 1852 recorded speech. Read Jane Manning James's December 1884 request and the 1894 record of refusal, alongside the 1949 and 1969 leadership statements. Keep the June 1, 1978 reported meeting, June 8 letter, June 9 media release, and September 30 conference acceptance in their proper order; then compare the later Church disavowal with what earlier leaders asserted. The three guided comparisons below present Genesis 1:27, Acts 10:34–35, Galatians 3:26–29, James 2:1, Galatians 2:11, Hebrews 10:19, and Ephesians 2:8–10 directly for study. [2-23]
+
+**An invitation to examine Christ.** If you are a Latter-day Saint, we invite you to describe how you understand the 1978 revelation and your Church's current rejection of racial explanations. We want to hear that sincerely, without assigning you blame for previous generations or using Black believers' pain to score points. We also invite you to examine the New Testament's testimony about Jesus Christ, who gives his people access to God and makes them heirs of the promise by grace. Our theological conclusion is clear; respect and truthful listening remain part of the invitation.
+
 ## Read compare and discuss
+
+**Read the central biblical passages here.** Scripture quotations are from the **King James Version (KJV)**, with verse numbers. **LDS statements, historical records, and personal accounts are summarized in plain language rather than invented as verbatim quotations.** Original-source links remain below for verification. These comparisons distinguish what a record shows, what a leader claimed God required, what a member experienced, and the theological conclusion drawn by Beyond the Message.
+
+### Comparison 01 — What does an ancestry restriction mean alongside the biblical witness?
+
+**What the historical and LDS sources establish — origins and present teaching (plain-language summary).** Elijah Able's March 1836 elder's license is an early record of recognized Black priesthood, while later records describe his exclusion from temple endowment. Brigham Young's February 1852 legislative speech associated people of Black African ancestry with a priesthood restriction and a theological explanation involving Cain. Official leadership explanations in 1949 and 1969 defended the restriction as divinely grounded. The present Church essay acknowledges the past restrictions, disavows explanations claiming racial inferiority, curses expressed in skin color, or premortal unfaithfulness, and condemns racism. These positions should not be presented as unchanged across time. Nor should ancestry distinctions in ancient Israel automatically be equated with a modern racial classification. [2-5, 9-11, 16]
+
+**Genesis 1:27 (KJV), complete verse.** [18]
+
+> 1:27 — So God created man in his own image, in the image of God created he him; male and female created he them.
+
+**Acts 10:34–35 (KJV), complete verses.** [19]
+
+> 10:34 — Then Peter opened his mouth, and said, Of a truth I perceive that God is no respecter of persons:
+> 10:35 — But in every nation he that feareth him, and worketh righteousness, is accepted with him.
+
+**James 2:1 (KJV), complete verse.** [22]
+
+> 2:1 — My brethren, have not the faith of our Lord Jesus Christ, the Lord of glory, with respect of persons.
+
+**Understand the context.** Genesis affirms human dignity in God's image. Peter's statement occurs as he learns that Gentiles are received, while James rebukes partiality among Christian believers. Those are not precise descriptions of modern racial categories or comprehensive rules about every ecclesiastical office. They are, however, serious reasons to examine any ancestry-based exclusion from blessings associated with Christian belonging.
+
+**Examine the difference.** Recognized early Black priesthood holders complicate a claim that the exclusion existed without exception from the beginning. Later senior-leader explanations cannot be treated as mere anonymous rumors, yet the present Church explicitly rejects their racial rationales. The source question is what was taught and practiced; the theological question is whether Scripture authorizes that treatment of people.
+
+**The biblical connection.** Beyond the Message understands all people as image-bearers and rejects racial favoritism as a basis for withholding the saving access Christ provides. This Christian objection does not depend on denying that the LDS Church has changed its official position.
+
+**A question to consider.** What biblical passage would positively justify excluding people of Black African descent from priesthood or temple blessings described as vital to eternal family life, and how would that claim account for Elijah Able's earlier ordination?
+
+### Comparison 02 — Who has access to the promised inheritance in Christ?
+
+**What the records say — Jane Manning James's own request (plain-language summary).** In 1884 Jane Manning James asked to receive temple endowment and adoption into Joseph Smith's family, reasoning from the promises of her faith and God's blessings through Abraham. Later Church records describe repeated petitions and an unusual 1894 sealing performed by proxy in which she was assigned a **servant** relationship rather than the requested family relationship. She did not receive her own endowment or requested sealing during her lifetime; later proxy ordinances were performed in 1979. Woodruff's October 1894 journal records a renewed request and refusal tied to a racial religious explanation. Her ongoing LDS faith should not be used to deny the significance of what she requested. [6-8]
+
+**Galatians 3:26–29 (KJV), complete verses.** [20]
+
+> 3:26 — For ye are all the children of God by faith in Christ Jesus.
+> 3:27 — For as many of you as have been baptized into Christ have put on Christ.
+> 3:28 — There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus.
+> 3:29 — And if ye be Christ's, then are ye Abraham's seed, and heirs according to the promise.
+
+**Ephesians 2:18 (KJV), complete verse.** [20]
+
+> 2:18 — For through him we both have access by one Spirit unto the Father.
+
+**Hebrews 10:19 (KJV), complete verse.** [21]
+
+> 10:19 — Having therefore, brethren, boldness to enter into the holiest by the blood of Jesus,
+
+**Understand the context.** Galatians describes believers' identity as heirs in Christ. Ephesians concerns Jews and Gentiles reconciled to God through Christ; Hebrews calls believers to approach God because of Christ's saving work. The passages address the people of God and their saving access, not the full historical history of LDS endowment and sealing procedures.
+
+**Examine the difference.** A faithful person's ability to join a community or receive baptism does not automatically mean that community provided equal access to every ordinance it called eternally important. James made a concrete request and was denied it; the servant sealing was not what she sought. Later proxy ordinances are historically relevant but do not retroactively give her the experience denied in life.
+
+**The biblical connection.** In the evangelical reading offered here, the inheritance promised to God's children is received in Christ, not through racial eligibility for a later temple system. His saving work makes access to the Father possible for believers without dividing them by ancestry.
+
+**A question to consider.** What does Jane Manning James's own petition reveal about the difference between being welcomed as a member and receiving every blessing a religious community describes as necessary?
+
+### Comparison 03 — How should Christians assess leaders who revise an earlier claimed divine teaching?
+
+**What the documents record — claimed authority, correction, and the 1978 change (plain-language summary).** The transmitted 1949 statement and published 1969 letter defended the race restriction as connected to God's will, not only to private opinion. Official Declaration 2 describes a June 1, 1978 meeting and a June 8 letter opening priesthood ordination to eligible men regardless of race or color and extending temple blessings to affected members and families; public release followed June 9 and formal conference acceptance September 30. Bruce R. McConkie urged listeners in August 1978 to set aside conflicting earlier statements, including his own, but the whole speech includes additional speculation. Modern LDS disavowal of prior racial explanations is significant; it should not be restated as a specific formal apology or as full disclosure of the restriction's origin. Darius Gray's later reflections call for listening to members affected by racism. [2, 9-15]
+
+**Galatians 2:11 (KJV), complete verse.** [20]
+
+> 2:11 — But when Peter was come to Antioch, I withstood him to the face, because he was to be blamed.
+
+**1 John 4:1 (KJV), complete verse.** [22]
+
+> 4:1 — Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
+
+**1 Timothy 2:5 (KJV), complete verse.** [21]
+
+> 2:5 — For there is one God, and one mediator between God and men, the man Christ Jesus;
+
+**Ephesians 2:8–10 (KJV), complete verses.** [23]
+
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+> 2:9 — Not of works, lest any man should boast.
+> 2:10 — For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.
+
+**Understand the context.** Paul rebuked Peter for conduct that compromised gospel fellowship, showing that a recognized leader may need correction. John commands discernment, and Paul and Hebrews locate mediation and salvation in Christ. These verses do not prove what any LDS leader privately experienced in 1978; they supply a standard for examining claimed religious authority and the treatment of believers.
+
+**Examine the difference.** Admitting that a leader's earlier explanation was wrong is meaningful, but it also prompts the question of what evidence distinguishes revelation from inherited prejudice at the moment the teaching is imposed. Claiming authority from the current leader alone cannot independently verify why an earlier racial restriction was attributed to God. Criticism must also avoid inventing conscious bad faith where the documentary record shows a sincere conviction rather than an admitted scheme.
+
+**The biblical connection.** Beyond the Message calls churches to test their own claims, confess wrongs, oppose favoritism, and trust the one mediator, Jesus Christ, for salvation. That standard applies to evangelical history as well as LDS history.
+
+**A question to consider.** When an authoritative religious explanation is later rejected, what would make a response genuinely accountable to those harmed, and how does Christ's gospel guide correction rather than mere institutional self-defense?
+
+**For deeper verification, if you choose.** Elijah Able's record, Jane Manning James's petition, the leadership statements, Official Declaration 2, Black LDS voices, and complete KJV chapters remain linked below. They are optional further reading; the essential comparisons are here.
 
 1. Why must priesthood ordination and women's temple access both appear in the investigation?
 2. What does Able's license establish, and which larger claims would go beyond it?
@@ -249,6 +349,7 @@ This completes the twelve numbered LDS investigations. The next resource is the 
 7. What standard would help a believer recognize when an authoritative religious explanation needs correction?
 8. Read Galatians 2:11-21 and James 2:1-9. How should the same standard be applied in your own Christian community?
 9. How can you ask about this history without assigning personal blame to an LDS friend or treating a Black believer as an illustration rather than a person?
+
 
 ## Accuracy notes and further research
 
