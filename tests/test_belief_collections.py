@@ -38,9 +38,10 @@ class CollectionContentTests(unittest.TestCase):
     def test_islam_landing_only_offers_published_readers(self):
         document = Document(islam_library_html(href))
         links = [parse_qs(urlsplit(attrs["href"]).query) for tag, attrs in document.elements if tag == "a"]
-        self.assertEqual([link["case"][0] for link in links if "case" in link], ["00", "001", "002", "003", "004", "005"])
+        self.assertEqual([link["case"][0] for link in links if "case" in link], ["00", "001", "002", "003", "004", "005", "006", "007", "008", "009", "010", "011", "012", "conversation"])
         self.assertTrue(all(link.get("collection") == ["islam"] for link in links if "case" in link))
-        self.assertIn("Cases 001–005 are available", document.text)
+        self.assertIn("Cases 001–012", document.text)
+        self.assertIn("A Christian Conversation Guide for Muslim Friends", document.text)
         self.assertIn("Research Packet 001", document.text)
 
     def test_every_published_section_and_source_is_preserved_and_ships(self):
@@ -49,7 +50,10 @@ class CollectionContentTests(unittest.TestCase):
             mapped = [name for _, _, names in case["chapters"] for name in names]
             self.assertEqual(len(mapped), len(set(mapped)))
             self.assertEqual(set(mapped), set(sections) - {"Collection notes"})
-            registry = re.findall(r"^\*\*([A-Z]+\d+)\*\*", sections["Sources and reading"], re.M)
+            if case_id == "conversation":
+                registry = re.findall(r"^\*\*\[(\d+)\]\*\*", sections["Sources and reading"], re.M)
+            else:
+                registry = re.findall(r"^\*\*([A-Z]+\d+)\*\*", sections["Sources and reading"], re.M)
             self.assertEqual(registry, list(case["source_ids"]))
             self.assertEqual(len(registry), case["sources"])
             all_sources = Document(reader_html(href, "sources", case_id=case_id, collection="islam"))
@@ -147,7 +151,7 @@ class CollectionAppTests(unittest.TestCase):
 
     def test_unknown_scopes_and_unpublished_case_ids_recover_without_opening_another_collection(self):
         for params, expected in (({"collection": "untrusted", "case": "002"}, "Choose a collection"),
-                                 ({"collection": "islam", "case": "006"}, "The collection is growing"),
+                                 ({"collection": "islam", "case": "013"}, "Complete Islam collection"),
                                  ({"collection": "islam", "case": "conversation"}, "The collection is growing"),
                                  ({"collection": "lds", "case": "001"}, "The First Vision")):
             self.at.query_params.clear()
