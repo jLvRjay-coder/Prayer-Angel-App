@@ -82,15 +82,84 @@ Motives receive the same care. Documented authority, wealth, relationships, hard
 
 ## Read compare and discuss
 
-For a first conversation, use three paired readings. Take one pair at a time and allow the other person to explain the source they recognize.
+These three guided comparisons put the key passages directly in front of you. Read each text first, then the brief context, the doctrinal difference, and the Christian conclusion. You do not need to leave the study to follow the argument. The Qur'anic readings below reproduce Marmaduke Pickthall's 1930 English translation of the meaning; the New Testament readings use the King James Version (KJV). Translation is not the same as the original Arabic or Greek. Source links remain available for checking wider context and other interpretations.
 
-1. Read Qur'an 112 and John 1:1-18. What does each passage affirm about God, and where do the claims diverge? [Q1; B1]
-2. Read Qur'an 4:157-158 and 1 Corinthians 15:1-19. What is asserted about Jesus' death, and what kind of evidence would help evaluate the disagreement? [Q4; B2]
-3. Read Qur'an 39:53, Sahih Muslim 2816c, and Ephesians 2:1-10. How are mercy, human response, good works, and Christ's role understood? [Q6; H3; B3]
+### Comparison 01 — Who is God, and who is Jesus?
 
-Ask which question matters most to your conversation partner. Clarify a term before disputing it. State the Christian disagreement plainly and allow the person to disagree. Respect a request to end the discussion. First Peter 3:15-16 joins giving reasons with gentleness, respect, and a good conscience. [B6]
+**Qur'an 112:1–4 — Pickthall, complete chapter.** [Q1]
 
-For personal study or a small group, write one claim in a single sentence. Record its source, distinguish direct quotation from paraphrase, list the evidence that would strengthen or weaken it, and identify what remains unresolved. The aim is an accountable judgment, with room to correct a mistake.
+> 112:1 — Say: He is Allah, the One!
+> 112:2 — Allah, the eternally Besought of all!
+> 112:3 — He begetteth not nor was begotten.
+> 112:4 — And there is none comparable unto Him.
+
+**Qur'an 4:171 — Pickthall, complete verse.** [Q3]
+
+> O People of the Scripture! Do not exaggerate in your religion nor utter aught concerning Allah save the truth. The Messiah, Jesus son of Mary, was only a messenger of Allah, and His word which He conveyed unto Mary, and a spirit from Him. So believe in Allah and His messengers, and say not "Three" - Cease! (it is) better for you! - Allah is only One Allah. Far is it removed from His Transcendent Majesty that He should have a son. His is all that is in the heavens and all that is in the earth. And Allah is sufficient as Defender.
+
+**John 1:1 (KJV), complete verse.** [B1]
+
+> In the beginning was the Word, and the Word was with God, and the Word was God.
+
+**John 1:14 (KJV), complete verse.** [B1]
+
+> And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.
+
+**Understand the context.** Qur'an 112 centers on God's uniqueness. Qur'an 4:171 addresses the People of the Scripture and recognizes Jesus as Messiah and messenger while rejecting divine sonship and language about "Three." John's opening identifies the Word as both with God and God, then says the Word became flesh. Historic Trinitarian Christianity does not mean three gods or a physical act of divine procreation. The Qur'anic objection and the Christian confession must each be represented as their adherents understand them.
+
+**Examine the difference.** Both affirm divine oneness, but the New Testament gives Jesus an eternal, divine identity that the ordinary Islamic account does not affirm. Calling both positions "belief in Jesus" does not settle this disagreement. [Q1; Q3; B1; B5]
+
+**The biblical connection.** In this ministry's evangelical and Trinitarian reading, Jesus is the eternal Son and incarnate Word, not merely one messenger among others. Who Jesus is determines the authority of his gospel and the meaning of his saving work.
+
+**A question to consider.** If the Word was God and became flesh, what would that mean for how you listen to Jesus and evaluate later teaching about him?
+
+### Comparison 02 — Did Jesus die and rise again?
+
+**Qur'an 4:157–158 — Pickthall, complete verses.** [Q4]
+
+> 4:157 — And because of their saying: We slew the Messiah, Jesus son of Mary, Allah's messenger - they slew him not nor crucified him, but it appeared so unto them; and lo! those who disagree concerning it are in doubt thereof; they have no knowledge thereof save pursuit of a conjecture; they slew him not for certain.
+> 4:158 — But Allah took him up unto Himself. Allah was ever Mighty, Wise.
+
+**1 Corinthians 15:3–4 (KJV), complete verses.** [B2]
+
+> 15:3 — For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;
+> 15:4 — And that he was buried, and that he rose again the third day according to the scriptures:
+
+**Understand the context.** The Qur'anic passage responds to a claim about killing Jesus. Its ordinary Islamic interpretation denies his crucifixion by his enemies and affirms God's raising him; the text does not specify a substitute. Paul presents Jesus' saving death, burial, and resurrection as the gospel he received and proclaimed, not a secondary detail. Interpretations of Qur'an 4:157 differ, so a reader can examine the whole passage and the sources linked below without losing the central comparison.
+
+**Examine the difference.** On these ordinary readings the texts make incompatible claims about an event central to Christianity. Historical arguments for the New Testament account must be assessed separately; a doctrinal conflict is not itself proof of a person's motive.
+
+**The biblical connection.** Christianity's gospel is not simply that Jesus was a respected teacher. It is that the divine Son died for our sins and rose again. Beyond the Message affirms that saving death and resurrection as essential to reconciliation with God. [B2; B4]
+
+**A question to consider.** If Christ did not die for sins and rise again, what would remain of Paul's gospel in 1 Corinthians 15?
+
+### Comparison 03 — How do mercy, deeds, and salvation relate?
+
+**Qur'an 39:53 — Pickthall, complete verse.** [Q6]
+
+> Say: O My slaves who have been prodigal to their own hurt! Despair not of the mercy of Allah, Who forgiveth all sins. Lo! He is the Forgiving, the Merciful.
+
+**Qur'an 99:6–8 — Pickthall, complete verses.** [Q7]
+
+> 99:6 — That day mankind will issue forth in scattered groups to be shown their deeds.
+> 99:7 — And whoso doeth good an atom's weight will see it then,
+> 99:8 — And whoso doeth ill an atom's weight will see it then.
+
+**Ephesians 2:8–10 (KJV), complete verses.** [B3]
+
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+> 2:9 — Not of works, lest any man should boast.
+> 2:10 — For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.
+
+**Understand the context.** Qur'an 39 emphasizes mercy and repentance; Qur'an 99 portrays accountability for deeds. A report in Sahih Muslim 2816c also teaches that entry into paradise requires God's mercy rather than merit alone; that is a summary of the transmitted report, not a verbatim English quotation. Ephesians 2 places rescue by God's grace before the good works for which believers are created in Christ. We should not claim Muslims believe that God's mercy is irrelevant or that Christians believe good works do not matter. [H3; B3]
+
+**Examine the difference.** The deeper theological question is not whether mercy, repentance, and obedience matter, but whether reconciliation with God is grounded in Christ's death and resurrection and received by grace through faith in him. The evangelical Christian answer is yes.
+
+**The biblical connection.** In Ephesians, good works follow God's saving gift; they are not the purchase price of justification. This ministry proclaims that gift through Jesus Christ alone. [B2; B3]
+
+**A question to consider.** When you think about standing before God, what are you trusting to make you right with him?
+
+**For further verification, not required reading.** The source register below links the Qur'anic passages in Arabic and alternative translations, Sahih Muslim 2816c, and the full KJV chapters. We invite readers to verify every quotation and examine the surrounding verses. The quotations above are from public-domain English editions in the United States; English renderings of the Qur'an remain translations of meaning, not replacements for the Arabic.
 
 ## Continue the investigation
 
