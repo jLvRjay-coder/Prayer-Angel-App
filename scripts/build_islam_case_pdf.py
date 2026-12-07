@@ -1,4 +1,4 @@
-"""Render Islam Cases 001–005 PDFs from their canonical Markdown.
+"""Render Islam Cases 001–012 and their closing guide from canonical Markdown.
 
 Review/build dependency: reportlab. The app reads checked-in PDFs.
 The manuscripts remain canonical.
@@ -213,9 +213,21 @@ if __name__ == "__main__":
         ("003", "The Qur'an and Earlier Scripture: Torah, Gospel, and the Claim of Corruption"),
         ("004", "Jesus in the Qur'an and the New Testament: Identity, Crucifixion, and Resurrection"),
         ("005", "Sin, Mercy, Grace, and Salvation in Islam and Biblical Christianity"),
+        ("006", "Hadith, Sunnah, and Religious Authority: How Prophetic Reports Shape Islam"),
+        ("007", "Sharia, Fiqh, and the Schools of Islamic Law"),
+        ("008", "Women, Marriage, and Family in Islamic Scripture and Law"),
+        ("009", "Jihad, War, Peace, and the Ethics of Religious Violence"),
+        ("010", "Apostasy, Religious Freedom, and the Right of Conscience in Islam"),
+        ("011", "The Last Day, Jesus' Return, and Judgment in Islamic and Christian Teaching"),
+        ("012", "Prayer, Worship, Intercession, and Access to God in Islam and Christianity"),
+        ("conversation", "A Christian Conversation Guide for Muslim Friends"),
     ):
-        CASE_ID = number
+        CASE_ID = "Guide" if number == "conversation" else number
         CASE_TITLE = title
-        SOURCE = ROOT / f"belief_case_islam_{number}.md"
-        OUTPUT = ROOT / f"belief_case_islam_{number}.pdf"
+        if number == "conversation":
+            SOURCE = ROOT / "belief_conversation_islam.md"
+            OUTPUT = ROOT / "belief_conversation_islam.pdf"
+        else:
+            SOURCE = ROOT / f"belief_case_islam_{number}.md"
+            OUTPUT = ROOT / f"belief_case_islam_{number}.pdf"
         build()
