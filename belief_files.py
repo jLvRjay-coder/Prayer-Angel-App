@@ -481,7 +481,7 @@ def markdown_html(markdown, href=None, *, sources=False, case_id=CASE_ID, collec
             continue
         else:
             paragraph = [line]
-            while i + 1 < len(lines) and lines[i + 1].strip() and not re.match(r"^(#|\||- |\d+\. )", lines[i + 1].strip()):
+            while i + 1 < len(lines) and lines[i + 1].strip() and not re.match(r"^(#|\||>|- |\d+\. )", lines[i + 1].strip()):
                 i += 1
                 paragraph.append(lines[i].strip())
             text = " ".join(paragraph)
