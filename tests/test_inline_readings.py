@@ -102,7 +102,7 @@ class InlineReadingTests(unittest.TestCase):
         sections = manuscript_sections("004", collection="islam")
         self.assertIn("Exhibit six The first-century execution and the Roman setting", sections)
         self.assertIn("Exhibit seven Resurrection testimony and its limits", sections)
-        self.assertIn("Roman crucifixion", sections["Overall assessment"])
+        self.assertIn("Roman execution", sections["Overall assessment"])
         discussion = sections["Read compare and discuss"]
         self.assertEqual(discussion.count("### Comparison "), 3)
         for phrase in ("Qur'an 4:157", "John 1:1", "Christ died for our sins",
