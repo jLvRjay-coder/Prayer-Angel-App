@@ -201,6 +201,22 @@ From this project's Christian perspective, the biblical promise is that God save
 
 **What does the New Testament teach?** Second Peter 1:4 calls believers participants in the divine nature; Romans 8:16–17 names them God's children and joint-heirs with Christ; and 1 John 3:2 anticipates their likeness to him. These promises are substantial, not mere figures of speech about being nicer people. John 1:1–3 and Colossians 1:16–17 also identify the Son with the work of the eternal Creator, while Ephesians 2:8–10 makes salvation a gift of grace that bears fruit in good works. This is the evangelical and Trinitarian Christian reading that guides Beyond the Message. [20, 22]
 
+**The Scripture in context — read here (KJV).**
+
+**2 Peter 1:4 (KJV), complete verse.**
+
+> 1:4 — Whereby are given unto us exceeding great and precious promises: that by these ye might be partakers of the divine nature, having escaped the corruption that is in the world through lust.
+
+**Isaiah 43:10 (KJV), complete verse.**
+
+> 43:10 — Ye are my witnesses, saith the LORD, and my servant whom I have chosen: that ye may know and believe me, and understand that I am he: before me there was no God formed, neither shall there be after me.
+
+**Ephesians 2:8 (KJV), complete verse.**
+
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+
+**Understand the connection.** Participation in God's life is a real biblical promise, but Isaiah distinguishes the eternal God from any other deity formed before or after him. Grace is God's gift. The Christian objection concerns the Creator's identity, not the hope of becoming like Christ. The LDS claim is summarized above; these passages supply the ministry's Christian standard, and the three guided comparisons below develop the context further.
+
 **Where is the fundamental contradiction?** The mere promise of becoming like God is **not** the contradiction: historic Christians, including Athanasius, have spoken of genuine participation in divine life. The disagreement becomes fundamental where the teaching implies that God's own deity was attained through a former mortal history or that human intelligence exists as an uncreated reality alongside him. Under this ministry's Christian reading, the Father has always been God and creatures receive life and glory from the one eternal Creator. Similar words about glory and sonship do not resolve that difference. These are competing theological claims; the historical sermons establish that Smith taught them, not that their supernatural assertions have been independently proved. [3-4, 7-12, 15-20, 22]
 
 **Why does this matter for knowing Christ and salvation?** If the identity of God changes, the meaning of the Son, creation, and our hoped-for union with God also changes. The gospel calls us to trust the eternal Son who saves sinners and shares his inheritance with them; it does not make our acceptance with God depend on becoming a separate uncreated deity. Latter-day Saints affirm the necessity of Jesus and grace, so the real question is how exaltation, covenant ordinances, and eternal marriage relate to his saving work. Beyond the Message confesses salvation through Christ alone, by grace through faith, with obedience as its fruit. [2, 6, 14, 20, 22]
