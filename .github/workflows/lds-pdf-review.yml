@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - 'editorial/lds-biblical-verdict-*'
+      - 'editorial/lds-conversation-guide-*'
     paths:
       - .github/workflows/lds-pdf-review.yml
       - scripts/build_lds_case_pdfs.py
