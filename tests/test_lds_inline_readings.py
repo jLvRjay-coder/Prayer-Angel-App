@@ -73,7 +73,7 @@ class LdsVerdictAndReadingsTests(unittest.TestCase):
             "009": ("Helen Mar Kimball", "they twain shall be one flesh",
                     "believe not every spirit", "this life is in his Son"),
             "010": ("Emmeline B. Wells", "Let the husband render unto the wife",
-                    "If any provide not for his own", "this life is in his Son"),
+                    "But if any provide not for his own", "this life is in his Son"),
         }.items():
             discuss = Document(reader_html(href, "discuss", case_id=id)).text
             for phrase in phrases:
