@@ -23,6 +23,7 @@ CHAPTERS = (
     ("explanations", "Explanations", ("The strongest LDS argument", "Competing explanations", "Motives benefits and costs")),
     ("scripture", "Scripture", ("A biblical assessment",)),
     ("assessment", "Assessment", ("Findings and confidence", "Overall assessment")),
+    ("verdict", "Biblical Verdict", ("Biblical Verdict",)),
     ("discuss", "Discuss", ("Read compare and discuss", "Accuracy notes and further research")),
     ("sources", "Sources", ("Sources and reading",)),
 )
@@ -34,6 +35,7 @@ ABRAHAM_CHAPTERS = (
     ("explanations", "Explanations", ("The strongest LDS argument", "Competing explanations", "Motives benefits and costs")),
     ("scripture", "Scripture", ("A biblical assessment",)),
     ("assessment", "Assessment", ("Findings and confidence", "Overall assessment")),
+    ("verdict", "Biblical Verdict", ("Biblical Verdict",)),
     ("discuss", "Discuss", ("Read compare and discuss", "Accuracy notes and further research")),
     ("sources", "Sources", ("Sources and reading",)),
 )
