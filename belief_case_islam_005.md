@@ -416,3 +416,84 @@ Historical and textual research can illuminate what each community believes and 
 - **Personal motive:** disagreements over divine revelation do not prove a Muslim's dishonesty or grant a Christian insight into another person's ultimate fate.
 - **Translation:** Islamic texts are summarized in attributed plain language rather than misleadingly quoted as one modern English translation; KJV biblical excerpts are identified and complete within the selected range.
 
+## Sources and reading
+
+**Source review: December 6, 2026.** Source codes distinguish Qur'anic passages (Q), Sunni transmitted reports (H), a later Sunni commentary (I), specialist scholarship (M), and King James Version biblical passages (B). Qur'anic and hadith teachings are summarized rather than quoted from any particular copyrighted modern translation. Christian KJV readings appear within the Biblical Verdict and guided comparisons, with verse numbers. The links below are **optional** ways to inspect wider context or verify attributions.
+
+### Qur'anic primary passages
+
+**Q1** Qur'an 39:53–54. Call not to despair of God's mercy, followed by an appeal to turn back and submit before punishment. The passage should not be truncated to erase repentance or forgiveness. [Read context](https://quran.com/39/53-54)
+
+**Q2** Qur'an 4:110. Wrongdoing, seeking forgiveness, and finding God forgiving and merciful. A description of divine response, not an individual heavenly ledger. [Read](https://quran.com/4/110)
+
+**Q3** Qur'an 6:54. God's self-described mercy, repentance, and putting matters right after wrongdoing. [Read](https://quran.com/6/54)
+
+**Q4** Qur'an 2:82. Those who believe and work righteousness and the promise of Paradise; belief and deeds appear together. [Read](https://quran.com/2/82)
+
+**Q5** Qur'an 23:102–103. Heavy and light scales in relation to success and loss at judgment; does not assign a percentage cutoff. [Read](https://quran.com/23/102-103)
+
+**Q6** Qur'an 99:7–8. Even very small good and bad actions are brought into view. A moral accountability passage, not a fully specified mathematical formula of salvation. [Read](https://quran.com/99/7-8)
+
+**Q7** Qur'an 21:47. Scales of justice and the absence of wrongdoing in divine judgment. [Read](https://quran.com/21/47)
+
+**Q8** Qur'an 4:48 and 4:116. The seriousness of associating partners with God and the language of divine forgiveness of other sins. Reading with repentance passages is necessary for the traditional distinction involving a person's final state. [4:48](https://quran.com/4/48) · [4:116](https://quran.com/4/116)
+
+**Q9** Qur'an 25:68–71. Grave wrongdoing, repentance, faith, righteous action, and the possibility of transformative forgiveness. Not a guarantee that no ethical amendment is necessary. [Read](https://quran.com/25/68-71)
+
+**Q10** Qur'an 2:37 and 2:286. Adam receiving words and God's acceptance of his repentance; believers' prayer concerning burden, pardon and mercy. These passages do not themselves describe a uniform Christian theory of original sin. [2:37](https://quran.com/2/37) · [2:286](https://quran.com/2/286)
+
+**Q11** Qur'an 6:164. Principle that no person bears another's burden of sin; important for Muslim discussions of moral responsibility. [Read](https://quran.com/6/164)
+
+**Q12** Qur'an 10:62–64. Comfort, lack of fear and grief for God's friends, and good news; prevents an unsupported claim that Islam has no promise of hope. [Read](https://quran.com/10/62-64)
+
+**Q13** Qur'an 3:135–136. Remembering God, seeking forgiveness after wrong, and resisting persistence in acknowledged wrongdoing. [Read](https://quran.com/3/135-136)
+
+**Q14** Qur'an 4:17–18. The timing of repentance and warning about seeking it only at the end of life. Interpretation of the relevant circumstances varies. [Read](https://quran.com/4/17-18)
+
+**Q15** Qur'an 7:8–9. Weighing and consequences in the final reckoning; to be read alongside God's mercy and repentance. [Read](https://quran.com/7/8-9)
+
+**Q16** Qur'an 53:32. Acknowledgment of divine forgiveness and warning against boasting in personal purity. Relevant to the limits of proud reliance on personal moral achievement. [Read](https://quran.com/53/32)
+
+### Sunni transmitted reports
+
+**H1** Sahih al-Bukhari 6463, *To make the Heart Tender (Ar-Riqaq)*, Book 81, Hadith 52. The transmitted saying that deeds alone do not save even the Prophet without God's mercy, while calling for sincere and steady good action. It is **not** a theology of earning salvation independently from mercy. As hadith, it is a later religiously authoritative Sunni transmission rather than a contemporary recording. [Read](https://sunnah.com/bukhari:6463)
+
+**H2** Sahih Muslim 2581, *The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship*, Book 45, Hadith 77. The 'bankrupt' account about a worshiper who harms others and faces claims against his good deeds. It underlines interpersonal justice; the narrative is not a chart documenting each person's eternal judgment. [Read](https://sunnah.com/muslim:2581)
+
+### Sunni exegetical interpretation
+
+**I1** Tafsir Ibn Kathir, commentary on Qur'an 39:53. Discusses broad mercy and the Islamic tradition's relationship between forgiveness, *shirk* and repentance. A later influential Sunni commentary, not verbatim wording supplied by the Qur'an nor an interpretation shared identically by every Muslim. [Read commentary](https://quran.com/39%3A53/tafsirs/en-tafisr-ibn-kathir)
+
+### Specialist academic and contextual sources
+
+**M1** Atif Khalil, “Atonement, Returning, and Repentance in Islam,” *Religions* 14, no. 2 (2023), article 168, DOI 10.3390/rel14020168. Focuses especially on classical Sufi literature to examine *tawba*, returning to God, remorse, reform, making amends, and mercy. The author's emphasis should not be mistaken for a universal description of every school. [Read journal article](https://www.mdpi.com/2077-1444/14/2/168)
+
+**M2** *Ethics in Islam*, *St Andrews Encyclopaedia of Theology*. Scholarly discussion of Islamic ethics, mercy (*rahma*), human weakness, repentance and moral responsibility. Its treatment of ethical traditions illuminates major themes without acting as a substitute for a Qur'anic verse or every Muslim's personal conviction. [Read encyclopedia](https://www.saet.ac.uk/Islam/Ethics)
+
+**M3** Zohreh Nosrat Kharazmi and Zeinab Ghasemitari, “Salvation/Soteriology in Islam,” *The Encyclopedia of Philosophy of Religion*, first published November 16, 2021, DOI 10.1002/9781119009924.eopr0347. Scholarly overview emphasizes the relationship of faith and deeds, social accountability and repentance; it does not erase internal Islamic diversity or serve as a supernatural judgment. [Read scholarly record](https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119009924.eopr0347)
+
+### Biblical comparison: King James Version
+
+**B1** Ephesians 2:1–10 (KJV). God's grace through faith, salvation as gift, and the good works for which believers are made. **Verses 8–10 printed in this Verdict and Comparison 02.** [Read full context](https://www.biblegateway.com/passage/?search=Ephesians+2%3A1-10&version=KJV)
+
+**B2** Romans 3:21–26 (KJV). Universal sin, justification, grace, redemption in Christ Jesus and the significance of his blood. **Verses 23–26 printed in Comparison 03; verses 23–24 in the Verdict.** [Read full context](https://www.biblegateway.com/passage/?search=Romans+3%3A21-26&version=KJV)
+
+**B3** Titus 3:3–7 (KJV). God's kindness, mercy, regeneration and renewal through Jesus Christ, rather than a saving claim based on human righteous deeds. **Verses 4–7 printed in Comparison 01.** [Read full context](https://www.biblegateway.com/passage/?search=Titus+3%3A3-7&version=KJV)
+
+**B4** 1 John 1:8–9 (KJV). The rejection of a false claim to sinlessness and God's promise to forgive those who confess. **Both verses printed in Comparison 01.** [Read](https://www.biblegateway.com/passage/?search=1+John+1%3A8-9&version=KJV)
+
+**B5** James 2:14–26 (KJV). The ethical claims of living faith, including obligations to a neighbor who lacks basic necessities. **Verses 15–18 printed in Comparison 02.** [Read full context](https://www.biblegateway.com/passage/?search=James+2%3A14-26&version=KJV)
+
+**B6** Romans 5:6–11 (KJV). God's love in Christ's death for sinners and reconciliation by his blood, death and life. **Verses 8–10 printed in Comparison 03.** [Read full context](https://www.biblegateway.com/passage/?search=Romans+5%3A6-11&version=KJV)
+
+**B7** John 5:24 (KJV). Jesus' promise of present eternal life and passage from condemnation for the one who hears and believes. **Full verse printed in the Verdict and Comparison 03.** [Read](https://www.biblegateway.com/passage/?search=John+5%3A24&version=KJV)
+
+**B8** Hebrews 10:10–14 (KJV). Christ's offering, once for all, and its meaning for sanctification. **Verse 14 printed in the Verdict** and used as a clear theological contrast to any model where Christ's death has no saving role. [Read full context](https://www.biblegateway.com/passage/?search=Hebrews+10%3A10-14&version=KJV)
+
+**B9** Luke 15:11–24 (KJV). Jesus' parable of the lost son returning and his father's welcome. A narrative illustrating God's mercy in Christian teaching; it should not be confused with a full independent doctrine of atonement or a historical report about a particular repentant person. [Read full context](https://www.biblegateway.com/passage/?search=Luke+15%3A11-24&version=KJV)
+
+## Collection notes
+
+Case 005 builds on Cases 001–004: prophetic authority, Qur'anic transmission, the Qur'an's relationship to prior Scripture, and the identity and death of Jesus. This case asks what salvation actually means in each religious account rather than trying to win by denying Islam its real doctrine of mercy. The question of faith, repentance and works should remain attached to the deeper disagreement about Christ's identity and work.
+
+**Editorial control:** For all future Belief Files, *Biblical Verdict itself* must include (1) a faithful and understandable summary of the other tradition's relevant primary claim, (2) the necessary complete KJV verse text, (3) an explanation of the difference, and (4) a gentle invitation to examine Christ. Subsequent comparisons deepen the teaching rather than supply readings missing from the Verdict. Published PDF and reader text are generated from the same canonical manuscript and validated by tests.
