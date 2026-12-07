@@ -298,6 +298,11 @@ BELIEF_CSS = """<style>
 #belief-files .bf-article li{padding-left:3px;margin:0 0 11px;font-size:inherit;line-height:inherit;}
 #belief-files .bf-article ul,#belief-files .bf-article ol{padding-left:24px;margin:0 0 20px;}
 #belief-files .bf-article .bf-citation{font-size:.8em;white-space:nowrap;text-decoration:underline;color:var(--bf-gold);}
+#belief-files .bf-reading{margin:10px 0 24px;padding:18px 20px;border-left:4px solid #ad8b55;border-radius:0 10px 10px 0;background:#f7f2e8;color:#17283b;overflow-wrap:anywhere;}
+#belief-files .bf-reading p{font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.72;margin:0 0 12px;}
+#belief-files .bf-reading p:last-child{margin-bottom:0;}
+@media(max-width:600px){#belief-files .bf-reading{padding:16px 14px;margin:10px 0 22px;}#belief-files .bf-reading p{font-size:15px;line-height:1.72;}}
+
 #belief-files .bf-table{border-collapse:collapse;table-layout:fixed;width:100%;margin:20px 0 25px;font-size:14px;line-height:1.6;}
 #belief-files .bf-table th,#belief-files .bf-table td{border:1px solid var(--bf-line);padding:13px;vertical-align:top;text-align:left;overflow-wrap:anywhere;}
 #belief-files .bf-table thead th{background:var(--bf-ink);color:#fffdf8;font-size:13px;font-weight:650;}
@@ -433,6 +438,17 @@ def markdown_html(markdown, href=None, *, sources=False, case_id=CASE_ID, collec
             output.append("<h3>" + inline_html(line[4:], href, case_id=case_id, collection=collection) + "</h3>")
         elif line.startswith("## "):
             output.append("<h2>" + inline_html(line[3:], href, case_id=case_id, collection=collection) + "</h2>")
+        elif line.startswith("> "):
+            # Inline primary-source excerpts: safe, semantic, mobile-friendly.
+            passage_lines = []
+            while i < len(lines) and lines[i].strip().startswith("> "):
+                passage_lines.append(lines[i].strip()[2:])
+                i += 1
+            output.append('<blockquote class="bf-reading" aria-label="Primary text excerpt">'
+                          + "".join("<p>" + inline_html(part, href, case_id=case_id, collection=collection) + "</p>"
+                                    for part in passage_lines)
+                          + "</blockquote>")
+            continue
         elif line.startswith("|"):
             rows = []
             while i < len(lines) and lines[i].strip().startswith("|"):
