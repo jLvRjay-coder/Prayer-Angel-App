@@ -100,7 +100,7 @@ class LdsVerdictAndReadingsTests(unittest.TestCase):
         self.assertGreaterEqual(len(blocks), 20)
         self.assertTrue(all(attrs.get("class") == "bf-reading" for attrs in blocks))
         for quote in ("And you hath he quickened", "For by grace are ye saved through faith",
-                      "The Word was made flesh", "Christ died for our sins",
+                      "the Word was made flesh", "Christ died for our sins",
                       "searched the scriptures daily"):
             self.assertIn(quote, rendered.text)
         guide_use = Document(reader_html(href, "evidence", case_id="conversation")).text
