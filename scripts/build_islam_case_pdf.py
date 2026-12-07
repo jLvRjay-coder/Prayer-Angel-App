@@ -1,4 +1,4 @@
-"""Render Islam Cases 001–004 PDFs from their canonical Markdown.
+"""Render Islam Cases 001–005 PDFs from their canonical Markdown.
 
 Review/build dependency: reportlab. The app reads checked-in PDFs.
 The manuscripts remain canonical.
@@ -212,6 +212,7 @@ if __name__ == "__main__":
         ("002", "The Qur'an: Revelation, Collection, and Transmission"),
         ("003", "The Qur'an and Earlier Scripture: Torah, Gospel, and the Claim of Corruption"),
         ("004", "Jesus in the Qur'an and the New Testament: Identity, Crucifixion, and Resurrection"),
+        ("005", "Sin, Mercy, Grace, and Salvation in Islam and Biblical Christianity"),
     ):
         CASE_ID = number
         CASE_TITLE = title

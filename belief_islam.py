@@ -69,6 +69,18 @@ JESUS_CHAPTERS = (
     ("sources", "Sources", ("Sources and reading",)),
 )
 
+SALVATION_CHAPTERS = (
+    ("overview", "Overview", ("Investigation summary", "The claim under investigation", "How this investigation weighs evidence")),
+    ("evidence", "Evidence", ("The historical timeline", "Exhibit one Mercy is not missing from Islam", "Exhibit two Tawba repentance and repairing harms", "Exhibit three Faith and righteous deeds belong together", "Exhibit four The scales and the limits of a simple points model", "Exhibit five Even the Prophet depends on mercy in a Sunni hadith", "Exhibit six Adam personal responsibility and sin", "Exhibit seven Shirk forgiveness and the need for precision", "Exhibit eight Hope assurance and humility in both traditions", "Exhibit nine Christian grace and the work of Jesus")),
+    ("witnesses", "Sources & Witnesses", ("Assessing the witnesses and sources",)),
+    ("explanations", "Explanations", ("The strongest Muslim argument", "Competing explanations", "Motives benefits and costs")),
+    ("scripture", "Scripture", ("A biblical assessment",)),
+    ("assessment", "Assessment", ("Findings and confidence", "Overall assessment")),
+    ("verdict", "Biblical Verdict", ("Biblical Verdict",)),
+    ("discuss", "Discuss", ("Read compare and discuss", "Accuracy notes and further research")),
+    ("sources", "Sources", ("Sources and reading",)),
+)
+
 ISLAM_CASE_FILES = {
     "00": {
         "title": "Islam & biblical Christianity",
@@ -141,5 +153,21 @@ ISLAM_CASE_FILES = {
                        "B1", "B2", "B3", "B4", "B5", "B6"),
         "download_name": "Islam_Case_File_004_Jesus_Identity_Crucifixion_and_Resurrection.pdf",
         "perspective": "A historically bounded comparison of Muslim and Christian sources with an explicitly labeled evangelical Trinitarian verdict.",
+    },
+    "005": {
+        "title": "Sin, Mercy, Grace, and Salvation in Islam and Biblical Christianity",
+        "topic": "Divine mercy, repentance, faith and deeds, judgment and reconciliation",
+        "description": "Muslim mercy and tawba, moral accountability, and the biblical account of grace through Jesus Christ",
+        "reading_time": "About 50–60 minutes in full",
+        "markdown": ROOT / "belief_case_islam_005.md",
+        "pdf": ROOT / "belief_case_islam_005.pdf",
+        "chapters": SALVATION_CHAPTERS,
+        "sources": 31,
+        "source_ids": ("Q1", "Q2", "Q3", "Q4", "Q5", "Q6", "Q7", "Q8",
+                       "Q9", "Q10", "Q11", "Q12", "Q13", "Q14", "Q15", "Q16",
+                       "H1", "H2", "I1", "M1", "M2", "M3",
+                       "B1", "B2", "B3", "B4", "B5", "B6", "B7", "B8", "B9"),
+        "download_name": "Islam_Case_File_005_Sin_Mercy_Grace_and_Salvation.pdf",
+        "perspective": "A fair comparison of Islamic divine mercy and moral accountability with an explicitly Christian verdict centered on Christ's saving work.",
     },
 }

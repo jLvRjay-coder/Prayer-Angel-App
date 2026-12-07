@@ -13,7 +13,7 @@ from test_belief_files import Document, href
 
 class InlineReadingTests(unittest.TestCase):
     def test_primary_text_passages_are_rendered_as_accessible_quotes(self):
-        for case_id in ("00", "001", "002", "003", "004"):
+        for case_id in ("00", "001", "002", "003", "004", "005"):
             sections = manuscript_sections(case_id, collection="islam")
             verdict = sections["Biblical Verdict"]
             self.assertIn("**The Scripture in context — read here (KJV).**", verdict)
@@ -38,7 +38,7 @@ class InlineReadingTests(unittest.TestCase):
             self.assertEqual(discussion.count("### Comparison "), 3, case_id)
             self.assertIn("**The biblical connection.**", discussion, case_id)
             self.assertEqual(discussion.count("**A question to consider.**"), 3, case_id)
-            if case_id in ("003", "004"):
+            if case_id in ("003", "004", "005"):
                 self.assertIn("plain-language summaries", discussion)
             else:
                 self.assertIn("Pickthall", discussion)
@@ -137,6 +137,35 @@ class InlineReadingTests(unittest.TestCase):
         verdict_link = case_href(href, "verdict", case_id="004", collection="islam")
         for component in ("collection=islam", "case=004", "section=verdict"):
             self.assertIn(component, verdict_link)
+
+    def test_islam_005_mercy_repentance_and_works_are_not_caricatured(self):
+        sections = manuscript_sections("005", collection="islam")
+        self.assertIn("Exhibit five Even the Prophet depends on mercy in a Sunni hadith", sections)
+        self.assertIn("Exhibit seven Shirk forgiveness and the need for precision", sections)
+        self.assertIn("The strongest Muslim argument", sections)
+        verdict = sections["Biblical Verdict"]
+        for phrase in ("Qur'an 39:53–54", "Bukhari 6463", "The Islamic teaching",
+                       "Ephesians 2:8–10 (KJV)", "Titus 3:5 (KJV)",
+                       "Christ died for us", "John 5:24 (KJV)",
+                       "Understand the connection"):
+            self.assertIn(phrase.lower(), verdict.lower(), phrase)
+        self.assertGreaterEqual(verdict.count("\n> "), 8)
+        discussion = sections["Read compare and discuss"]
+        self.assertEqual(discussion.count("### Comparison "), 3)
+        for phrase in ("plain-language summaries", "Sahih Muslim 2581",
+                       "James 2:15–18", "Romans 3:23–26",
+                       "The biblical connection", "A question to consider"):
+            self.assertIn(phrase.lower(), discussion.lower(), phrase)
+        rendered = Document(reader_html(href, "verdict", case_id="005", collection="islam"))
+        self.assertGreaterEqual(sum(tag == "blockquote" for tag, _ in rendered.elements), 4)
+        self.assertIn("For by grace are ye saved through faith", rendered.text)
+        source_text = Document(reader_html(href, "sources", case_id="005", collection="islam")).text
+        for phrase in ("Sahih al-Bukhari 6463", "Sahih Muslim 2581",
+                       "Atif Khalil", "St Andrews", "Zohreh Nosrat Kharazmi"):
+            self.assertIn(phrase, source_text)
+        link = case_href(href, "verdict", case_id="005", collection="islam")
+        for part in ("case=005", "collection=islam", "section=verdict"):
+            self.assertIn(part, link)
 
     def test_existing_reader_chapters_sources_and_pdf_assets_are_kept(self):
         for case_id, case in ISLAM_CASE_FILES.items():
