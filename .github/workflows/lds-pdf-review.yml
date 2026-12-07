@@ -11,6 +11,7 @@ on:
       - belief_case_003.md
       - belief_files.py
       - tests/test_lds_inline_readings.py
+      - tests/test_belief_files.py
 
 permissions:
   contents: write
