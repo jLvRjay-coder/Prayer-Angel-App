@@ -243,21 +243,83 @@ The central LDS conclusion goes further: an ancient record was rendered into aut
 
 The resulting assessment is neither an authentication nor a finding of proven fraud. It is a defined evidential boundary. Christians evaluating the book should examine the historical testimony seriously and test its claimed gospel and authority against the apostolic writings. Respect for a person does not require accepting that person's conclusion, and disagreement does not justify misrepresenting the testimony.
 
+## Biblical Verdict
+
+**What does this teaching claim?** The official LDS account attributes the Book of Mormon's English text to Joseph Smith's translation of an ancient record by divine power, and invites readers to seek confirmation from God. The original and printer's manuscripts, participant accounts, and the collective witness statements establish important features of the production and subsequent testimony; they do not themselves identify an independently examinable ancient-language source or prove its divine origin. Latter-day Saints sincerely affirm Jesus as Savior, and this case does not claim otherwise. [2, 4, 5, 13, 14, 18]
+
+**What does the New Testament teach?** First Corinthians 15:3–4 summarizes the apostolic gospel of Christ's saving death, burial, and resurrection. Galatians 1:6–9 calls Christians to test a purportedly authoritative later message against that gospel, even when an angelic messenger is claimed. First John 4:1 commands spiritual discernment; Acts 17:11 commends examining teaching in the Scriptures. This is the openly stated evangelical and Trinitarian Christian standard of Beyond the Message. [21]
+
+**Where is the fundamental contradiction?** This investigation of translation does **not** by itself demonstrate that every teaching of the Book of Mormon contradicts the New Testament, nor that Joseph Smith consciously fabricated a text. The potential contradiction lies in treating a claimed later revelation and a restored authority as entitled to redefine the apostolic account of God, Christ, or salvation. Where an LDS doctrinal claim actually conflicts with that gospel, our Christian verdict is to reject that claim as authoritative. The historical gap in evidence for an ancient source is an additional reason not to grant the translation claim unquestioned authority; it is not a stand-alone proof of fraud. [2, 18, 21]
+
+**Why does this matter for knowing Christ and salvation?** Jesus is not merely a religious name shared by two communities. The question is whether the Son proclaimed in the New Testament—who died for our sins and rose again—remains the measure of every later message. Beyond the Message proclaims salvation through Jesus Christ alone, not through a new prophet's authority or a later text that displaces his gospel. Read [John 14:6 (KJV)](https://www.biblegateway.com/passage/?search=John+14%3A6&version=KJV) and [Acts 4:12 (KJV)](https://www.biblegateway.com/passage/?search=Acts+4%3A12&version=KJV) for that positive Christian claim. [21]
+
+**What should the reader investigate next?** Compare the specific witness claims and Moroni 10:3–5 with Galatians 1:6–9, 1 John 4:1, and Acts 17:11. Ask what each witness actually observed, what the claim asks you to believe beyond the observation, and whether the resulting teaching preserves the apostolic gospel. Then continue to Case 003, where a claimed translation can be compared with extant Egyptian evidence.
+
+**An invitation to examine Christ.** If you are LDS, we invite you to bring your strongest evidence and your sincere testimony to this discussion. We want to hear it fairly. We also invite you to read the New Testament's account of Jesus, ask who he is and what he has accomplished, and examine any later claim in that light. Our Christian conviction is firm; our invitation is offered with respect and without presuming to know your heart.
+
 ## Read compare and discuss
 
-For a 45 to 60 minute session, read the two witness statements and the selected accounts before discussing explanations. Use the first half for historical evidence and the second for biblical assessment.
+You can follow the three key comparisons here without leaving the study. **The LDS passages and nineteenth-century witness records are summarized, not quoted verbatim**, because editions, context, and textual rights matter; the links in the source register remain available for anyone who wants the original language. Biblical verses reproduced below are from the King James Version (KJV). We separate source reports, historical inferences, and our Christian interpretation.
 
-1. Which records are closest to 1829? How should a long delay affect the weight of an account without automatically disqualifying it?
-2. What could a scribe observe directly? Which parts of the translation explanation required trust in Smith or a religious interpretation?
-3. How do the Three and Eight differ? What would be lost by treating them as identical accounts?
-4. What does the lost manuscript incident establish? What conclusions are unavailable because the pages do not survive for comparison?
-5. What is the strongest point in the LDS case? What additional evidence would help distinguish among the explanations?
-6. What would count as evidence against your preferred explanation? Are you asking the same questions of sources you already trust?
-7. How do Galatians 1 and First John 4 help a Christian evaluate a revelation claim without turning the discussion into an attack on a believer?
+### Comparison 01 — Should a spiritual confirmation replace testing a message?
 
-**A respectful conversation opener:** Ask an LDS friend which evidence they find most persuasive, what they understand translation to mean in this setting, and how they distinguish spiritual confirmation from historical verification. Share your own standard with equal clarity and allow them to correct an inaccurate summary of their position.
+**What the LDS source teaches — Moroni 10:3–5 (plain-language summary).** Moroni invites the reader to remember God's mercy, ponder the record, and ask God the Eternal Father in the name of Christ whether it is true, with sincerity, real intent, and faith in Christ. The passage promises that truth can be made known by the power of the Holy Ghost. This is a serious religious invitation involving more than a momentary pleasant feeling. [18]
 
-**Family exercise:** Read a short excerpt from one witness statement. Write three columns: what the witness reports, what the witness concludes, and what we would need to examine next. Apply the same exercise to Luke 1:1-4. The aim is careful reading and fairness, rather than pressure to announce an immediate verdict.
+**1 John 4:1 (KJV), complete verse.** [21]
+
+> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
+
+**Acts 17:11 (KJV), complete verse.** [21]
+
+> These were more noble than those in Thessalonica, in that they received the word with all readiness of mind, and searched the scriptures daily, whether those things were so.
+
+**Understand the context.** First John addresses spiritual claims in the context of confessing Jesus Christ and listening to apostolic teaching. Acts describes people examining Paul's preaching by the Scriptures. Neither passage tells a Christian to stop praying. Instead, prayer and discernment must not be separated from evaluating what the message teaches and what the evidence supports.
+
+**Examine the difference.** A sincere experience may matter greatly to the person who has it; it does not, by itself, independently authenticate an ancient manuscript or establish that every later doctrine is consistent with the New Testament.
+
+**The biblical connection.** We pray for wisdom while testing every teaching by the apostolic account of Jesus Christ. A spiritual experience does not outrank the gospel it is claimed to confirm.
+
+**A question to consider.** If two people report sincere, incompatible spiritual confirmations, how would you decide which teaching about Jesus is true?
+
+### Comparison 02 — What do the witnesses actually establish?
+
+**What the historical sources report — the Three and Eight Witnesses (plain-language summary).** A collective 1830 statement attributed to Three Witnesses describes an angel showing them the plates and an accompanying divine testimony. A separate collective statement attributed to Eight Witnesses describes seeing and handling plates. These are substantial participant claims but not eleven separately preserved, independent examinations of the ancient language or its translation. The manuscripts and the witnesses bear on different historical questions. [4, 5, 13, 14]
+
+**1 Corinthians 15:3–4 (KJV), complete verses.** [21]
+
+> 15:3 — For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;
+> 15:4 — And that he was buried, and that he rose again the third day according to the scriptures:
+
+**Understand the context.** Paul's summary is the Christian gospel he says he received and passed on. The surrounding passage describes resurrection appearances and invites careful inquiry into ancient testimony. Neither Paul's report nor the Book of Mormon witness statements become several independent surviving written depositions merely because multiple names appear in them.
+
+**Examine the difference.** Witnessing plates—or reporting a vision of them—does not independently establish what language the plates contained or whether a claimed English translation was divinely authorized. The Christian proclamation likewise requires honest examination of what its early sources can and cannot establish.
+
+**The biblical connection.** Beyond the Message makes Christ's saving death and resurrection the center of the gospel. An additional scripture must be tested against that proclamation; the existence of impressive testimony is not permission to alter it.
+
+**A question to consider.** Which part of the Book of Mormon origin claim could each witness personally confirm, and what additional conclusion must be accepted on trust?
+
+### Comparison 03 — What is the test of a later messenger?
+
+**What the LDS source claims — translation and instruments (plain-language summary).** The Church's official account describes a revelatory translation process involving interpreters and a seer stone. Joseph Smith's history also reports that the plates were later returned to a heavenly messenger. These are claims from the movement's sources, not archaeological verification of an ancient text. Biblical priestly instruments, such as the Urim and Thummim, require study in their original Israelite setting rather than being treated as automatic authorization of a nineteenth-century practice. [2, 9, 16, 21]
+
+**Galatians 1:8 (KJV), complete verse.** [21]
+
+> But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed.
+
+**Ephesians 2:8–9 (KJV), complete verses.** [21]
+
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+> 2:9 — Not of works, lest any man should boast.
+
+**Understand the context.** Galatians does not name Joseph Smith or the Book of Mormon. Paul addresses a dispute about the gospel already preached and warns that extraordinary claims cannot authorize a different one. Ephesians emphasizes God's gift of salvation through faith; read verse 10 as well to see that works follow salvation rather than being dismissed as irrelevant.
+
+**Examine the difference.** The central question is what the proposed revelation teaches about God, Jesus, grace, and authority—not whether an unusual tool immediately proves or disproves a supernatural cause. This translation case does not settle every later doctrinal disagreement; it establishes why a later authority claim must be tested.
+
+**The biblical connection.** Within our evangelical Christian confession, salvation rests on Jesus Christ and his saving work, not on the authorization of a later scripture or restoration claim that contradicts the apostolic gospel.
+
+**A question to consider.** If a claimed new revelation redefines what Christ's gospel means, what would have to establish its authority against the New Testament witness?
+
+**For deeper investigation, if you choose.** The sources below contain the original witness statements, manuscript records, official LDS essay, Moroni 10, the accounts of the instruments, and the full KJV chapters. They are offered for verification and further study, not required for understanding these comparisons.
 
 ## Accuracy notes and further research
 

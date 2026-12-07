@@ -1,0 +1,87 @@
+name: Verify LDS inline readings and Biblical Verdict PDFs
+
+on:
+  push:
+    branches:
+      - editorial/lds-biblical-verdict-002-003-2026-12
+    paths:
+      - .github/workflows/lds-pdf-review.yml
+      - scripts/build_lds_case_pdfs.py
+      - belief_case_002.md
+      - belief_case_003.md
+      - belief_files.py
+      - tests/test_lds_inline_readings.py
+      - tests/test_belief_files.py
+
+permissions:
+  contents: write
+
+jobs:
+  verify:
+    if: github.repository == 'jLvRjay-coder/Prayer-Angel-App'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install review-only PDF tooling
+        run: python -m pip install reportlab==4.4.9 pymupdf==1.26.7
+      - name: Regenerate the two LDS PDFs from their manuscripts
+        run: python scripts/build_lds_case_pdfs.py
+      - name: Check PDF text and manuscript parity
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import fitz
+
+          for case, samples in (
+              ("002", ("Moroni 10", "Christ died for our sins", "For by grace are ye saved through faith")),
+              ("003", ("Book of Abraham", "In the beginning was the Word", "beside me there is no God")),
+          ):
+              stem = "belief_case_" + case
+              md = Path(stem + ".md").read_text(encoding="utf-8")
+              assert md.count("## Biblical Verdict") == 1
+              assert md.count("### Comparison ") == 3
+              with fitz.open(stem + ".pdf") as doc:
+                  pages = [page.get_text() for page in doc]
+                  text = " ".join(" ".join(pages).split())
+                  assert len(pages) > 4, (case, len(pages))
+                  assert all(len(page.strip()) > 40 for page in pages), case
+                  assert len(text) > 20000, (case, len(text))
+                  for fragment in (
+                      "Biblical Verdict",
+                      "What does this teaching claim?",
+                      "What does the New Testament teach?",
+                      "Where is the fundamental contradiction?",
+                      "What should the reader investigate next?",
+                      "Read compare and discuss",
+                      "The biblical connection",
+                      "Sources and reading",
+                      *samples,
+                  ):
+                      assert fragment in text, (case, "Missing in PDF:", fragment)
+                  print(stem, len(pages), "pages; PDF/readings parity OK")
+          PY
+      - name: Verify case navigation, Scripture blocks and existing app regression tests
+        env:
+          EMAIL_SIGNUPS_ENABLED: 'false'
+          EMAIL_DELIVERY_ENABLED: 'false'
+        run: |
+          python -m pip install -r requirements.txt
+          python -m unittest discover -s tests -p 'test_belief*.py' -v
+          python -m unittest discover -s tests -p 'test_lds_inline_readings.py' -v
+      - name: Commit PDF pair to this review branch only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add belief_case_002.pdf belief_case_003.pdf
+          if git diff --cached --quiet; then
+            echo "Reviewed PDFs already match the manuscripts."
+          else
+            git commit -m "Regenerate LDS 002-003 PDFs with Biblical Verdict readings"
+            git push origin HEAD:refs/heads/editorial/lds-biblical-verdict-002-003-2026-12
+          fi

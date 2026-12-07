@@ -59,7 +59,7 @@ class BeliefCaseTests(unittest.TestCase):
                         text = line.strip()
                         if not text or re.fullmatch(r"[| :\-]+", text):
                             continue
-                        text = re.sub(r"^#{2,3}\s+|^\d+\.\s+|^-\s+", "", text)
+                        text = re.sub(r"^#{2,3}\s+|^\d+\.\s+|^-\s+|^>\s+", "", text)
                         for cell in text.strip("|").split("|"):
                             normalized = Document(inline_html(cell.strip())).text
                             self.assertIn(normalized, document.text, (case_id, key, name))

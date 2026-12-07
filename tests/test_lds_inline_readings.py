@@ -1,0 +1,86 @@
+"""LDS 002 and 003: inline-source teaching and Biblical Verdict regression tests."""
+from pathlib import Path
+import unittest
+
+from belief_files import CASE_FILES, manuscript_sections, reader_html, case_href
+from test_belief_files import Document, href
+from urllib.parse import parse_qs, urlsplit
+
+
+class LdsVerdictAndReadingsTests(unittest.TestCase):
+    def test_two_pilot_cases_have_self_contained_comparisons(self):
+        for id in ("002", "003"):
+            sections = manuscript_sections(id, collection="lds")
+            self.assertIn("Biblical Verdict", sections)
+            self.assertIn("Read compare and discuss", sections)
+            verdict = sections["Biblical Verdict"]
+            for question in (
+                "What does this teaching claim?",
+                "What does the New Testament teach?",
+                "Where is the fundamental contradiction?",
+                "Why does this matter for knowing Christ and salvation?",
+                "What should the reader investigate next?",
+                "An invitation to examine Christ.",
+            ):
+                self.assertIn(question, verdict, (id, question))
+            discuss = sections["Read compare and discuss"]
+            self.assertEqual(discuss.count("### Comparison "), 3, id)
+            self.assertEqual(discuss.count("**The biblical connection.**"), 3, id)
+            self.assertEqual(discuss.count("**A question to consider.**"), 3, id)
+            self.assertIn("KJV", discuss)
+            self.assertIn("summar", discuss.lower())
+            self.assertGreaterEqual(discuss.count("\n> "), 7, id)
+
+            chapters = CASE_FILES[id]["chapters"]
+            labels = [section for section, _, _ in chapters]
+            self.assertIn("verdict", labels)
+            self.assertEqual(labels.index("verdict"), labels.index("assessment") + 1)
+            self.assertEqual(labels.index("discuss"), labels.index("verdict") + 1)
+            self.assertEqual(
+                set(h for _, _, headings in chapters for h in headings),
+                set(sections) - {"Collection notes"},
+            )
+            for section in ("verdict", "discuss"):
+                markup = reader_html(href, section, case_id=id, collection="lds")
+                doc = Document(markup)
+                self.assertIn("id=\"belief-files\"", markup)
+                self.assertIn("Biblical Verdict", markup)
+                self.assertEqual(sum(attrs.get("aria-current") == "page" for _, attrs in doc.elements), 1)
+                if section == "discuss":
+                    excerpts = [attr for tag, attr in doc.elements if tag == "blockquote"]
+                    self.assertGreaterEqual(len(excerpts), 5, id)
+                    self.assertTrue(all(e.get("class") == "bf-reading" for e in excerpts))
+                    self.assertIn("The biblical connection", doc.text)
+            self.assertTrue(CASE_FILES[id]["pdf"].is_file())
+            self.assertTrue(CASE_FILES[id]["pdf"].read_bytes().startswith(b"%PDF-"))
+
+    def test_primary_text_and_latter_day_saint_claims_are_not_confused(self):
+        for id, phrases in {
+            "002": ("Moroni 10:3–5", "Beloved, believe not every spirit",
+                    "Christ died for our sins", "For by grace are ye saved through faith"),
+            "003": ("Book of Abraham", "In the beginning was the Word",
+                    "beside me there is no God", "In thee shall all nations be blessed"),
+        }.items():
+            discuss = Document(reader_html(href, "discuss", case_id=id)).text
+            for phrase in phrases:
+                self.assertIn(phrase, discuss, (id, phrase))
+
+    def test_unchanged_cases_and_legacy_bookmarks(self):
+        for id in ("004", "005", "006", "007", "008", "009", "010", "011", "012", "conversation"):
+            case = CASE_FILES[id]
+            sections = manuscript_sections(id)
+            chapters = {h for _, _, names in case["chapters"] for h in names}
+            self.assertEqual(chapters, set(sections) - {"Collection notes"})
+            self.assertNotIn("verdict", [k for k, _, _ in case["chapters"]])
+        for id in ("002", "003"):
+            url = case_href(href, "verdict", case_id=id)
+            q = parse_qs(urlsplit(url).query)
+            self.assertEqual(q["case"], [id])
+            self.assertEqual(q["section"], ["verdict"])
+            self.assertNotIn("collection", q)
+            self.assertNotIn("token", q)
+            self.assertNotIn("message", q)
+
+
+if __name__ == "__main__":
+    unittest.main()

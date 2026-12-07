@@ -232,20 +232,91 @@ From the Christian perspective used here, the book's teachings also require test
 
 **The question to carry forward:** When a claimed revelation is attached to an ancient artifact, what evidence should connect the artifact, the English text, and the authority being requested?
 
+## Biblical Verdict
+
+**What does this teaching claim?** The Book of Abraham, published as Abrahamic scripture through Joseph Smith, has been understood as a translation from Egyptian papyri. The Church also discusses alternatives involving now-missing papyri or revelation prompted by the artifacts. The surviving Horos fragment, Egyptian working papers, and published facsimiles permit some direct comparison; they do not account for every item Smith once owned. Claims about a translation and claims about a separate revelation must be evaluated as distinct explanations. [2, 3, 4, 5, 6]
+
+**What does the New Testament teach?** John 1:1–3 and Colossians 1:16 present creation through the divine Word and Son. Hebrews 1:1–4 identifies the Son's unique role in God's revelation. Galatians 3:6–16 understands the promise to Abraham as blessing through faith and fulfillment in Christ; Romans 4:1–5 explains righteousness credited through faith. Galatians 1:6–9 and 1 John 4:1–3 provide a Christian test for a later message. These are the biblical standards of this ministry, not discoveries drawn from the papyri. [21, 22]
+
+**Where is the fundamental contradiction?** The extant Egyptian evidence poses a substantial obstacle to treating the surviving material as a straightforward ancient linguistic source for the English Book of Abraham. That documentary difficulty does not by itself prove deliberate deception or show what was on any lost material. The distinct Christian doctrinal concern arises where accounts of a premortal human society, the plurality of 'the Gods' in creation, or added priesthood requirements alter the one Creator's identity or Christ's sufficiency as taught in the New Testament. Such changes cannot be accepted as authoritative within Beyond the Message's evangelical and Trinitarian Christian standard. Not every extra detail is necessarily a contradiction; each claim needs to be tested in context. [2, 4, 21, 22]
+
+**Why does this matter for knowing Christ and salvation?** The Christian gospel depends on who the Son is, the Creator's relationship to creation, and the sufficiency of Christ's saving work. The apostolic promise to Abraham comes to its fulfillment in Christ, not through an additional claimed translation that redefines the authority through which sinners are reconciled to God. We proclaim salvation in Jesus Christ alone, by grace through faith; see [John 14:6](https://www.biblegateway.com/passage/?search=John+14%3A6&version=KJV), [Acts 4:12](https://www.biblegateway.com/passage/?search=Acts+4%3A12&version=KJV), and [Ephesians 2:8–10](https://www.biblegateway.com/passage/?search=Ephesians+2%3A8-10&version=KJV).
+
+**What should the reader investigate next?** Examine the Church's own descriptions of the surviving papyri and of the missing-papyrus and catalyst explanations. Compare Abraham 3–4 with Genesis 1, Isaiah 44:6, John 1:1–3, and Colossians 1:16, and Abraham 2 with Galatians 3 and Romans 4. Ask which claims the surviving artifacts can actually support, and which require a separate theological case for revelation. The paired readings below provide the central texts without requiring a detour. [2, 4, 21, 22]
+
+**An invitation to examine Christ.** If the Book of Abraham is an important part of your faith, we invite you to examine its strongest explanations, bring your questions, and read the New Testament alongside it. Our disagreement concerns claimed authority and biblical teaching; it is not a presumption about your honesty or devotion. The question worth exploring together is who Jesus Christ is and whether his apostolic gospel needs a later authority to make its promise complete.
+
 ## Read compare and discuss
 
-1. Read the 1842 heading and the current LDS essay. What does each say about the relationship between papyri, translation, and revelation?
-2. Compare the surviving Horos fragment with the published Facsimile 1. Which details survive, and which depend on reconstruction?
-3. Read the explanations of Facsimile 3 alongside the Egyptological discussion. Which claims concern a literal name, and which concern a possible symbolic association?
-4. Which evidence establishes that an activity occurred? Which evidence would establish that the activity produced an accurate translation?
-5. How much explanatory weight should missing material carry? What new discovery would materially strengthen or weaken the missing-papyrus model?
-6. If the papyri were only a catalyst, what independent reason would you need to accept the resulting text as Abraham's words?
-7. Compare Abraham 3-4 with Genesis 1, Isaiah 44:6, John 1:1-3, and Colossians 1:16. Where do the accounts agree, and where do their theological frameworks differ?
-8. What evidence would cause you to revise your own conclusion? Apply that question to both LDS and Christian claims.
+The central biblical passages are reproduced below in the King James Version (KJV). **Book of Abraham passages and Church essays are summarized in plain language**, rather than represented as verbatim quotations. That preserves their core claims here while letting readers consult original editions, translation choices, and documentary context through optional source links. Each comparison separates the historical inquiry from the theological judgment.
 
-For a conversation with an LDS friend, begin by asking which explanation they actually hold. Summarize it in terms they recognize before responding. Then examine one concrete claim together. An argument about a missing scroll will go nowhere if the other person is defending a revelation independent of the scroll.
+### Comparison 01 — What do the papyri establish about claimed revelation?
 
-For a family or small group, divide the work into three readings: historical evidence; competing explanations; biblical comparison. Let participants distinguish an observation, an inference, and a faith commitment. The aim is a reasoned judgment and an honest conversation, with respect for the people affected by the conclusion.
+**What the LDS sources say — the Book of Abraham's origin (plain-language summary).** Joseph Smith acquired Egyptian papyri in 1835 and produced the Book of Abraham. The published work and later LDS accounts connect it with an ancient Abrahamic record. The official Church essay describes the surviving Egyptian fragments and acknowledges that they do not correspond in a straightforward way to the published Abrahamic narrative, while discussing explanations such as missing material or revelation arising through the study of the papyri. These models are not interchangeable: one proposes a text-bearing source now missing, another appeals to divine revelation without the same direct linguistic mapping. [2, 3, 4, 5, 6]
+
+**John 1:1–3 (KJV), complete verses.** [21, 22]
+
+> 1:1 — In the beginning was the Word, and the Word was with God, and the Word was God.
+> 1:2 — The same was in the beginning with God.
+> 1:3 — All things were made by him; and without him was not any thing made that was made.
+
+**Understand the context.** Historical questions about the papyri concern physical artifacts, manuscript relationships, and claimed translation. John's opening concerns the identity of the divine Word and creation; it does not claim to decode Egyptian fragments. Both kinds of inquiry matter, but they answer different questions.
+
+**Examine the difference.** The extant Egyptian documents do not establish that the Book of Abraham is a literal linguistic translation of those fragments. A 'catalyst' explanation shifts the burden from translation correspondence to the independent credibility of divine revelation. Neither model is validated by appealing to the Bible's general affirmation of divine inspiration.
+
+**The biblical connection.** The New Testament identifies the Word through whom all things were made. For this ministry, any claimed new revelation must agree with the identity and authority of that Word, Jesus Christ; the difficulty of the papyri does not reduce this biblical test.
+
+**A question to consider.** When a claimed translation does not match the ancient text that survives, what would be needed to establish the resulting religious teaching as true?
+
+### Comparison 02 — One Creator, or a new account of the 'Gods'?
+
+**What the LDS source says — Abraham 3–4 (plain-language summary).** Abraham 3 describes intelligences and a premortal setting, and Abraham 4 describes 'the Gods' organizing the heavens and earth. LDS interpreters explain these passages in relation to a premortal council and their account of heavenly beings and creation. This is not identical to saying Latter-day Saints lack any belief in the divinity of Jesus; the doctrinal question is the identity and relationship of God, the Son, creation, and premortal existence. [21, 22]
+
+**Isaiah 44:6 (KJV), complete verse.** [21, 22]
+
+> Thus saith the LORD the King of Israel, and his redeemer the LORD of hosts; I am the first, and I am the last; and beside me there is no God.
+
+**Genesis 1:1 (KJV), complete verse.** [21, 22]
+
+> In the beginning God created the heaven and the earth.
+
+**John 1:3 (KJV), complete verse.** [21, 22]
+
+> All things were made by him; and without him was not any thing made that was made.
+
+**Understand the context.** Isaiah emphasizes the LORD's unique deity in a context contrasting him with idols. Genesis opens with God creating. John identifies the Word with God's work in creation. The Hebrew plural form of *Elohim* and the plural speech in Genesis 1:26 must be interpreted in context, not treated as automatic proof of the Book of Abraham's theology.
+
+**Examine the difference.** Within the historic Trinitarian reading, the one eternal Creator is not one god among independently divine creators. LDS accounts of premortal intelligences and divine plurality require explanation against that confession. We should not pretend the terms have identical meanings just because both traditions use 'God' and 'Jesus.' The historical question of how Smith produced this text remains separate from the theological question of whether the teaching coheres with Scripture.
+
+**The biblical connection.** The Son is not a created spiritual being who later gains divine status; the New Testament identifies him as the eternal Word through whom creation exists. We confess one God, Father, Son, and Holy Spirit—not rival creators.
+
+**A question to consider.** How does each account distinguish the eternal Creator from everyone and everything created?
+
+### Comparison 03 — Where does Abraham's blessing lead?
+
+**What the LDS source says — Abraham 2:9–11 (plain-language summary).** The passage connects Abraham's seed and worldwide blessing to priesthood and covenant promises. LDS teaching connects those promises with restoration and priesthood authority. The biblical comparison should ask not merely whether both texts honor Abraham, but what grants access to his promised blessing and how it is fulfilled. [21, 22]
+
+**Galatians 3:8 (KJV), complete verse.** [21, 22]
+
+> And the scripture, foreseeing that God would justify the heathen through faith, preached before the gospel unto Abraham, saying, In thee shall all nations be blessed.
+
+**Romans 4:5 (KJV), complete verse.** [21, 22]
+
+> But to him that worketh not, but believeth on him that justifieth the ungodly, his faith is counted for righteousness.
+
+**Hebrews 7:25 (KJV), complete verse.** [21, 22]
+
+> Wherefore he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them.
+
+**Understand the context.** Paul interprets Abraham's blessing in light of God's justification of believers through faith and fulfillment in Christ. Hebrews presents Jesus' continuing priestly intercession. Christians differ in how they describe sacramental practice, but this ministry's evangelical reading does not make a later LDS priesthood authorization the ground of justification.
+
+**Examine the difference.** Additional teaching about ancient priesthood is not automatically false because it is additional. A fundamental contradiction arises if it changes the Savior's identity, makes the gospel depend on a new institutional priesthood authority, or locates the ground of acceptance with God elsewhere than Christ.
+
+**The biblical connection.** The promise to Abraham points to Jesus Christ. According to our Christian confession, sinners are reconciled through him, not through a separate saving authority that displaces his priesthood and completed work.
+
+**A question to consider.** When you think of Abraham's promised blessing, are you relying on Christ himself or on a later claim of authority to secure that promise?
+
+**For deeper verification, if you choose.** The full Book of Abraham passages, Church's official explanation, Joseph Smith Papers artifact images, specialist arguments, and complete KJV chapters remain in the source register below. These are optional routes into the evidence, not prerequisites for understanding the comparisons above.
 
 ## Accuracy notes and further research
 
