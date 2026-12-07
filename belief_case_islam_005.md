@@ -267,6 +267,8 @@ Historical and textual research can illuminate what each community believes and 
 
 **What does the New Testament teach?** The Bible likewise affirms mercy, repentance, ethical responsibility and hope. Its specifically Christian claim is that sinners are justified by God's grace through Jesus Christ, whose saving death brings reconciliation, and that good works are the resulting life of faith, not an independent price paid for God's forgiveness. Rather than ask readers to open another Bible site, the central texts appear immediately here. [B1-B8]
 
+**The Scripture in context — read here (KJV).**
+
 **Ephesians 2:8–10 (KJV), complete verses.** [B1]
 
 > 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
