@@ -234,3 +234,185 @@ John 5:24 announces life for the hearer who believes; First John calls believers
 
 The New Testament's claim that Christ saves through his death and resurrection is the norm by which this ministry evaluates later religious claims. Quoting it demonstrates **what Christians in this tradition teach**; it does not scientifically disprove a Muslim individual's experience of divine mercy. The disagreement is theological and personal without requiring a judgment about that person's honesty.
 
+## Findings and confidence
+
+| Finding | Confidence | Source and boundary |
+| --- | --- | --- |
+| The Qur'an explicitly calls sinners not to despair of divine mercy | High as a textual observation | Qur'an 39:53–54; mercy and repentance belong to its context, not an invitation to ignore judgment. [Q1] |
+| The Qur'an connects wrongdoing with asking God for forgiveness | High | Qur'an 4:110 and 6:54; this establishes teaching, not a record of each sinner's final state. [Q2; Q3] |
+| Islamic religious sources consistently present good deeds as spiritually irrelevant | Contradicted | Faith and righteous deeds, scales, and accountability are repeatedly present. [Q4-Q7; Q15] |
+| The Qur'an sets a fixed numerical pass mark such as 51 percent good deeds | Not established | The scale passages do not supply that percentage, and mercy cannot be omitted from the wider source record. [Q5-Q7; Q15; H1] |
+| A major Sunni hadith says even Muhammad depends on God's mercy rather than deeds alone | High as a transmitted textual claim | Sahih al-Bukhari 6463; its historical attribution remains part of hadith studies, not a modern recording. [H1] |
+| Classical Islamic thought includes repentance, moral reform and amends to injured parties | High in broad outline | Qur'anic repentance and the transmitted image of moral bankruptcy; Khalil's study draws especially on Sufi sources. [Q9; Q13-Q14; H2; M1] |
+| Islamic traditions all make identical claims about assurance, intercession and final judgment | Not established | The scholarship surveys broad patterns but allows theological variety. [M1-M3; Q12] |
+| The New Testament describes salvation as God's gift that produces good works | High as textual observation | Ephesians 2:8–10, Titus 3:5–7 and James 2:14–18, read together. [B1; B3; B5] |
+| The New Testament makes Christ's death and reconciliation through him integral to salvation | High as textual observation | Romans 3:23–26, Romans 5:6–11 and Hebrews 10:10–14. [B2; B6; B8] |
+| A comparison of text alone scientifically demonstrates whose ultimate salvation doctrine is divinely true | Not established by these methods | The central conclusion is openly a Christian theological judgment about Jesus, not a laboratory result. [B1-B9; Q1-Q16] |
+
+## Overall assessment
+
+A responsible account of Islam must **begin by acknowledging the mercy it actually teaches**. Qur'an 39:53–54 and 4:110 are invitations to forgiveness; 2:82 and the scales passages require moral accountability; the important Bukhari tradition explicitly says that even religious merit is insufficient without God's mercy. Sincere repentance and repair of injury are important in Islamic ethical teaching. Thus the phrase 'Islam is simply salvation earned by being good enough' is inaccurate. [Q1-Q7; Q9; Q15; H1; M1-M3]
+
+The Christian account cannot be caricatured in the opposite direction. Ephesians 2:8–10 and Titus 3:5–7 present grace and mercy as saving gifts through Christ, but James insists that professed faith must be embodied in concrete care. Christian assurance likewise cannot be interpreted as exemption from truthfulness, obedience or responsibility to neighbors. [B1; B3-B5; B7]
+
+**The decisive distinction is Christological and soteriological.** Historic evangelical Christianity grounds saving reconciliation in the incarnate Son's death, resurrection and intercession. Mainstream Islamic theology seeks God's pardon through faith, repentance and divine mercy without accepting the necessity of an incarnate Son's atoning sacrifice. These are not the same accounts of forgiveness, even though both affirm mercy, repentance, ethical conduct and hope. [Q1-Q3; Q8; B2; B6; B8; M1-M3]
+
+Historical and textual research can illuminate what each community believes and which scriptures teach it. It cannot by itself determine the unseen fate of a Muslim or Christian or prove that a particular individual lacks sincere religious trust. Beyond the Message's verdict is a transparent Christian theological judgment—not a claim to have audited another person's soul.
+
+## Biblical Verdict
+
+**What does this teaching claim?** Islam teaches that God is merciful and just; that people may return to him through *tawba*, seeking forgiveness and changing their conduct; that faith and righteous actions matter; and that God judges fairly. Its primary texts include both assurance-giving mercy language and warnings about scales, deeds and unrepented *shirk*. Sahih al-Bukhari 6463 adds an important qualification: deeds alone cannot save even the Prophet apart from God's mercy. The strongest Islamic position therefore is not 'earn Paradise without grace,' but a serious appeal to God's generous mercy alongside repentance, belief and moral accountability. [Q1-Q16; H1; I1; M1-M3]
+
+**The Islamic teaching, available here (plain-language source summaries).** Qur'an 39:53–54 urges sinners not to despair of Allah's forgiveness and directs them to turn back to him before judgment; 4:110 connects wrongdoing and asking forgiveness with God's merciful response; 2:82 couples faith and good deeds with Paradise; 23:102–103 and 7:8–9 present weight in judgment as consequential; 10:62–64 offers comfort to God's friends. Bukhari 6463 says that human deeds alone do not deliver a person without God's mercy, then encourages sincere good actions. These are **summaries**, not invented word-for-word quotations from a modern copyrighted translation or an assertion that every Muslim school has the same theology. [Q1; Q2; Q4; Q5; Q12; Q15; H1]
+
+**What does the New Testament teach?** The Bible likewise affirms mercy, repentance, ethical responsibility and hope. Its specifically Christian claim is that sinners are justified by God's grace through Jesus Christ, whose saving death brings reconciliation, and that good works are the resulting life of faith, not an independent price paid for God's forgiveness. Rather than ask readers to open another Bible site, the central texts appear immediately here. [B1-B8]
+
+**Ephesians 2:8–10 (KJV), complete verses.** [B1]
+
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+> 2:9 — Not of works, lest any man should boast.
+> 2:10 — For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.
+
+**Titus 3:5 (KJV), complete verse.** [B3]
+
+> 3:5 — Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost;
+
+**Romans 3:23–24 (KJV), complete verses.** [B2]
+
+> 3:23 — For all have sinned, and come short of the glory of God;
+> 3:24 — Being justified freely by his grace through the redemption that is in Christ Jesus:
+
+**Romans 5:8 (KJV), complete verse.** [B6]
+
+> 5:8 — But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.
+
+**Understand the connection.** Ephesians refuses the idea that sinners buy God's saving gift, then explicitly expects good works from those God has saved. Titus assigns salvation to divine mercy. Romans states **where this ministry locates the saving gift**: in the redemption and death of Jesus Christ. Islam also affirms mercy and actions, so the Christian disagreement must be about the person and work of Christ, not a false claim that Muslims never seek forgiveness. [Q1; H1; B1-B6]
+
+**Where is the fundamental contradiction?** The core disagreement is **not** that one tradition has mercy while the other has only moral arithmetic. The contradiction lies in the Christian teaching that God justifies and reconciles sinners **through the saving death and resurrection of the incarnate Son** versus the ordinary Islamic refusal to understand forgiveness as dependent on that incarnate Son's atoning sacrifice. Both positions cannot be the same final account of how reconciliation is accomplished. Beyond the Message affirms that God's saving mercy is revealed and accomplished in Jesus Christ, and therefore cannot accept a later contrary account as a divine replacement for the apostolic gospel. This is our theological conclusion, not a historical finding that Muslims are malicious or knowingly deceptive. [B2; B6; B8; Q1-Q3; Q8]
+
+**Why does this matter for knowing Christ and salvation?** Every reader carries questions about failure, guilt, regret and the hope of forgiveness. Both religious traditions take repentance and justice seriously. In Christian Scripture, the good news is not merely that God might overlook failure if enough other deeds are present; it is that Christ has acted for sinners while they were still sinners and offers the life that belongs to him. Assurance must never become moral carelessness, but Christian hope is anchored in the Savior, not a personal calculation of merit. [B1; B4; B6-B8]
+
+**John 5:24 (KJV), complete verse.** [B7]
+
+> 5:24 — Verily, verily, I say unto you, He that heareth my word, and believeth on him that sent me, hath everlasting life, and shall not come into condemnation; but is passed from death unto life.
+
+**Hebrews 10:14 (KJV), complete verse.** [B8]
+
+> 10:14 — For by one offering he hath perfected for ever them that are sanctified.
+
+**Why these words matter.** Jesus speaks of present life and passing from condemnation; Hebrews attributes a decisive sanctifying offering to Christ. This evangelical assurance does not claim that every church agrees on perseverance or that every person who merely says 'I believe' is immune to correction. It identifies **the one in whom** Christian confidence is placed.
+
+**What should the reader investigate next?** The essential evidence is here: the Qur'anic mercy, repentance, deeds and scales have been summarized with source references immediately above. Compare those summaries with Ephesians 2:8–10, Titus 3:5, Romans 3:23–24, Romans 5:8, John 5:24 and Hebrews 10:14, all printed in this Verdict. Then use the three guided comparisons below for longer texts, context, and questions. If a passage raises a translation issue, its optional source link is available for deeper checking; understanding the core claim should not require leaving the page. [Q1-Q16; H1; B1-B8]
+
+**An invitation to examine Christ.** If you are Muslim, we invite you to explain how you understand God's mercy, repentance and accountability, including the hadith about deeds alone being insufficient. We want to hear your strongest account fairly and without a claim that your devotion is fraudulent. We also invite you to consider the Jesus of the New Testament—the incarnate Son whose death reconciles sinners, who rose and offers life in his name—and to ask whether the apostolic gospel's account of forgiveness is true. We affirm Christ openly and welcome sincere questions without pressure or contempt.
+
+## Read compare and discuss
+
+**Everything essential to the comparisons is on this page.** The Qur'anic texts and Sunni hadith are supplied as carefully attributed **plain-language summaries**, not fake verbatim quotations. The biblical blockquotes below are from the **King James Version (KJV)** and label each verse. The source links are for optional follow-up, not required detours. No comparison assumes that Muslims lack mercy or that Christians may ignore good works.
+
+### Comparison 01 — Does Islam teach mercy, and how does a sinner return?
+
+**The Islamic sources (plain-language summaries).** Qur'an 39:53–54 calls wrongdoers not to despair and to turn back to God; 4:110 joins a plea for forgiveness to God's merciful character; 6:54 includes repentance and repair; 25:68–71 describes the possibility of forgiveness and change even after grave evil. Atif Khalil explains *tawba* as a meaningful return and, when necessary, setting matters right. A Muslim can sincerely say that no person's good deeds mechanically force Allah to grant Paradise, consistent with Bukhari 6463. [Q1-Q3; Q9; H1; M1]
+
+**1 John 1:8–9 (KJV), complete verses.** [B4]
+
+> 1:8 — If we say that we have no sin, we deceive ourselves, and the truth is not in us.
+> 1:9 — If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.
+
+**Titus 3:4–7 (KJV), complete verses.** [B3]
+
+> 3:4 — But after that the kindness and love of God our Saviour toward man appeared,
+> 3:5 — Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost;
+> 3:6 — Which he shed on us abundantly through Jesus Christ our Saviour;
+> 3:7 — That being justified by his grace, we should be made heirs according to the hope of eternal life.
+
+**Understand the context.** First John calls Christians to truthful confession, rather than denial of their moral failures. Titus names God's kindness, mercy, the Holy Spirit's renewal, and the mediating role of Jesus Christ; it does not describe an exemption from ethical obligations. Islam's *tawba* likewise requires seriousness about wrongdoing and the victims of that wrongdoing, while its ordinary account does not appeal to Christ's atoning death.
+
+**Examine the difference.** Both traditions can speak honestly of repentance, mercy and hope. The evangelical Christian passage tells the reader that God's mercy saves **through Jesus Christ our Saviour**, without prior meritorious works. The important disagreement is about that identity and saving action, not whether a Muslim can ask forgiveness.
+
+**The biblical connection.** Beyond the Message points to God’s grace in Christ, which enables confession and changed life. Christian hope does not rest on pretending the person never sinned or on denying the practical obligation to make amends.
+
+**A question to consider.** If both scriptures say God is merciful, what additional claim does Titus make by describing salvation and renewal through Jesus Christ?
+
+### Comparison 02 — Are good works the price of salvation or its fruit?
+
+**The Islamic sources (plain-language summaries).** Qur'an 2:82 links faith and righteous deeds to Paradise; 23:102–103 and 7:8–9 describe meaningful scales, and 99:7–8 speaks of the display of even small deeds. Sahih Muslim 2581 warns that religious practice without justice to others can lead to ruin. Bukhari 6463 nevertheless says deeds alone do not save without divine mercy. These sources should all be read together. [Q4-Q7; Q15; H1-H2]
+
+**Ephesians 2:8–10 (KJV), complete verses.** [B1]
+
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+> 2:9 — Not of works, lest any man should boast.
+> 2:10 — For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.
+
+**James 2:15–18 (KJV), complete verses.** [B5]
+
+> 2:15 — If a brother or sister be naked, and destitute of daily food,
+> 2:16 — And one of you say unto them, Depart in peace, be ye warmed and filled; notwithstanding ye give them not those things which are needful to the body; what doth it profit?
+> 2:17 — Even so faith, if it hath not works, is dead, being alone.
+> 2:18 — Yea, a man may say, Thou hast faith, and I have works: shew me thy faith without thy works, and I will shew thee my faith by my works.
+
+**Understand the context.** Ephesians joins the gift of salvation with a life created for good deeds. James speaks to a believer's obligation to supply real material needs, not a theoretical argument about earning a religious score. The Muslim scales texts address justice and accountability, but the hadith about mercy makes it a mistake to treat every Islamic interpretation as a fixed pass/fail percentage.
+
+**Examine the difference.** The question is what *grounds* acceptance before God and how actions relate to it. The Christian teaching printed here locates the saving gift in God's grace and describes good works as the resulting purpose; Islam often describes faith, deeds, repentance and mercy as closely interrelated in final judgment. They are different frameworks but not a division between 'one religion cares about charity' and 'the other does not.'
+
+**The biblical connection.** A Christian who neglects a hungry neighbor while boasting of grace is contradicted by James. The saving work of Christ is not a reason to withhold practical mercy; grace is expected to transform the believer's actions.
+
+**A question to consider.** How does the word **for** in Ephesians 2:10 connect good works to the grace of verses 8–9, and what does James require of someone who claims faith but refuses to help a neighbor?
+
+### Comparison 03 — What is the ground of forgiveness and confidence before God?
+
+**The Islamic sources (plain-language summaries).** Qur'an 4:48 and 4:116 assign special seriousness to associating partners with God and leave forgiveness of other sins to God's will; the wider Qur'anic call to repentance includes hope of mercy. Qur'an 10:62–64 offers comfort to God's friends, while the final-judgment scales require accountable conduct. These texts do not support a claim that all Muslims are always afraid or have no spiritual hope. Nor do they affirm the Christian teaching that reconciliation occurs through the incarnate Son's atoning death. [Q8; Q12; Q15; I1]
+
+**Romans 3:23–26 (KJV), complete verses.** [B2]
+
+> 3:23 — For all have sinned, and come short of the glory of God;
+> 3:24 — Being justified freely by his grace through the redemption that is in Christ Jesus:
+> 3:25 — Whom God hath set forth to be a propitiation through faith in his blood, to declare his righteousness for the remission of sins that are past, through the forbearance of God;
+> 3:26 — To declare, I say, at this time his righteousness: that he might be just, and the justifier of him which believeth in Jesus.
+
+**Romans 5:8–10 (KJV), complete verses.** [B6]
+
+> 5:8 — But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.
+> 5:9 — Much more then, being now justified by his blood, we shall be saved from wrath through him.
+> 5:10 — For if, when we were enemies, we were reconciled to God by the death of his Son, much more, being reconciled, we shall be saved by his life.
+
+**John 5:24 (KJV), complete verse.** [B7]
+
+> 5:24 — Verily, verily, I say unto you, He that heareth my word, and believeth on him that sent me, hath everlasting life, and shall not come into condemnation; but is passed from death unto life.
+
+**Understand the context.** Paul explains why all people need God's grace and identifies Christ's death and resurrection as the means of reconciliation. John presents Jesus' promise of life and release from condemnation to the believer. Whether the Christian claim is true is to be investigated; its content is not simply a claim that God's mercy is more generous than that described in the Qur'an.
+
+**Examine the difference.** The difference is the role of **Christ himself**. In the mainstream Islamic account, one seeks Allah's pardon through faith, return and divine compassion without a necessary incarnation and atoning crucifixion. In the evangelical Christian account, mercy reaches sinners through God's redemptive act in Christ. Good deeds remain important but cannot replace the Savior.
+
+**The biblical connection.** Beyond the Message proclaims confidence in the finished work and promise of Jesus Christ; that assurance calls forth repentance, justice and service rather than permission to injure others.
+
+**A question to consider.** If both traditions honor mercy and insist that humans are accountable, how does Paul's statement that sinners are reconciled by the death of God's Son change the meaning of salvation?
+
+### Questions to discuss after these comparisons
+
+1. Which Qur'anic verses give real hope of forgiveness, and which warn about the judgment of deeds?
+2. How does the hadith about God's mercy change a common Christian caricature of Islamic 'works salvation'?
+3. What does *tawba* involve beyond feeling remorse, especially when another person was harmed?
+4. What does the 'bankrupt' hadith say about the moral limits of prayer or charity that ignore injured neighbors?
+5. What evidence would justify assigning an exact numeric threshold to the Qur'anic scales?
+6. How does the Qur'an's Adam-and-burden language differ from particular Christian explanations of inherited guilt?
+7. What does Ephesians 2:10 add to the Christian teaching in 2:8–9?
+8. Why do Romans 3 and 5 connect forgiveness to the death of Jesus rather than merely to divine disposition?
+9. How could a Muslim describe the hope in Qur'an 10:62–64 without denying accountability?
+10. What would you most want a sincere person from the other faith to understand about their own tradition's teaching on salvation?
+
+**A respectful conversation opening.** I see that the Qur'an repeatedly speaks of God's mercy and that an important hadith says human deeds alone are not sufficient. Could you tell me how you understand repentance and forgiveness? I would like to share why the New Testament places my hope in what Jesus Christ has done, and we can look together at the passages printed above.
+
+## Accuracy notes and further research
+
+- **Mercy:** Islam does not deny divine mercy. Qur'an 39:53–54 and the Bukhari report must appear in the main argument, not in a footnote to be ignored. [Q1; H1]
+- **Deeds:** the scales and accountability texts do not establish an invented 51-percent passing rule. They must be read alongside repentance and mercy. [Q4-Q7; Q15; H1]
+- **Repentance:** *tawba* includes turning back, reform and attention to harms. Khalil draws especially on Sufi sources; the case does not claim a universal identical formula for every school. [Q9; Q13-Q14; M1]
+- **Sunni hadith:** Bukhari 6463 and Muslim 2581 are later compiled transmitted reports, not independently recorded statements or identical to direct Qur'anic verse. [H1; H2]
+- **Shirk:** 4:48 and 4:116 need interpretation in relation to repentance before death. Do not say the Qur'an simply denies all possible forgiveness of every former polytheist. [Q1; Q8; Q14; I1]
+- **Assurance:** do not portray all Muslims as hopeless, or all Christians as sharing one position on eternal security. [Q12; B4; B7]
+- **Christian works:** the comparison must quote Ephesians 2:10 and James 2, not merely grace language that can be misused to ignore injustice. [B1; B5]
+- **Christ's role:** the Bible's claim about atonement is a substantive Christian religious claim; textual analysis alone does not prove the supernatural event. [B2; B6; B8]
+- **Personal motive:** disagreements over divine revelation do not prove a Muslim's dishonesty or grant a Christian insight into another person's ultimate fate.
+- **Translation:** Islamic texts are summarized in attributed plain language rather than misleadingly quoted as one modern English translation; KJV biblical excerpts are identified and complete within the selected range.
+
