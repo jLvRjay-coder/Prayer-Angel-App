@@ -234,15 +234,15 @@ From the Christian perspective used here, the book's teachings also require test
 
 ## Biblical Verdict
 
-**What does this teaching claim?** The Book of Abraham, published as Abrahamic scripture through Joseph Smith, has been understood as a translation from Egyptian papyri. The Church also discusses alternatives involving now-missing papyri or revelation prompted by the artifacts. The surviving Horos fragment, Egyptian working papers, and published facsimiles permit some direct comparison; they do not account for every item Smith once owned. Claims about a translation and claims about a separate revelation must be evaluated as distinct explanations. [2; 3; 4; 5; 6]
+**What does this teaching claim?** The Book of Abraham, published as Abrahamic scripture through Joseph Smith, has been understood as a translation from Egyptian papyri. The Church also discusses alternatives involving now-missing papyri or revelation prompted by the artifacts. The surviving Horos fragment, Egyptian working papers, and published facsimiles permit some direct comparison; they do not account for every item Smith once owned. Claims about a translation and claims about a separate revelation must be evaluated as distinct explanations. [2, 3, 4, 5, 6]
 
-**What does the New Testament teach?** John 1:1–3 and Colossians 1:16 present creation through the divine Word and Son. Hebrews 1:1–4 identifies the Son's unique role in God's revelation. Galatians 3:6–16 understands the promise to Abraham as blessing through faith and fulfillment in Christ; Romans 4:1–5 explains righteousness credited through faith. Galatians 1:6–9 and 1 John 4:1–3 provide a Christian test for a later message. These are the biblical standards of this ministry, not discoveries drawn from the papyri. [21; 22]
+**What does the New Testament teach?** John 1:1–3 and Colossians 1:16 present creation through the divine Word and Son. Hebrews 1:1–4 identifies the Son's unique role in God's revelation. Galatians 3:6–16 understands the promise to Abraham as blessing through faith and fulfillment in Christ; Romans 4:1–5 explains righteousness credited through faith. Galatians 1:6–9 and 1 John 4:1–3 provide a Christian test for a later message. These are the biblical standards of this ministry, not discoveries drawn from the papyri. [21, 22]
 
-**Where is the fundamental contradiction?** The extant Egyptian evidence poses a substantial obstacle to treating the surviving material as a straightforward ancient linguistic source for the English Book of Abraham. That documentary difficulty does not by itself prove deliberate deception or show what was on any lost material. The distinct Christian doctrinal concern arises where accounts of a premortal human society, the plurality of 'the Gods' in creation, or added priesthood requirements alter the one Creator's identity or Christ's sufficiency as taught in the New Testament. Such changes cannot be accepted as authoritative within Beyond the Message's evangelical and Trinitarian Christian standard. Not every extra detail is necessarily a contradiction; each claim needs to be tested in context. [2; 4; 21; 22]
+**Where is the fundamental contradiction?** The extant Egyptian evidence poses a substantial obstacle to treating the surviving material as a straightforward ancient linguistic source for the English Book of Abraham. That documentary difficulty does not by itself prove deliberate deception or show what was on any lost material. The distinct Christian doctrinal concern arises where accounts of a premortal human society, the plurality of 'the Gods' in creation, or added priesthood requirements alter the one Creator's identity or Christ's sufficiency as taught in the New Testament. Such changes cannot be accepted as authoritative within Beyond the Message's evangelical and Trinitarian Christian standard. Not every extra detail is necessarily a contradiction; each claim needs to be tested in context. [2, 4, 21, 22]
 
 **Why does this matter for knowing Christ and salvation?** The Christian gospel depends on who the Son is, the Creator's relationship to creation, and the sufficiency of Christ's saving work. The apostolic promise to Abraham comes to its fulfillment in Christ, not through an additional claimed translation that redefines the authority through which sinners are reconciled to God. We proclaim salvation in Jesus Christ alone, by grace through faith; see [John 14:6](https://www.biblegateway.com/passage/?search=John+14%3A6&version=KJV), [Acts 4:12](https://www.biblegateway.com/passage/?search=Acts+4%3A12&version=KJV), and [Ephesians 2:8–10](https://www.biblegateway.com/passage/?search=Ephesians+2%3A8-10&version=KJV).
 
-**What should the reader investigate next?** Examine the Church's own descriptions of the surviving papyri and of the missing-papyrus and catalyst explanations. Compare Abraham 3–4 with Genesis 1, Isaiah 44:6, John 1:1–3, and Colossians 1:16, and Abraham 2 with Galatians 3 and Romans 4. Ask which claims the surviving artifacts can actually support, and which require a separate theological case for revelation. The paired readings below provide the central texts without requiring a detour. [2; 4; 21; 22]
+**What should the reader investigate next?** Examine the Church's own descriptions of the surviving papyri and of the missing-papyrus and catalyst explanations. Compare Abraham 3–4 with Genesis 1, Isaiah 44:6, John 1:1–3, and Colossians 1:16, and Abraham 2 with Galatians 3 and Romans 4. Ask which claims the surviving artifacts can actually support, and which require a separate theological case for revelation. The paired readings below provide the central texts without requiring a detour. [2, 4, 21, 22]
 
 **An invitation to examine Christ.** If the Book of Abraham is an important part of your faith, we invite you to examine its strongest explanations, bring your questions, and read the New Testament alongside it. Our disagreement concerns claimed authority and biblical teaching; it is not a presumption about your honesty or devotion. The question worth exploring together is who Jesus Christ is and whether his apostolic gospel needs a later authority to make its promise complete.
 
@@ -252,9 +252,9 @@ The central biblical passages are reproduced below in the King James Version (KJ
 
 ### Comparison 01 — What do the papyri establish about claimed revelation?
 
-**What the LDS sources say — the Book of Abraham's origin (plain-language summary).** Joseph Smith acquired Egyptian papyri in 1835 and produced the Book of Abraham. The published work and later LDS accounts connect it with an ancient Abrahamic record. The official Church essay describes the surviving Egyptian fragments and acknowledges that they do not correspond in a straightforward way to the published Abrahamic narrative, while discussing explanations such as missing material or revelation arising through the study of the papyri. These models are not interchangeable: one proposes a text-bearing source now missing, another appeals to divine revelation without the same direct linguistic mapping. [2; 3; 4; 5; 6]
+**What the LDS sources say — the Book of Abraham's origin (plain-language summary).** Joseph Smith acquired Egyptian papyri in 1835 and produced the Book of Abraham. The published work and later LDS accounts connect it with an ancient Abrahamic record. The official Church essay describes the surviving Egyptian fragments and acknowledges that they do not correspond in a straightforward way to the published Abrahamic narrative, while discussing explanations such as missing material or revelation arising through the study of the papyri. These models are not interchangeable: one proposes a text-bearing source now missing, another appeals to divine revelation without the same direct linguistic mapping. [2, 3, 4, 5, 6]
 
-**John 1:1–3 (KJV), complete verses.** [21; 22]
+**John 1:1–3 (KJV), complete verses.** [21, 22]
 
 > 1:1 — In the beginning was the Word, and the Word was with God, and the Word was God.
 > 1:2 — The same was in the beginning with God.
@@ -270,17 +270,17 @@ The central biblical passages are reproduced below in the King James Version (KJ
 
 ### Comparison 02 — One Creator, or a new account of the 'Gods'?
 
-**What the LDS source says — Abraham 3–4 (plain-language summary).** Abraham 3 describes intelligences and a premortal setting, and Abraham 4 describes 'the Gods' organizing the heavens and earth. LDS interpreters explain these passages in relation to a premortal council and their account of heavenly beings and creation. This is not identical to saying Latter-day Saints lack any belief in the divinity of Jesus; the doctrinal question is the identity and relationship of God, the Son, creation, and premortal existence. [21; 22]
+**What the LDS source says — Abraham 3–4 (plain-language summary).** Abraham 3 describes intelligences and a premortal setting, and Abraham 4 describes 'the Gods' organizing the heavens and earth. LDS interpreters explain these passages in relation to a premortal council and their account of heavenly beings and creation. This is not identical to saying Latter-day Saints lack any belief in the divinity of Jesus; the doctrinal question is the identity and relationship of God, the Son, creation, and premortal existence. [21, 22]
 
-**Isaiah 44:6 (KJV), complete verse.** [21; 22]
+**Isaiah 44:6 (KJV), complete verse.** [21, 22]
 
 > Thus saith the LORD the King of Israel, and his redeemer the LORD of hosts; I am the first, and I am the last; and beside me there is no God.
 
-**Genesis 1:1 (KJV), complete verse.** [21; 22]
+**Genesis 1:1 (KJV), complete verse.** [21, 22]
 
 > In the beginning God created the heaven and the earth.
 
-**John 1:3 (KJV), complete verse.** [21; 22]
+**John 1:3 (KJV), complete verse.** [21, 22]
 
 > All things were made by him; and without him was not any thing made that was made.
 
@@ -294,17 +294,17 @@ The central biblical passages are reproduced below in the King James Version (KJ
 
 ### Comparison 03 — Where does Abraham's blessing lead?
 
-**What the LDS source says — Abraham 2:9–11 (plain-language summary).** The passage connects Abraham's seed and worldwide blessing to priesthood and covenant promises. LDS teaching connects those promises with restoration and priesthood authority. The biblical comparison should ask not merely whether both texts honor Abraham, but what grants access to his promised blessing and how it is fulfilled. [21; 22]
+**What the LDS source says — Abraham 2:9–11 (plain-language summary).** The passage connects Abraham's seed and worldwide blessing to priesthood and covenant promises. LDS teaching connects those promises with restoration and priesthood authority. The biblical comparison should ask not merely whether both texts honor Abraham, but what grants access to his promised blessing and how it is fulfilled. [21, 22]
 
-**Galatians 3:8 (KJV), complete verse.** [21; 22]
+**Galatians 3:8 (KJV), complete verse.** [21, 22]
 
 > And the scripture, foreseeing that God would justify the heathen through faith, preached before the gospel unto Abraham, saying, In thee shall all nations be blessed.
 
-**Romans 4:5 (KJV), complete verse.** [21; 22]
+**Romans 4:5 (KJV), complete verse.** [21, 22]
 
 > But to him that worketh not, but believeth on him that justifieth the ungodly, his faith is counted for righteousness.
 
-**Hebrews 7:25 (KJV), complete verse.** [21; 22]
+**Hebrews 7:25 (KJV), complete verse.** [21, 22]
 
 > Wherefore he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them.
 
