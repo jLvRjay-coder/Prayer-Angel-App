@@ -268,7 +268,7 @@ The theological question remains about Christ's divine identity, crucifixion, re
 
 **Understand the context.** Acts commends checking proclamation against Scripture. First John requires testing religious claims in relation to Christ. Luke reports the risen Jesus' teaching about suffering, resurrection, and the proclamation of forgiveness. These passages do not make a promise that every biblical manuscript was copied without error.
 
-**Examine the difference.** A copied variant, an invented attribution, an inaccurate oral reading, or suppressing a passage should be described using the evidence for that specific act. A dated Christian manuscript can answer a question about its reading; it cannot by itself settle every theological claim about inspiration.
+**Examine the difference.** A copied variant, an invented attribution, an inaccurate oral reading, or suppressing a passage should be described using the evidence for that specific act. Codex Sinaiticus is one dated Christian manuscript that can answer a question about a pre-Islamic reading; it cannot by itself settle every theological claim about inspiration. [M3; M4]
 
 **The biblical connection.** Christians must examine evidence about the Bible honestly, but an unspecific accusation of corruption cannot by itself nullify the central apostolic testimony about Jesus.
 
