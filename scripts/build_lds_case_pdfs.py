@@ -1,7 +1,8 @@
-"""Render source-linked LDS Case Files 002–012 PDFs from canonical Markdown.
+"""Render source-linked LDS Case Files 002–012 and the closing guide from Markdown.
 
-Review/build dependency: reportlab. The live app only reads the checked-in PDF.
-The historical narratives remain owned by belief_case_002.md through belief_case_012.md.
+Review/build dependency: reportlab. The app reads the checked-in PDFs.
+The canonical source manuscripts remain belief_case_002.md through belief_case_012.md
+and belief_conversation_lds.md.
 """
 from __future__ import annotations
 
@@ -103,7 +104,10 @@ def inline(text: str) -> str:
 
 def build() -> None:
     source = SOURCE.read_text(encoding="utf-8")
-    if source.count("## Biblical Verdict") != 1:
+    if CASE_ID == "conversation":
+        if source.count("### Guided Reading ") != 3 or "## Biblical Verdict" in source:
+            raise ValueError("The conversation guide needs three guided readings, not a case verdict")
+    elif source.count("## Biblical Verdict") != 1:
         raise ValueError("The canonical case must contain exactly one Biblical Verdict")
     story = []
     lines = source.splitlines()
@@ -116,6 +120,8 @@ def build() -> None:
             i += 1
             continue
 
+        if CASE_ID == "conversation" and line == "## Collection notes":
+            break  # Private guide editorial notes are excluded from its public PDF.
         if line.startswith("## "):
             sources = line == "## Sources and reading" or sources
             story.append(Paragraph(inline(line[3:]), STYLES["h2"]))
@@ -212,3 +218,8 @@ if __name__ == "__main__":
         SOURCE = ROOT / f"belief_case_{number}.md"
         OUTPUT = ROOT / f"belief_case_{number}.pdf"
         build()
+    CASE_ID = "conversation"
+    TITLES[CASE_ID] = "A Christian Conversation Guide for LDS Friends"
+    SOURCE = ROOT / "belief_conversation_lds.md"
+    OUTPUT = ROOT / "belief_conversation_lds.pdf"
+    build()
