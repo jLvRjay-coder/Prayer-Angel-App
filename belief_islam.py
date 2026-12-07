@@ -33,6 +33,18 @@ CASE_CHAPTERS = (
     ("sources", "Sources", ("Sources and reading",)),
 )
 
+QURAN_CHAPTERS = (
+    ("overview", "Overview", ("Investigation summary", "The claim under investigation", "How this investigation weighs evidence")),
+    ("evidence", "Evidence", ("The historical timeline", "Exhibit one The Qur'an's own preservation claim", "Exhibit two Reported collection under Abu Bakr", "Exhibit three The Uthmanic standardization", "Exhibit four Early manuscripts and dating", "Exhibit five Readings and the Sana'a palimpsest")),
+    ("witnesses", "Sources & Witnesses", ("Assessing the witnesses and sources",)),
+    ("explanations", "Explanations", ("The strongest Muslim argument", "Competing explanations", "Motives benefits and costs")),
+    ("scripture", "Scripture", ("A biblical assessment",)),
+    ("assessment", "Assessment", ("Findings and confidence", "Overall assessment")),
+    ("verdict", "Biblical Verdict", ("Biblical Verdict",)),
+    ("discuss", "Discuss", ("Read compare and discuss", "Accuracy notes and further research")),
+    ("sources", "Sources", ("Sources and reading",)),
+)
+
 ISLAM_CASE_FILES = {
     "00": {
         "title": "Islam & biblical Christianity",
@@ -60,5 +72,20 @@ ISLAM_CASE_FILES = {
         "sources": 39,
         "source_ids": ("P1", "Q1", "Q2", "Q4", "Q5", "Q6", "Q8", "Q10", "Q14", "Q17", "Q18", "Q19", "Q95", "H1", "H2", "H3", "H4", "H5", "H95", "A1", "A2", "A3", "A4", "A5", "A9", "B1", "B2", "B3", "B4", "B5", "B6", "B7", "B8", "B9", "B10", "B11", "B12", "B95", "B96"),
         "download_name": "Islam_Case_File_001_Muhammad_and_the_Prophetic_Claim.pdf",
+    },
+    "002": {
+        "title": "The Qur'an: Revelation, Collection, and Transmission",
+        "topic": "Qur'anic revelation, compilation and early manuscripts",
+        "description": "The reported collections, Uthmanic archetype, reading traditions and Christian assessment",
+        "reading_time": "About 35–45 minutes in full",
+        "markdown": ROOT / "belief_case_islam_002.md",
+        "pdf": ROOT / "belief_case_islam_002.pdf",
+        "chapters": QURAN_CHAPTERS,
+        "sources": 21,
+        "source_ids": ("Q1", "Q2", "Q3", "Q4", "Q5", "Q6", "Q7",
+                       "H1", "H2", "H3", "M1", "M2", "M3", "M4", "M5",
+                       "B1", "B2", "B3", "B4", "B5", "B6"),
+        "download_name": "Islam_Case_File_002_Quran_Revelation_Collection_and_Transmission.pdf",
+        "perspective": "Early manuscript evidence, transmitted Sunni reports and evangelical Christian theological conclusions are distinguished.",
     },
 }
