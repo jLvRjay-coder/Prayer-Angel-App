@@ -45,6 +45,18 @@ QURAN_CHAPTERS = (
     ("sources", "Sources", ("Sources and reading",)),
 )
 
+EARLIER_SCRIPTURE_CHAPTERS = (
+    ("overview", "Overview", ("Investigation summary", "The claim under investigation", "How this investigation weighs evidence")),
+    ("evidence", "Evidence", ("The historical timeline", "Exhibit one The Torah and Gospel are affirmed", "Exhibit two Distortion, concealment, and written attribution", "Exhibit three The Injil and the four Gospels", "Exhibit four A Torah that could be read", "Exhibit five Pre-Islamic New Testament manuscripts", "Exhibit six Predictions, authority and Christ's identity")),
+    ("witnesses", "Sources & Witnesses", ("Assessing the witnesses and sources",)),
+    ("explanations", "Explanations", ("The strongest Muslim argument", "Competing explanations", "Motives benefits and costs")),
+    ("scripture", "Scripture", ("A biblical assessment",)),
+    ("assessment", "Assessment", ("Findings and confidence", "Overall assessment")),
+    ("verdict", "Biblical Verdict", ("Biblical Verdict",)),
+    ("discuss", "Discuss", ("Read compare and discuss", "Accuracy notes and further research")),
+    ("sources", "Sources", ("Sources and reading",)),
+)
+
 ISLAM_CASE_FILES = {
     "00": {
         "title": "Islam & biblical Christianity",
@@ -87,5 +99,20 @@ ISLAM_CASE_FILES = {
                        "B1", "B2", "B3", "B4", "B5", "B6"),
         "download_name": "Islam_Case_File_002_Quran_Revelation_Collection_and_Transmission.pdf",
         "perspective": "Early manuscript evidence, transmitted Sunni reports and evangelical Christian theological conclusions are distinguished.",
+    },
+    "003": {
+        "title": "The Qur'an and Earlier Scripture: Torah, Gospel, and the Claim of Corruption",
+        "topic": "The Torah, Injil, tahrif and the New Testament",
+        "description": "Islamic affirmation and criticism of earlier scripture, the manuscript record, and the Christian gospel",
+        "reading_time": "About 40–50 minutes in full",
+        "markdown": ROOT / "belief_case_islam_003.md",
+        "pdf": ROOT / "belief_case_islam_003.pdf",
+        "chapters": EARLIER_SCRIPTURE_CHAPTERS,
+        "sources": 24,
+        "source_ids": ("Q1", "Q2", "Q3", "Q4", "Q5", "Q6", "Q7", "Q8", "Q9", "Q10", "Q11", "Q12",
+                       "H1", "M1", "M2", "M3", "M4", "M5",
+                       "B1", "B2", "B3", "B4", "B5", "B6"),
+        "download_name": "Islam_Case_File_003_Torah_Gospel_and_the_Claim_of_Corruption.pdf",
+        "perspective": "The manuscript history and Islamic interpretations are distinguished from Beyond the Message's Trinitarian Christian verdict.",
     },
 }
