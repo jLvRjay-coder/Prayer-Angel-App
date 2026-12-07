@@ -210,6 +210,26 @@ The next investigation turns from life within the practice to its discontinuatio
 
 **What does the New Testament teach?** Jesus refers to the creation pattern in which two become one flesh (Matthew 19:4–6). Ephesians 5:25 calls a husband to Christlike self-giving love; 1 Corinthians 7:3–5 treats marital duties as reciprocal; and 1 Timothy 5:8 stresses responsibility for dependents. Acts 5:29 honors obedience to God, but an asserted divine command still requires examination rather than being authenticated by costly obedience alone. Ephesians 2:8–10 locates salvation in God's grace through faith, with good works following from his gift; 1 John 5:11–12 places eternal life in the Son. This is the ministry's evangelical reading of the relevant passages, not a claim that every Old Testament plural household is ignored. [15-20]
 
+**The Scripture in context — read here (KJV).**
+
+**1 Corinthians 7:3 (KJV), complete verse.**
+
+> 7:3 — Let the husband render unto the wife due benevolence: and likewise also the wife unto the husband.
+
+**Ephesians 5:25 (KJV), complete verse.**
+
+> 5:25 — Husbands, love your wives, even as Christ also loved the church, and gave himself for it;
+
+**1 Timothy 5:8 (KJV), complete verse.**
+
+> 5:8 — But if any provide not for his own, and specially for those of his own house, he hath denied the faith, and is worse than an infidel.
+
+**Ephesians 2:8 (KJV), complete verse.**
+
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+
+**Understand the connection.** Paul addresses reciprocal responsibilities in marriage, commands care for wives, and requires provision for dependents; Ephesians locates salvation in God's grace. These texts should be considered alongside the diverse experiences of women and children, not used to flatten their histories into one account. The LDS teaching is summarized above; the guided comparisons below continue the examination without requiring readers to leave this section for the key verses.
+
 **Where is the fundamental contradiction?** The contradiction is **not** that faithful women could describe meaningful lives in plural households, that plural families existed in the Old Testament, or that people suffered because of federal prosecution. Those are realities to be examined honestly. The theological disagreement arises where a later claim of divine authority makes plural marriage a commanded exception to the marital pattern Jesus invokes, or connects obedience to a particular sealing system with promised eternal destiny. The Old Testament's description and regulation of polygyny do not by themselves establish a command for a nineteenth-century restoration. From Beyond the Message's Christian perspective, the cited New Testament passages do not authorize a required system of plural unions or locate salvation in that arrangement. The claim of divine authorization must be argued for independently of the practice's defenders, hardships, or demographic effects. [2-4, 13-20]
 
 **Why does this matter for knowing Christ and salvation?** Family arrangements affect real people: women, men, children, and those who depend on them for security and care. The Christian standard requires truthful hearing of testimony, reciprocal obligation, provision for dependents, and sacrificial love. It does not grant religious authorities an exemption from those duties. A family's spiritual confidence must not be made to rest on acceptance of a disputed leader's marriage arrangement. The gospel offered here points to Jesus Christ, through whom God gives eternal life by grace; it does not dismiss any participant's religious sincerity, personal agency, or genuine family bonds. [5-8, 13, 17-20]
