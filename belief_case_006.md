@@ -202,9 +202,103 @@ The formal administration of healing became more restricted, and later definitio
 
 The Christian assessment concerns what warrants the system's claims about necessary authority and access to God. From the project's perspective, the New Testament grounds that access in Christ's enduring priesthood and completed work. The dated LDS records establish what was taught and organized; an additional argument is needed to establish their claimed divine origin and necessity for exaltation.
 
+## Biblical Verdict
+
+**What does this teaching claim?** The LDS account holds that priesthood authority was restored through Joseph Smith and that authorized ordinances and covenants are integral to God's plan of exaltation. Early Relief Society records document substantial work by women, including teaching, leadership, and laying hands on the sick in faith. Later institutional practice more narrowly defined who performs formal healing administrations; current teaching distinguishes priesthood office and keys from authority women exercise in Church service and temple worship. The historical records establish changes in language and practice, not independent proof of divine authorization. [2-17]
+
+**What does the New Testament teach?** Hebrews 7:24–25 presents Jesus Christ's enduring priesthood and saving intercession; Hebrews 10:19–22 invites believers to draw near to God through his blood. First Peter 2:9 calls believers a royal priesthood. Acts 2:17–18 and Romans 16 describe women's spiritual participation and ministry, while James 5:14 assigns anointing and prayer for the sick to church elders. Ephesians 2:8–10 grounds salvation in grace through faith and places good works in the life that follows. None of these passages should be flattened into a claim that churches have no offices or that all Christian traditions agree on women's ordination. [18-21]
+
+**Where is the fundamental contradiction?** A woman exercising spiritual gifts or an LDS leader serving under Christ is not, **by itself**, a contradiction of the New Testament. Nor does a change in healing rules alone prove deliberate deception. The substantive disagreement arises when a later *restored* priesthood and temple sealing system is treated as divinely required for the highest promised eternal destiny. In the evangelical and Trinitarian reading of Beyond the Message, Christ's enduring priesthood and saving work are sufficient to bring believers to God; the New Testament does not establish the necessity of Nauvoo-derived priesthood keys or temple sealings as conditions of acceptance with him. Latter-day Saints understand these ordinances as administered **through** Christ, not as the work of a rival savior; the question is whether the claimed requirements follow from the apostles' teaching. [12-20]
+
+**Why does this matter for knowing Christ and salvation?** A person should be able to ask what opens the way to God and on whose authority a saving requirement rests. The biblical hope this ministry proclaims centers on Jesus, who continually intercedes for those who come to God by him. We regard obedience and the life of the church as important responses to grace, not a supplement to Christ that secures reconciliation. We can acknowledge women's real contributions and Latter-day Saints' devotion to Christ while disagreeing about the necessity of a claimed restoration of priesthood and temple authority. [15-21]
+
+**What should the reader investigate next?** Compare the March and April 1842 Relief Society records, Doctrine and Covenants 25, 84, 131 and 132, and the current General Handbook's statements about priesthood and healing. Set those claims alongside Hebrews 7:24–25 and 10:19–22, 1 Peter 2:9, Romans 16:1–3, Acts 2:18, James 5:14, and Ephesians 2:8–10. The three comparisons immediately below summarize the LDS and historical claims and print the central KJV passages so you can evaluate the main issue here without interrupting your reading. [2-21]
+
+**An invitation to examine Christ.** If you are LDS, we invite you to explain what priesthood power and temple covenants mean in your faith and how you understand them to depend upon Jesus. We want to hear that account fairly. We also invite you to examine the New Testament's presentation of his eternal intercession and ask whether anything additional is necessary to receive the saving access he offers. Our Christian conclusion is firm; our invitation makes no judgment about your motives or sincerity.
+
 ## Read compare and discuss
 
-Read the March and April 1842 records, Doctrine and Covenants 25:7 and 131:1-4, and current General Handbook sections 3.4 and 18.13. Compare Hebrews 7:23-28 and 10:10-22, 1 Peter 2:5-9, James 5:14-16, and Romans 16. Keep a separate list of offices, gifts, delegated duties, and claims about eternal destiny.
+**Read the central passages here.** Scripture below is quoted from the **King James Version (KJV)**. **LDS revelations, historical records, and current handbook provisions are given as clearly labeled summaries, not purported verbatim quotations.** References to original documents remain below for optional checking. Each comparison separates the historical record from the theological conclusion.
+
+### Comparison 01 — What grants access to God: Christ's priesthood or restored authority?
+
+**What the LDS sources teach — priesthood restoration and ordinances (plain-language summary).** Doctrine and Covenants 84 connects priesthood and its ordinances with knowledge of God's power; current LDS teaching distinguishes keys, offices, delegated authority and power through covenants. Latter-day Saints believe their priesthood functions under Jesus Christ and does not replace him. The historical question is whether the nineteenth-century restoration claim is independently demonstrated. The biblical question is whether its specific authority structure is required for the saving access described by the apostles. [2, 12, 15-17]
+
+**Hebrews 7:24–25 (KJV), complete verses.** [18]
+
+> 7:24 — But this man, because he continueth ever, hath an unchangeable priesthood.
+> 7:25 — Wherefore he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them.
+
+**Hebrews 10:19 (KJV), complete verse.** [19]
+
+> 10:19 — Having therefore, brethren, boldness to enter into the holiest by the blood of Jesus,
+
+**Hebrews 10:22 (KJV), complete verse.** [19]
+
+> 10:22 — Let us draw near with a true heart in full assurance of faith, having our hearts sprinkled from an evil conscience, and our bodies washed with pure water.
+
+**Understand the context.** Hebrews contrasts successive mortal priests with the Son who lives and intercedes forever. Its invitation to draw near flows from his offering and priesthood. It does not abolish Christian community or make every question of church leadership disappear. The LDS reply is that authorized priesthood ordinances are exercised in his name; that claim should be addressed as stated.
+
+**Examine the difference.** The existence of priesthood offices in an LDS community establishes how it understands authority; it does not independently establish an ancient or divine restoration. Conversely, saying that Jesus is the final high priest does not, without argument, prove every possible church office illegitimate. The contested point is a newly asserted, necessary channel of saving ordinances.
+
+**The biblical connection.** Beyond the Message proclaims that Christ himself provides sufficient access to the Father through his enduring intercession, without requiring acceptance of a later restoration claim as a condition of salvation.
+
+**A question to consider.** When Hebrews tells believers to draw near through Jesus, what would establish that a further priesthood restoration is necessary for that invitation to be effective?
+
+### Comparison 02 — What did women do, and how should their ministry be understood?
+
+**What the LDS sources record — Relief Society and healing (plain-language summary).** The March 1842 minutes document a Relief Society presidency and women's organizational responsibilities. The April 1842 record reports Joseph Smith defending women who laid hands on the sick in faith. Later reports use appointment language such as *ordain* and *set apart*; their meaning in context cannot be assumed identical to a modern ordained priesthood office. Current Handbook section 18.13 restricts **formal administration to the sick** to Melchizedek Priesthood holders, while LDS women may still pray for healing and serve in significant Church and temple roles. These are real historical distinctions, not evidence that women either held every priesthood office or had no religious responsibilities. [2-11, 15-16]
+
+**Romans 16:1–3 (KJV), complete verses.** [21]
+
+> 16:1 — I commend unto you Phebe our sister, which is a servant of the church which is at Cenchrea:
+> 16:2 — That ye receive her in the Lord, as becometh saints, and that ye assist her in whatsoever business she hath need of you: for she hath been a succourer of many, and of myself also.
+> 16:3 — Greet Priscilla and Aquila my helpers in Christ Jesus:
+
+**Acts 2:18 (KJV), complete verse.** [20]
+
+> 2:18 — And on my servants and on my handmaidens I will pour out in those days of my Spirit; and they shall prophesy:
+
+**James 5:14 (KJV), complete verse.** [20]
+
+> 5:14 — Is any sick among you? let him call for the elders of the church; and let them pray over him, anointing him with oil in the name of the Lord:
+
+**Understand the context.** Paul commends women's participation in the church's work; Acts depicts the Spirit's gifts among women and men; James gives a particular instruction about sick people and elders. These verses should be considered together. They do not by themselves resolve all questions about ordination, church governance, or every later form of healing prayer.
+
+**Examine the difference.** The documented shift in formal LDS healing practice is a historical finding. Whether the change reflects warranted regulation or tension with earlier practice is a further argument. Similarly, women's New Testament ministry must be acknowledged without using their work to prove that every Christian tradition assigns every office identically.
+
+**The biblical connection.** The Spirit's work and faithful service of women are genuine features of the apostolic community. We can honor that ministry while asking separately whether the later LDS claims about exclusive restored priesthood authority have biblical warrant.
+
+**A question to consider.** How would you distinguish a spiritual gift, responsibility to lead, appointment to serve, and ordination to an office before judging what changed?
+
+### Comparison 03 — Are temple sealings necessary to receive Christ's promised salvation?
+
+**What the LDS sources teach — exaltation and eternal families (plain-language summary).** Doctrine and Covenants 131:1–4 associates the highest degree of celestial glory with entering the new and everlasting covenant of marriage; section 132 links authorized sealing to exaltation. Current LDS teaching presents these covenants as centered in Christ, and teaches that faithful people lacking an opportunity for certain ordinances in mortality will not simply be deprived of blessings because of that circumstance. The question is not whether Latter-day Saints value Jesus or families; it is whether the additional claimed requirements for eternal destiny come from the New Testament gospel. [13-14, 17, 20]
+
+**Ephesians 2:8–10 (KJV), complete verses.** [20]
+
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+> 2:9 — Not of works, lest any man should boast.
+> 2:10 — For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.
+
+**Matthew 22:30 (KJV), complete verse.** [20]
+
+> 22:30 — For in the resurrection they neither marry, nor are given in marriage, but are as the angels of God in heaven.
+
+**1 Peter 2:9 (KJV), complete verse.** [20]
+
+> 2:9 — But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light;
+
+**Understand the context.** Ephesians places the basis of salvation in divine grace and the fruit of salvation in good works. Jesus answers the Sadducees' marriage question in the context of resurrection; LDS interpreters distinguish marriages entered into in the resurrection from previous sealings, while critics dispute whether that distinction is supported by his answer. Peter describes believers' shared priestly identity, not an automatic ruling on every ecclesiastical office.
+
+**Examine the difference.** Not every covenant, ordinance, or act of obedience is excluded merely because grace saves. The narrower disputed claim is that a *specific later restoration* and eternal marriage ordinance are divinely necessary for the highest promised destiny. Our evangelical reading does not find that requirement in these New Testament passages.
+
+**The biblical connection.** We affirm the love of family and the importance of faithful Christian service while locating our confidence of reconciliation with God in the completed work and grace of Jesus Christ.
+
+**A question to consider.** If salvation is God's gift in Christ, what evidence would you need before making acceptance of a later temple ordinance essential to receiving his final promised blessing?
+
+**For deeper verification, if you choose.** Original Relief Society records, the dated Joseph Smith Papers accounts, current LDS manuals, the relevant Doctrine and Covenants passages, and full KJV chapters are linked below. These sources permit further investigation; the main readings and explanations are presented here.
+
 
 1. What responsibility was actually given in the passage using ordain?
 2. How does a copied meeting record differ from a reminiscence written forty years later?
@@ -217,6 +311,7 @@ Read the March and April 1842 records, Doctrine and Covenants 25:7 and 131:1-4, 
 A useful opening with an LDS friend is: "When you use priesthood, do you mean an office, authority to serve, or power received through covenants?" Ask which aspect matters most in that person's own experience. A follow-up is: "How do you connect that understanding with the access to God described in Hebrews?"
 
 For group or family study, first identify women named in Romans 16 and the work described. Then identify the responsibilities in the Relief Society minutes. Compare the claims carefully before explaining the gospel. A person's service should be heard as part of her story, not treated as a problem to dismiss.
+
 
 ## Accuracy notes and further research
 
