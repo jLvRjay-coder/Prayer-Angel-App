@@ -211,7 +211,101 @@ For a Christian evaluating authority, the principal concerns are the basis for c
 
 The appropriate conclusion is specific: the transition is historically documented, its divine source is not independently established by those documents, and the relation between institutional declarations and leaders' actions warrants direct questions. Modern LDS members should be invited into that examination without being assigned personal blame for decisions made before they were born.
 
+## Biblical Verdict
+
+**What does this teaching claim?** In 1890 Wilford Woodruff publicly advised Latter-day Saints to refrain from contracting plural marriages forbidden by law, and the Church formally accepted his Manifesto. He also described both extraordinary legal pressure and what he believed was divine guidance. Some new plural unions nevertheless continued after 1890, including cases the Church's historical essay associates with approval by individual senior leaders, while some existing plural relationships continued in practice. In 1904 Joseph F. Smith announced a more explicit prohibition with disciplinary consequences. These facts describe a historical transition, not proof that every later marriage had official collective authorization or that every existing wife's support was equivalent to entering a new union. [2-8]
+
+**What does the New Testament teach?** First John 4:1 and Galatians 1:8 direct believers to test spiritual and gospel claims rather than treating a messenger's position as self-authenticating. Matthew 5:37 and Ephesians 4:25 require truthful speech. First Timothy 5:8 treats care for one's household as a serious duty; Acts 5:29 and Romans 13:1–2 call for serious examination of conflicts between obedience to God and civil authority. Hebrews 7:24–25 and Ephesians 2:8–10 place saving confidence in Christ's enduring priesthood and God's grace. This is Beyond the Message's evangelical Christian assessment, not a claim that these verses describe the dates of the Manifestos. [11-15]
+
+**Where is the fundamental contradiction?** **A change in religious instructions alone is not a logical or biblical contradiction:** the stronger LDS explanation is that the God who permitted an earlier practice could also direct its cessation. The central question is whether either claimed revelation was divinely authorized and whether public statements conveyed the actual conduct of the institution and its leaders accurately. If changing instructions are authenticated solely by the leader's assertion that God will not allow him to lead the Church astray, the authority claim becomes circular. From this ministry's reading, the gospel does not require accepting a later prophet's changing plural-marriage requirements as a condition of receiving Christ's salvation. A historical inconsistency is evidence to examine; it does not on its own prove that every participant knowingly lied. [2-3, 6-8, 11-15]
+
+**Why does this matter for knowing Christ and salvation?** The way a church explains its revelations and accounts for the actions of leaders affects whether people can trust its claims. Families also deserve moral clarity: ending new unions, stopping prohibited cohabitation, honoring obligations to existing spouses and children, and maintaining a religious sealing are distinct questions. The New Testament calls believers to truthfulness and care for dependents without allowing technical definitions to obscure significant conduct. Beyond the Message offers the hope of eternal life through Jesus Christ by grace, not through proving every successive institutional marriage instruction correct. Latter-day Saints can be sincere in trusting God through this history; examining an authority claim is not a verdict on their hearts. [2-8, 12-15]
+
+**What should the reader investigate next?** Put the dated September 24, 1890 declaration, its September 25 publication, and its October 6 acceptance in separate columns. Compare Woodruff's September journal entry with later explanatory addresses; then compare the Church's acknowledgment of subsequent unions, Joseph F. Smith's specific Senate testimony about existing spouses, and the April 6, 1904 disciplinary statement. Note that the 1904 text refers to September 26 for the earlier Manifesto; retain that documentary discrepancy rather than silently correcting the historical source. Read Matthew 5:37, Ephesians 4:25, 1 Timothy 5:8, Acts 5:29, Galatians 1:8, Hebrews 7:24–25, and Ephesians 2:8–10. Three guided comparisons below include the central KJV verses immediately. [2-15]
+
+**An invitation to examine Christ.** If you are a Latter-day Saint, we invite you to explain what the Manifestos and continuing revelation mean to your faith, including how you distinguish new marriages from existing family commitments. We can hear that explanation fairly while asking difficult questions about authority and truthful public assurances. Our invitation is ultimately to consider the Jesus of the New Testament: the one who intercedes for those who come to God through him and whose grace is not dependent on our trust in a later marriage policy.
+
 ## Read compare and discuss
+
+**The central readings appear here.** New Testament passages below are reproduced in the **King James Version (KJV)** with verse numbers. **LDS declarations, journal entries, Senate testimony, and the Church's historical essay are presented as clearly labeled, source-grounded summaries—not invented verbatim quotations.** Original records and complete texts remain linked in the source register for optional verification. A statement's actual wording, what happened afterward, and our Christian theological judgment must be evaluated separately.
+
+### Comparison 01 — What did the two Manifestos promise, and how should religious speech be judged?
+
+**What the LDS and historical documents say — 1890 and 1904 (plain-language summary).** Woodruff's September 24, 1890 Manifesto advised members to refrain from contracting marriages forbidden by law; it was publicly released on September 25 and accepted at conference on October 6. His journal records both concern for the Church's survival and his belief that he received inspiration. The modern Church essay acknowledges that some new plural marriages continued, sometimes with individual senior-leader involvement. Joseph F. Smith's April 6, 1904 declaration expressly prohibited new plural unions and attached the prospect of excommunication. The 1904 document refers to a September 26 date for the earlier Manifesto, which differs from its original date and publication history. These statements must not be collapsed into one undifferentiated promise. [2-3, 6-7]
+
+**Matthew 5:37 (KJV), complete verse.** [12]
+
+> 5:37 — But let your communication be, Yea, yea; Nay, nay: for whatsoever is more than these cometh of evil.
+
+**Ephesians 4:25 (KJV), complete verse.** [12]
+
+> 4:25 — Wherefore putting away lying, speak every man truth with his neighbour: for we are members one of another.
+
+**1 John 4:1 (KJV), complete verse.** [11]
+
+> 4:1 — Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
+
+**Understand the context.** Jesus addresses truthful communication in the Sermon on the Mount; Paul requires truthfulness within the Christian community; John instructs readers to test spiritual claims. None of these verses tells us exactly which nineteenth-century unions occurred. For those findings we need the dated declarations and evidence about actual conduct.
+
+**Examine the difference.** A narrow statement about what the Church did collectively may differ from a broader statement about what individual leaders approved. Legal or institutional precision can be legitimate, but a truthful explanation also requires asking what the ordinary reader reasonably understood. Continuing practice challenges overly simple summaries of an immediate universal stop without proving that every participant privately disbelieved the declarations.
+
+**The biblical connection.** Christian religious leaders must speak truthfully about their conduct and invite examination of claims to divine direction rather than invoking their office to end the inquiry.
+
+**A question to consider.** If the 1890 declaration and 1904 prohibition had different practical effects, what would a fair, fully informed description of the intervening years need to include?
+
+### Comparison 02 — How do we separate new marriages, continued relationships, and support for families?
+
+**What the sources report — the Smoot testimony and continuing responsibilities (plain-language summary).** The selected 1904 Senate exchanges record Joseph F. Smith acknowledging continued relations with existing wives and children born after the 1890 Manifesto, while distinguishing those relationships from contracting new plural marriages. The examiner also differentiated providing homes and support from continued sexual relations. A new ceremony, continued cohabitation, care for existing dependents, and an asserted eternal sealing are not interchangeable acts. The original 1882 statute addressed unlawful cohabitation as a separate offense; neither a leader's family duty nor federal prosecution alone resolves the theological question. Reed Smoot himself was a monogamist. [2, 4, 8-9]
+
+**1 Timothy 5:8 (KJV), complete verse.** [13]
+
+> 5:8 — But if any provide not for his own, and specially for those of his own house, he hath denied the faith, and is worse than an infidel.
+
+**Romans 13:1–2 (KJV), complete verses.** [14]
+
+> 13:1 — Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God.
+> 13:2 — Whosoever therefore resisteth the power, resisteth the ordinance of God: and they that resist shall receive to themselves damnation.
+
+**Acts 5:29 (KJV), complete verse.** [14]
+
+> 5:29 — Then Peter and the other apostles answered and said, We ought to obey God rather than men.
+
+**Understand the context.** First Timothy concerns care for dependents. Romans discusses respect for civil authority; Acts records the apostles' refusal to stop speaking in Jesus' name. The texts are not interchangeable slogans that automatically determine which particular nineteenth-century law or marriage policy was right. Care for a spouse or child does not require that every form of continued relationship must be lawful or divinely commanded.
+
+**Examine the difference.** Demanding that children be financially supported is not the same as demanding continued sexual cohabitation. Equally, proving continued sexual relations does not establish a newly contracted marriage. To make a truthful claim, identify the actual conduct, its date, the relevant promise or law, and the source establishing it.
+
+**The biblical connection.** Beyond the Message affirms both practical responsibility for families and the need to test contested assertions of religious exemption from civil law. Women and children should not be used as rhetorical shields or abandoned in the name of reform.
+
+**A question to consider.** What can a leader do to honor existing wives and children without implying that every previous marital practice must remain unchanged?
+
+### Comparison 03 — How should an asserted new revelation be tested against Christ's enduring gospel?
+
+**What the LDS sources teach — changing practice under continuing revelation (plain-language summary).** The strongest LDS account is that plural marriage was commanded for a particular period, that Woodruff sincerely received direction to stop new unions amid acute institutional danger, and that 1904 introduced clearer enforcement. The Christian comparison should not treat a changed practical command as inherently impossible; it should ask how the claimed revelation is established and whether later instructions remain accountable to the apostolic witness. Woodruff's diary establishes his stated conviction and the real pressure, but is not an independent observation of the divine source. [2-3, 6-7]
+
+**Galatians 1:8 (KJV), complete verse.** [11]
+
+> 1:8 — But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed.
+
+**Hebrews 7:24–25 (KJV), complete verses.** [15]
+
+> 7:24 — But this man, because he continueth ever, hath an unchangeable priesthood.
+> 7:25 — Wherefore he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them.
+
+**Ephesians 2:8–10 (KJV), complete verses.** [15]
+
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+> 2:9 — Not of works, lest any man should boast.
+> 2:10 — For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.
+
+**Understand the context.** Paul calls believers to hold to the apostolic gospel even in the face of an extraordinary messenger; Hebrews presents Christ's enduring priesthood and intercession; Ephesians places salvation in God's gracious gift. These passages do not name Woodruff or the Manifesto. Their role here is to state the Christian standard by which any later prophetic authority is evaluated.
+
+**Examine the difference.** A claimant's office, a religious vote, practical survival, or a sincerely described inspiration does not independently demonstrate divine authority. Nor does policy change alone disprove revelation. The substantive test concerns what the claim requires believers to trust for salvation and how it relates to the Christ proclaimed in the New Testament.
+
+**The biblical connection.** Beyond the Message rests assurance of reconciliation with God in Jesus Christ's unchanging intercession and grace, rather than in successive contested marriage rules asserted by later religious authorities.
+
+**A question to consider.** When a leader claims authority first to require a practice and later to end it, what would independently show that these directions come from God—and what does the New Testament tell you to trust for salvation?
+
+**For deeper verification, if you choose.** The September 1890 declaration and journal, October acceptance, 1904 statement, selected Senate testimony, official historical essay, and full KJV chapters remain linked in the source register. These are optional further checks; the central comparisons and passages appear above.
 
 1. What did the 1890 declaration expressly promise? Which practical questions did it leave unexplained?
 2. Why should the document date, public release, and conference acceptance remain separate?
@@ -221,6 +315,7 @@ The appropriate conclusion is specific: the transition is historically documente
 6. What did the 1904 declaration add in practical terms?
 7. Why does political pressure neither prove revelation nor automatically disprove sincere belief?
 8. What standard of truthful public speech would you apply equally to a Christian church and an LDS institution?
+
 
 ## Accuracy notes and further research
 
