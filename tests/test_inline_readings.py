@@ -13,16 +13,16 @@ from test_belief_files import Document, href
 
 class InlineReadingTests(unittest.TestCase):
     def test_primary_text_passages_are_rendered_as_accessible_quotes(self):
-        for case_id in ("00", "001", "002", "003"):
+        for case_id in ("00", "001", "002", "003", "004"):
             sections = manuscript_sections(case_id, collection="islam")
             discussion = sections["Read compare and discuss"]
             self.assertEqual(discussion.count("### Comparison "), 3, case_id)
             self.assertIn("**The biblical connection.**", discussion, case_id)
             self.assertEqual(discussion.count("**A question to consider.**"), 3, case_id)
-            if case_id != "003":
-                self.assertIn("Pickthall", discussion)
-            else:
+            if case_id in ("003", "004"):
                 self.assertIn("plain-language summaries", discussion)
+            else:
+                self.assertIn("Pickthall", discussion)
             self.assertIn("KJV", discussion)
             self.assertGreaterEqual(discussion.count("\n> "), 12, case_id)
             content = reader_html(href, "discuss", case_id=case_id, collection="islam")
@@ -97,6 +97,27 @@ class InlineReadingTests(unittest.TestCase):
         link = case_href(href, "verdict", case_id="003", collection="islam")
         for component in ("collection=islam", "case=003", "section=verdict"):
             self.assertIn(component, link)
+
+    def test_islam_004_jesus_crucifixion_resurrection_historical_limits(self):
+        sections = manuscript_sections("004", collection="islam")
+        self.assertIn("Exhibit six The first-century execution and the Roman setting", sections)
+        self.assertIn("Exhibit seven Resurrection testimony and its limits", sections)
+        self.assertIn("Roman execution", sections["Overall assessment"])
+        discussion = sections["Read compare and discuss"]
+        self.assertEqual(discussion.count("### Comparison "), 3)
+        for phrase in ("Qur'an 4:157", "John 1:1", "Christ died for our sins",
+                       "Jesus cried with a loud voice", "Cephas", "an angel from heaven",
+                       "The biblical connection", "A question to consider"):
+            self.assertIn(phrase.lower(), discussion.lower())
+        rendered = Document(reader_html(href, "discuss", case_id="004", collection="islam"))
+        self.assertGreaterEqual(sum(tag == "blockquote" for tag, _ in rendered.elements), 8)
+        self.assertIn("Christ died for our sins", rendered.text)
+        source_text = Document(reader_html(href, "sources", case_id="004", collection="islam")).text
+        for phrase in ("Ibn Kathir", "The Muslim Jesus", "Tacitus", "James Ware", "Codex Sinaiticus"):
+            self.assertIn(phrase, source_text)
+        verdict_link = case_href(href, "verdict", case_id="004", collection="islam")
+        for component in ("collection=islam", "case=004", "section=verdict"):
+            self.assertIn(component, verdict_link)
 
     def test_existing_reader_chapters_sources_and_pdf_assets_are_kept(self):
         for case_id, case in ISLAM_CASE_FILES.items():
