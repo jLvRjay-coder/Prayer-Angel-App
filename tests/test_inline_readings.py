@@ -49,7 +49,10 @@ class InlineReadingTests(unittest.TestCase):
             content = reader_html(href, "discuss", case_id=case_id, collection="islam")
             document = Document(content)
             passages = [(tag, attrs) for tag, attrs in document.elements if tag == "blockquote"]
-            self.assertGreaterEqual(len(passages), 7, case_id)
+            minimum_quote_groups = 3 if case_id in ("007", "008", "009", "010", "011", "012") else 7
+            # New readers group contiguous complete verse selections in one accessible
+            # blockquote per comparison; keep the separate >=12 verse-line contract.
+            self.assertGreaterEqual(len(passages), minimum_quote_groups, case_id)
             self.assertTrue(all(attrs.get("class") == "bf-reading" for _, attrs in passages))
             self.assertTrue(all(attrs.get("aria-label") == "Primary text excerpt" for _, attrs in passages))
             self.assertIn("Read compare and discuss", document.text)
