@@ -58,6 +58,13 @@ jobs:
               assert len(full) > minimum, (name, len(full))
               print(name, len(pages), "pages", len(full), "PDF text characters: VERIFIED")
           PY
+      - name: Exercise Angel Chat Belief Files chapters and existing routes
+        env:
+          EMAIL_SIGNUPS_ENABLED: 'false'
+          EMAIL_DELIVERY_ENABLED: 'false'
+        run: |
+          python -m pip install -r requirements.txt
+          python -m unittest discover -s tests -p 'test_belief*.py' -v
       - name: Commit reviewed PDF pair to draft branch only
         run: |
           git config user.name "github-actions[bot]"
