@@ -1,9 +1,10 @@
-name: Verify LDS 002–012 inline readings and Biblical Verdict PDFs
+name: Verify LDS 002–012 Verdicts and closing guide inline-reading/PDF parity
 
 on:
   push:
     branches:
       - 'editorial/lds-biblical-verdict-*'
+      - 'editorial/lds-conversation-guide-*'
     paths:
       - .github/workflows/lds-pdf-review.yml
       - scripts/build_lds_case_pdfs.py
@@ -18,6 +19,7 @@ on:
       - belief_case_010.md
       - belief_case_011.md
       - belief_case_012.md
+      - belief_conversation_lds.md
       - belief_files.py
       - tests/test_lds_inline_readings.py
       - tests/test_belief_files.py
@@ -83,6 +85,26 @@ jobs:
                   ):
                       assert fragment in text, (case, "Missing in PDF:", fragment)
                   print(stem, len(pages), "pages; PDF/readings parity OK")
+
+          name = "belief_conversation_lds"
+          md = Path(name + ".md").read_text(encoding="utf-8")
+          assert md.count("### Guided Reading ") == 3
+          with fitz.open(name + ".pdf") as doc:
+              pages = [page.get_text() for page in doc]
+              text = " ".join(" ".join(pages).split())
+              assert len(pages) > 5, ("guide", len(pages))
+              assert all(len(page.strip()) > 40 for page in pages), "guide blank page"
+              assert len(text) > 14000, ("guide", len(text))
+              for excerpt in (
+                  "Guided Reading 01", "Guided Reading 02", "Guided Reading 03",
+                  "And you hath he quickened", "For by grace are ye saved through faith",
+                  "the Word was made flesh", "Christ died for our sins",
+                  "searched the scriptures daily", "Sources and reading",
+                  "Using the upgraded case files",
+              ):
+                  assert excerpt in text, ("guide PDF missing", excerpt)
+              assert "Collection notes" not in text, "Guide editorial notes leaked into the PDF"
+              print(name, len(pages), "pages; guide PDF/readings parity OK")
           PY
       - name: Verify case navigation, Scripture blocks and existing app regression tests
         env:
@@ -96,10 +118,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add belief_case_002.pdf belief_case_003.pdf belief_case_004.pdf belief_case_005.pdf belief_case_006.pdf belief_case_007.pdf belief_case_008.pdf belief_case_009.pdf belief_case_010.pdf belief_case_011.pdf belief_case_012.pdf
+          git add belief_case_002.pdf belief_case_003.pdf belief_case_004.pdf belief_case_005.pdf belief_case_006.pdf belief_case_007.pdf belief_case_008.pdf belief_case_009.pdf belief_case_010.pdf belief_case_011.pdf belief_case_012.pdf belief_conversation_lds.pdf
           if git diff --cached --quiet; then
             echo "Reviewed PDFs already match the manuscripts."
           else
-            git commit -m "Regenerate LDS 002-012 PDFs with Biblical Verdict readings"
+            git commit -m "Regenerate LDS 002-012 and closing conversation guide PDFs"
             git push origin HEAD:"$GITHUB_REF"
           fi

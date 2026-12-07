@@ -29,7 +29,7 @@ You do not need to cover twelve investigations in one meeting. A useful first co
 1. **Ask.** “My faith in Jesus matters deeply to me. Would you be open to talking about what we each believe He has done for us?”
 2. **Listen.** “What does your relationship with Jesus mean to you?” Let the answer finish.
 3. **Clarify.** “When you say salvation, what do you mean?” Reflect the answer and invite correction.
-4. **Read.** With permission, open one passage together, such as Ephesians 2:1–10. Ask what the passage says before bringing in other arguments.
+4. **Read.** With permission, read one passage together, such as Ephesians 2:1–10. Its full KJV text appears in **Read a passage rather than trade slogans** below. Ask what it says before bringing in other arguments.
 5. **Invite.** “Would you like to keep reading this together another time?” Accept the answer without pressing for an immediate commitment.
 
 If only one thing happens, let it be accurate understanding. You can leave a conversation with a clear difference still unresolved and a good reason to meet again.
@@ -111,13 +111,86 @@ Your personal story can show why this matters: what you trusted, what you came t
 
 ## Read a passage rather than trade slogans
 
-Ephesians 2:8–10 says in the KJV: “For by grace are ye saved through faith; and that not of yourselves: it is the gift of God: Not of works, lest any man should boast. For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.” Read verses 1–10 together so that human need, God's mercy, salvation, and the resulting life remain connected. [8]
+**Begin with the texts on this page.** These readings use the **King James Version (KJV)** with visible verse numbers. Longer chapters are represented by clearly labeled selections rather than silently called complete. The relevant LDS teachings are accurately summarized in the guide; do not confuse them with quoted biblical texts.
 
-Ask: Who acts to give life? What grounds are excluded for boasting? What is the place of good works in verse 10? Then explain why you see works as the result of salvation rather than its purchase price. Invite the other person's reading and examine the disagreement, if one remains.
+### Guided Reading 01 — Grace, faith, and good works
 
-Romans 4:1–8 and James 2:14–26 belong in the conversation together. This guide reads Paul as excluding works as the basis of justification and James as rejecting a claim to faith that produces no faithful action. That is an interpretation to explain from context, not a reason to brush James aside. Ask what kind of faith James is challenging and what each writer is addressing. [9, 10]
+**Ephesians 2:1–10 (KJV), complete passage.** [8]
 
-First Corinthians 15:1–8 supplies the gospel's historical center: Christ's death for sins, burial, resurrection, and reported appearances. Paul reports an appearance to more than five hundred people; the passage is not five hundred separately preserved written testimonies. Present the Christian evidence with the same care you ask of LDS evidence. [11]
+> 2:1 — And you hath he quickened, who were dead in trespasses and sins;
+> 2:2 — Wherein in time past ye walked according to the course of this world, according to the prince of the power of the air, the spirit that now worketh in the children of disobedience:
+> 2:3 — Among whom also we all had our conversation in times past in the lusts of our flesh, fulfilling the desires of the flesh and of the mind; and were by nature the children of wrath, even as others.
+> 2:4 — But God, who is rich in mercy, for his great love wherewith he loved us,
+> 2:5 — Even when we were dead in sins, hath quickened us together with Christ, (by grace ye are saved;)
+> 2:6 — And hath raised us up together, and made us sit together in heavenly places in Christ Jesus:
+> 2:7 — That in the ages to come he might shew the exceeding riches of his grace in his kindness toward us through Christ Jesus.
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+> 2:9 — Not of works, lest any man should boast.
+> 2:10 — For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.
+
+**Romans 4:4–5 (KJV), selected complete verses from the chapter.** [9]
+
+> 4:4 — Now to him that worketh is the reward not reckoned of grace, but of debt.
+> 4:5 — But to him that worketh not, but believeth on him that justifieth the ungodly, his faith is counted for righteousness.
+
+**James 2:17, 26 (KJV), selected complete verses from the chapter.** [10]
+
+> 2:17 — Even so faith, if it hath not works, is dead, being alone.
+> 2:26 — For as the body without the spirit is dead, so faith without works is dead also.
+
+**Understand the context.** Ephesians traces human need, God's mercy, the gift of salvation, and the good works of those made alive in Christ. Romans 4:1–8 speaks of Abraham and righteousness counted through faith; James 2:14–26 challenges a professed faith that bears no fruit. These longer arguments should be examined together, not reduced to two slogans. LDS teaching affirms grace as a gift through Christ; the disputed question concerns how faith, covenant ordinances, and obedience relate to final acceptance. [4, 8-10]
+
+**Examine the difference.** The evangelical reading here locates justification in God's grace received through faith and views obedience as the fruit of living faith. Do not claim that Latter-day Saints teach salvation without Christ, or that Christians believe works do not matter.
+
+**The biblical connection.** Our hope rests in what Jesus gives and accomplishes, not in the claim that we can build a perfect record. Grace produces a changed life without becoming a reward owed for that life.
+
+**A question to consider.** Who gives life in Ephesians 2, what is the gift, and where do the good works of verse 10 fit?
+
+### Guided Reading 02 — Who is Jesus, and what has he accomplished?
+
+**John 1:1–3, 14 (KJV), selected complete verses from the chapter.** [7]
+
+> 1:1 — In the beginning was the Word, and the Word was with God, and the Word was God.
+> 1:2 — The same was in the beginning with God.
+> 1:3 — All things were made by him; and without him was not any thing made that was made.
+> 1:14 — And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.
+
+**1 Corinthians 15:3–4 (KJV), complete verses from a longer chapter.** [11]
+
+> 15:3 — For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;
+> 15:4 — And that he was buried, and that he rose again the third day according to the scriptures:
+
+**Understand the context.** John connects the eternal Word, the creation of all things, and his becoming flesh. Paul identifies Jesus' saving death, burial, and resurrection as the heart of the gospel. First Corinthians 15:1–8 also reports appearances, including to more than five hundred people; the passage is **not** five hundred separately preserved written testimonies. Both Latter-day Saints and evangelical Christians affirm Jesus as Savior and his resurrection, though they understand God's nature and saving authority differently. [3, 7, 11]
+
+**Examine the difference.** Ask how each person understands the Word's identity, his relation to everything created, and what Christ's saving work accomplishes. A disagreement is more accurately addressed through these questions than by insisting the other person does not care about Jesus.
+
+**The biblical connection.** Beyond the Message confesses Jesus as God's eternal Son, who became human, died for sins, and rose again. The historical resurrection claim deserves investigation on its own evidence; a criticism of another religion does not prove it automatically.
+
+**A question to consider.** What do John and Paul say about who Jesus is, and what grounds your hope in him?
+
+### Guided Reading 03 — Testing a later revelation with care
+
+**Acts 17:11 (KJV), complete verse.** [12]
+
+> 17:11 — These were more noble than those in Thessalonica, in that they received the word with all readiness of mind, and searched the scriptures daily, whether those things were so.
+
+**Galatians 1:8 (KJV), complete verse.** [12]
+
+> 1:8 — But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed.
+
+**1 John 4:1 (KJV), complete verse.** [12]
+
+> 4:1 — Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
+
+**Understand the context.** The Bereans examine Paul's message; Paul warns against a contrary gospel; John asks believers to test spiritual claims. None of these verses names Joseph Smith or supplies a historical account of his visions. A claim about an ancient document, a reported spiritual experience, and the content of a new teaching require different kinds of scrutiny.
+
+**Examine the difference.** Respect the other person's experience while distinguishing inward assurance from independent support for historical events. The same standard must apply to your own testimony and evidence, including claims about Jesus' resurrection. [12]
+
+**The biblical connection.** Beyond the Message receives the apostolic gospel of Christ as its standard for any later claimed divine authority. The case files place historical investigation before their distinctly labeled Christian Biblical Verdict.
+
+**A question to consider.** How can two people examine a contested revelation while taking each other seriously and remaining willing to correct errors?
+
+**For deeper verification.** Romans 4:1–8 and James 2:14–26 belong in the conversation together, as do John 1:1–18 and First Corinthians 15:1–8. The source register links the longer passages. Those links are optional for understanding the central comparisons on this page.
 
 ## Work through common questions
 
@@ -172,6 +245,8 @@ If the person says they do not want to discuss religion, honor that request. Do 
 ## Use the investigations when they answer a real question
 
 Begin with the question the person wants to consider. Ask whether they would like to look at a relevant document. Share the source rather than asking them to accept a summary on your authority.
+
+**Using the upgraded case files.** Cases 002–012 now have a five-question **Biblical Verdict** after the historical assessment and three guided comparisons with central KJV verses printed in the reader. The verdict is Beyond the Message's **Christian theological conclusion**, not a claim that every spiritual assertion or private motive has been historically proved. Begin with the person's actual question, examine the evidence and limits, and—when welcome—read the biblical comparisons. The website-based 00 introduction and Case 001 have different navigation. [15]
 
 | Question raised | Case files | A useful focus |
 | --- | --- | --- |
@@ -267,7 +342,7 @@ First Corinthians 3:5–9 describes servants who plant and water while God gives
 
 ## Sources and reading
 
-Biblical quotations are KJV; the theological explanations identify this guide's evangelical and Trinitarian perspective. Official LDS sources establish the Church's stated teachings, not the truth of every historical or theological claim. Links were checked November 8, 2026. The conversations are original illustrations.
+Biblical quotations are KJV; complete and selected biblical passages are distinguished above. The theological explanations identify this guide's evangelical and Trinitarian perspective. Official LDS sources establish the Church's stated teachings, not the truth of every historical or theological claim. Links were checked November 8, 2026. The conversations are original illustrations.
 
 **[1]** Christian manner: 1 Peter 3:13–17 and Colossians 4:2–6. Read the instruction to explain Christian hope alongside gentleness, a good conscience, prayer, and gracious speech. [Read 1 Peter 3](https://www.churchofjesuschrist.org/study/scriptures/nt/1-pet/3?lang=eng). [Read Colossians 4](https://www.churchofjesuschrist.org/study/scriptures/nt/col/4?lang=eng).
 

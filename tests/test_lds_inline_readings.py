@@ -83,6 +83,30 @@ class LdsVerdictAndReadingsTests(unittest.TestCase):
             for phrase in phrases:
                 self.assertIn(phrase, discuss, (id, phrase))
 
+    def test_closing_conversation_guide_inline_readings(self):
+        sections = manuscript_sections("conversation")
+        reading = sections["Read a passage rather than trade slogans"]
+        self.assertEqual(reading.count("### Guided Reading "), 3)
+        self.assertGreaterEqual(reading.count("\n> "), 20)
+        self.assertIn("Ephesians 2:1–10 (KJV), complete passage", reading)
+        self.assertIn("selected complete verses from the chapter", reading)
+        self.assertNotIn("Biblical Verdict", sections)
+        self.assertEqual(len(CASE_FILES["conversation"]["chapters"]), 8)
+        self.assertNotIn("verdict", [k for k, _, _ in CASE_FILES["conversation"]["chapters"]])
+
+        markup = reader_html(href, "gospel", case_id="conversation")
+        rendered = Document(markup)
+        blocks = [attrs for tag, attrs in rendered.elements if tag == "blockquote"]
+        self.assertGreaterEqual(len(blocks), 8)  # Consecutive KJV verses share a reading block.
+        self.assertTrue(all(attrs.get("class") == "bf-reading" for attrs in blocks))
+        for quote in ("And you hath he quickened", "For by grace are ye saved through faith",
+                      "the Word was made flesh", "Christ died for our sins",
+                      "searched the scriptures daily"):
+            self.assertIn(quote, rendered.text)
+        guide_use = Document(reader_html(href, "evidence", case_id="conversation")).text
+        self.assertIn("Using the upgraded case files", guide_use)
+        self.assertTrue(CASE_FILES["conversation"]["pdf"].read_bytes().startswith(b"%PDF-"))
+
     def test_unchanged_cases_and_legacy_bookmarks(self):
         for id in ("conversation",):
             case = CASE_FILES[id]
