@@ -208,6 +208,23 @@ The Christian assessment concerns what warrants the system's claims about necess
 
 **What does the New Testament teach?** Hebrews 7:24–25 presents Jesus Christ's enduring priesthood and saving intercession; Hebrews 10:19–22 invites believers to draw near to God through his blood. First Peter 2:9 calls believers a royal priesthood. Acts 2:17–18 and Romans 16 describe women's spiritual participation and ministry, while James 5:14 assigns anointing and prayer for the sick to church elders. Ephesians 2:8–10 grounds salvation in grace through faith and places good works in the life that follows. None of these passages should be flattened into a claim that churches have no offices or that all Christian traditions agree on women's ordination. [18-21]
 
+**The Scripture in context — read here (KJV).**
+
+**Hebrews 7:24–25 (KJV), complete verses.**
+
+> 7:24 — But this man, because he continueth ever, hath an unchangeable priesthood.
+> 7:25 — Wherefore he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them.
+
+**1 Peter 2:9 (KJV), complete verse.**
+
+> 2:9 — But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light;
+
+**Ephesians 2:8 (KJV), complete verse.**
+
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+
+**Understand the connection.** Hebrews directs saving confidence to Christ's enduring intercession; Peter calls believers a royal priesthood; Ephesians presents grace as God's gift. These verses do not by themselves resolve all questions of ordination, but they frame the question of additional priesthood requirements. The LDS teaching and historical sources are summarized above; the three guided comparisons below explore these passages and the related claims further.
+
 **Where is the fundamental contradiction?** A woman exercising spiritual gifts or an LDS leader serving under Christ is not, **by itself**, a contradiction of the New Testament. Nor does a change in healing rules alone prove deliberate deception. The substantive disagreement arises when a later *restored* priesthood and temple sealing system is treated as divinely required for the highest promised eternal destiny. In the evangelical and Trinitarian reading of Beyond the Message, Christ's enduring priesthood and saving work are sufficient to bring believers to God; the New Testament does not establish the necessity of Nauvoo-derived priesthood keys or temple sealings as conditions of acceptance with him. Latter-day Saints understand these ordinances as administered **through** Christ, not as the work of a rival savior; the question is whether the claimed requirements follow from the apostles' teaching. [12-20]
 
 **Why does this matter for knowing Christ and salvation?** A person should be able to ask what opens the way to God and on whose authority a saving requirement rests. The biblical hope this ministry proclaims centers on Jesus, who continually intercedes for those who come to God by him. We regard obedience and the life of the church as important responses to grace, not a supplement to Christ that secures reconciliation. We can acknowledge women's real contributions and Latter-day Saints' devotion to Christ while disagreeing about the necessity of a claimed restoration of priesthood and temple authority. [15-21]
