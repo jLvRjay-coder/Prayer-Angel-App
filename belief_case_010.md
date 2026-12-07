@@ -204,7 +204,103 @@ The historical evidence establishes participation, conviction, conflict, and res
 
 The next investigation turns from life within the practice to its discontinuation. A complete account must ask what the Manifesto promised, what continued, who approved exceptions, and how the later prohibition was enforced.
 
+## Biblical Verdict
+
+**What does this teaching claim?** Latter-day Saint leaders defended plural marriage in early Utah as a temporary divine command, grounded in priesthood authority and scriptural claims about eternal marriage. The Church's current historical essay acknowledges affection and shared commitment alongside hardship, and does not claim that every believer was required to enter a plural union. The evidence includes women publicly defending their faith at the 1870 Great Indignation Meeting, Emmeline B. Wells's private concerns about finances in 1890, Fanny Stenhouse's criticism, and demographic studies examining family structure and reproductive outcomes. Those sources establish different experiences and arguments, but not a single representative measure of every woman's consent, well-being, or household resources. Historical sincerity and family achievement do not independently prove a divine command. [2-8, 13-14]
+
+**What does the New Testament teach?** Jesus refers to the creation pattern in which two become one flesh (Matthew 19:4–6). Ephesians 5:25 calls a husband to Christlike self-giving love; 1 Corinthians 7:3–5 treats marital duties as reciprocal; and 1 Timothy 5:8 stresses responsibility for dependents. Acts 5:29 honors obedience to God, but an asserted divine command still requires examination rather than being authenticated by costly obedience alone. Ephesians 2:8–10 locates salvation in God's grace through faith, with good works following from his gift; 1 John 5:11–12 places eternal life in the Son. This is the ministry's evangelical reading of the relevant passages, not a claim that every Old Testament plural household is ignored. [15-20]
+
+**Where is the fundamental contradiction?** The contradiction is **not** that faithful women could describe meaningful lives in plural households, that plural families existed in the Old Testament, or that people suffered because of federal prosecution. Those are realities to be examined honestly. The theological disagreement arises where a later claim of divine authority makes plural marriage a commanded exception to the marital pattern Jesus invokes, or connects obedience to a particular sealing system with promised eternal destiny. The Old Testament's description and regulation of polygyny do not by themselves establish a command for a nineteenth-century restoration. From Beyond the Message's Christian perspective, the cited New Testament passages do not authorize a required system of plural unions or locate salvation in that arrangement. The claim of divine authorization must be argued for independently of the practice's defenders, hardships, or demographic effects. [2-4, 13-20]
+
+**Why does this matter for knowing Christ and salvation?** Family arrangements affect real people: women, men, children, and those who depend on them for security and care. The Christian standard requires truthful hearing of testimony, reciprocal obligation, provision for dependents, and sacrificial love. It does not grant religious authorities an exemption from those duties. A family's spiritual confidence must not be made to rest on acceptance of a disputed leader's marriage arrangement. The gospel offered here points to Jesus Christ, through whom God gives eternal life by grace; it does not dismiss any participant's religious sincerity, personal agency, or genuine family bonds. [5-8, 13, 17-20]
+
+**What should the reader investigate next?** Compare the Church's historical prevalence estimates with the demographic studies, carefully separating people ever exposed to plural-family life from households counted on a particular date. Read the 1870 public speeches alongside Wells's 1890 diary and Stenhouse's 1872 critique, then examine the entire consent-and-exemption discussion in Doctrine and Covenants 132. Finally, compare Exodus 21:10, Matthew 19:4–6, Ephesians 5:25, 1 Corinthians 7:3–5, 1 Timothy 5:8, and Ephesians 2:8–10. Three guided comparisons below provide the core evidence and the KJV verses without requiring a separate reading session. [2-20]
+
+**An invitation to examine Christ.** If plural marriage is part of your family's history, we invite you to describe what your ancestors believed and experienced without being assigned a single story of happiness or victimhood. We will listen to that history without treating sincere faith as proof of a particular revelation, or real pain as proof of every allegation. We also invite you to examine the New Testament's teaching about Jesus, his care for the vulnerable, and the grace and eternal life offered in him. Our Christian conviction is clear; our invitation is respectful.
+
 ## Read compare and discuss
+
+The central biblical passages appear here in the **King James Version (KJV)**. **LDS scripture, historical testimony, statistical findings, and official explanations are summarized in plain language and labeled as such rather than invented as verbatim quotations.** The original documents and research are available through optional links in the source register. We distinguish what an individual said, what a study measured, and what our Christian reading concludes.
+
+### Comparison 01 — What can family statistics and women's testimony actually establish?
+
+**What the historical sources report — prevalence and lived experience (plain-language summary).** The Church's historical essay estimates that about half of Utah's 1857 population had some lifetime experience with a plural family, while roughly 25–30 percent lived in plural households in 1870. Those measures have different denominators; neither means that half of Utah men simultaneously had multiple wives. Demographic research models the limits of polygyny and analyzes reproductive outcomes, but does not measure every household's contentment. At the January 1870 Great Indignation Meeting, women publicly defended their faith and marriages; Emmeline B. Wells later recorded private financial concerns; Fanny Stenhouse publicly criticized the system. All three sets of testimony deserve a hearing. None can be made to stand for every Utah woman. [2-8]
+
+**1 Corinthians 7:3–4 (KJV), complete verses.** [18]
+
+> 7:3 — Let the husband render unto the wife due benevolence: and likewise also the wife unto the husband.
+> 7:4 — The wife hath not power of her own body, but the husband: and likewise also the husband hath not power of his own body, but the wife.
+
+**Ephesians 5:25 (KJV), complete verse.** [17]
+
+> 5:25 — Husbands, love your wives, even as Christ also loved the church, and gave himself for it;
+
+**Understand the context.** Paul describes mutual responsibility within marriage, and Ephesians grounds a husband's care in Christ's self-giving love. The verses do not calculate Utah household percentages or tell us whether an individual nineteenth-century marriage was happy. A family's documented circumstances must be understood using its own evidence before these ethical standards are applied.
+
+**Examine the difference.** A woman's public defense can be genuine without establishing universal satisfaction. A private diary can reveal unmet needs without proving all households were impoverished. A large husband's family cannot, on its own, show that each wife had more children or that a religious command originated with God.
+
+**The biblical connection.** Christian evaluation of marriage focuses on reciprocal obligation and self-giving love, not on using population statistics to erase either women's advocacy or their documented burdens.
+
+**A question to consider.** Whose experiences are missing when a single percentage or public speech is used to describe all plural families?
+
+### Comparison 02 — What did consent and provision require in daily family life?
+
+**What the sources say — consent, household needs, and legal pressure (plain-language summary).** Doctrine and Covenants 132 includes a first wife's consent provision, an exemption tied to the law of Sarah, and warnings addressed to Emma. Neither the consent provision nor the exemption should be omitted. Wells's 1890 diary illustrates that a prominent believer could face real questions about housing and financial support. Federal anti-bigamy laws and the 1879 Reynolds decision introduced legal burdens; these affect the history without proving or disproving a divine command. The existence of a way to refuse or exit a household does not itself establish that doing so was affordable, safe, or spiritually uncomplicated for every woman. [6, 9-13]
+
+**1 Corinthians 7:5 (KJV), complete verse.** [18]
+
+> 7:5 — Defraud ye not one the other, except it be with consent for a time, that ye may give yourselves to fasting and prayer; and come together again, that Satan tempt you not for your incontinency.
+
+**1 Timothy 5:8 (KJV), complete verse.** [18]
+
+> 5:8 — But if any provide not for his own, and specially for those of his own house, he hath denied the faith, and is worse than an infidel.
+
+**Exodus 21:10 (KJV), complete verse.** [15]
+
+> 21:10 — If he take him another wife; her food, her raiment, and her duty of marriage, shall he not diminish.
+
+**Understand the context.** Paul emphasizes consent and household provision in New Testament Christian life; the Exodus law regulates duties in an ancient setting where another wife is taken. A regulation safeguarding the affected wife's needs is not automatically an endorsement of every later claim to enter additional marriages. Neither text alone reveals every Utah family's actual resources or circumstances.
+
+**Examine the difference.** A formal consent rule does not answer whether refusal was realistically possible under promises of eternal reward or under religious and economic pressure. Likewise, a husband's property or an available divorce route cannot substitute for evidence that each wife and child received dependable support.
+
+**The biblical connection.** Beyond the Message expects marriages and religious leadership alike to reflect honesty, reciprocal care, and provision for those dependent on them. Spiritual language does not release someone from those obligations.
+
+**A question to consider.** What information about a woman's choices, resources, and responsibilities would you need before concluding that consent and provision were meaningful in a particular family?
+
+### Comparison 03 — Does a difficult religious exception establish its own divine authority?
+
+**What the LDS sources teach — temporary command, covenant and exaltation (plain-language summary).** The official account explains early Utah plural marriage as a temporary divine command and acknowledges that not every Church member participated. Doctrine and Covenants 132 links priesthood sealing authority and eternal promises; Jacob 2 condemns harms to wives and children while describing an exception for a divine purpose. Participants' costly loyalty may testify to sincerity. It does not independently verify the claimed command, nor do the lives of those who opposed the practice automatically establish every criticism as true. The changes associated with the 1890 Manifesto require their own analysis in Case 011. [2, 12-14]
+
+**Matthew 19:4–6 (KJV), complete verses.** [16]
+
+> 19:4 — And he answered and said unto them, Have ye not read, that he which made them at the beginning made them male and female,
+> 19:5 — And said, For this cause shall a man leave father and mother, and shall cleave to his wife: and they twain shall be one flesh?
+> 19:6 — Wherefore they are no more twain, but one flesh. What therefore God hath joined together, let not man put asunder.
+
+**Acts 5:29 (KJV), complete verse.** [19]
+
+> 5:29 — Then Peter and the other apostles answered and said, We ought to obey God rather than men.
+
+**Ephesians 2:8–10 (KJV), complete verses.** [20]
+
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+> 2:9 — Not of works, lest any man should boast.
+> 2:10 — For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.
+
+**1 John 5:11–12 (KJV), complete verses.** [20]
+
+> 5:11 — And this is the record, that God hath given to us eternal life, and this life is in his Son.
+> 5:12 — He that hath the Son hath life; and he that hath not the Son of God hath not life.
+
+**Understand the context.** Jesus invokes creation during a debate about divorce, so the passage is not itself an account of Utah polygyny. Acts affirms obedience to God when human authority conflicts with him; it does not allow every alleged command to authenticate itself. Ephesians grounds salvation in God's gift, with good works as the fruit; 1 John centers eternal life in Jesus Christ.
+
+**Examine the difference.** Historical precedent, personal sacrifice, favorable family outcomes, and opposition from civil government cannot independently prove a special divine marriage command. The question remains what would establish that God authorized it and whether that authority claim accords with Christ's teaching.
+
+**The biblical connection.** We receive the New Testament's promise of eternal life in Christ without making a later marriage system the condition of reconciliation with God. Love and faithfulness matter as fruits of grace, not substitutes for the Savior.
+
+**A question to consider.** If salvation and eternal life are received in Christ, what independent reasons would justify making participation in a later claimed plural-marriage covenant a measure of obedience to God?
+
+**For deeper verification, if you choose.** The original 1870 public meeting, Wells's diary, Stenhouse's text, demographic studies, federal statutes, LDS scriptural passages, and complete KJV chapters are linked in the sources below. They are not prerequisites for understanding the core comparisons.
 
 1. When someone gives a percentage, who is being counted: husbands, wives, children, households, or a lifetime cohort?
 2. What does the 1870 meeting establish about its named speakers? What would require a different kind of evidence?
@@ -214,6 +310,7 @@ The next investigation turns from life within the practice to its discontinuatio
 6. What is the strongest version of the faithful LDS explanation? Which premise still requires testing?
 7. Read Matthew 19:3-9 and 1 Corinthians 7:3-5. What obligations do they place on husbands as well as wives?
 8. How could a Christian state a disagreement about marriage authority while listening carefully to an LDS friend's family history?
+
 
 ## Accuracy notes and further research
 
