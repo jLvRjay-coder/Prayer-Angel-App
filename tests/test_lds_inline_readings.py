@@ -87,7 +87,7 @@ class LdsVerdictAndReadingsTests(unittest.TestCase):
         sections = manuscript_sections("conversation")
         reading = sections["Read a passage rather than trade slogans"]
         self.assertEqual(reading.count("### Guided Reading "), 3)
-        self.assertGreaterEqual(reading.count("\\n> "), 20)
+        self.assertGreaterEqual(reading.count("\n> "), 20)
         self.assertIn("Ephesians 2:1–10 (KJV), complete passage", reading)
         self.assertIn("selected complete verses from the chapter", reading)
         self.assertNotIn("Biblical Verdict", sections)
