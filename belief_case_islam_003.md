@@ -211,6 +211,23 @@ The theological question remains about Christ's divine identity, crucifixion, re
 
 **What does the New Testament teach?** John's Gospel identifies Jesus as the divine Word who became flesh, and Paul proclaims his death for sins and resurrection as the received gospel. Luke describes the suffering and rising of Christ as connected with repentance and forgiveness, and Galatians calls believers to reject a contrary gospel. Christian manuscript transmission includes textual variants, but they are studied using surviving witnesses; their existence does not independently confer authority on a later replacement message. [B1; B2; B3; B4; M3; M4]
 
+**The Scripture in context — read here (KJV).**
+
+**John 1:1, 14 (KJV), complete verses.**
+
+> 1:1 — In the beginning was the Word, and the Word was with God, and the Word was God.
+> 1:14 — And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.
+
+**1 Corinthians 15:3 (KJV), complete verse.**
+
+> 15:3 — For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;
+
+**Galatians 1:8 (KJV), complete verse.**
+
+> 1:8 — But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed.
+
+**Understand the connection.** John presents the Word as divine and incarnate, Paul names Christ's saving death as central to the received gospel, and Galatians requires scrutiny of contrary messages. An early written witness establishes the age of a text, not its divine authority. The textual history and the Christian theological conclusion remain separate. The Islamic material is summarized above and in the subsequent guided comparisons.
+
 **Where is the fundamental contradiction?** **The mere existence of textual variants is not the central conflict.** The principal theological conflict is the Qur'an's claimed right to govern earlier revelation while, in ordinary Islamic interpretation, rejecting the divine sonship and saving crucifixion of Jesus as historic Trinitarian Christianity understands them. These are incompatible accounts of Christ in the same respect. Beyond the Message's Biblical Verdict is that the Qur'an cannot be accepted as a divine correction of the apostolic gospel about Jesus. That is our explicitly Christian theological assessment, not historical proof of any Muslim's private motive or of a supernatural cause. [Q2; Q11; Q12; B1; B2; B3; B4]
 
 **Why does this matter for knowing Christ and salvation?** Christianity announces hope in the person and saving work of Jesus, not in winning a manuscript argument. A text's transmission and authority claims matter because they shape what the reader is told to trust about Christ's identity, death, and resurrection. Muslim readers who honor Jesus and seek God's mercy deserve truthful description, not contempt or an assertion that every believer is knowingly deceived. Our gospel invitation remains centered on Jesus Christ, crucified and risen. [B2; B3; B4]
