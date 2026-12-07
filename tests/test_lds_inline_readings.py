@@ -1,4 +1,4 @@
-"""LDS 002 and 003: inline-source teaching and Biblical Verdict regression tests."""
+"""LDS 002–004: inline-source teaching and Biblical Verdict regression tests."""
 from pathlib import Path
 import unittest
 
@@ -8,8 +8,8 @@ from urllib.parse import parse_qs, urlsplit
 
 
 class LdsVerdictAndReadingsTests(unittest.TestCase):
-    def test_two_pilot_cases_have_self_contained_comparisons(self):
-        for id in ("002", "003"):
+    def test_upgraded_cases_have_self_contained_comparisons(self):
+        for id in ("002", "003", "004"):
             sections = manuscript_sections(id, collection="lds")
             self.assertIn("Biblical Verdict", sections)
             self.assertIn("Read compare and discuss", sections)
@@ -60,13 +60,15 @@ class LdsVerdictAndReadingsTests(unittest.TestCase):
                     "Christ died for our sins", "For by grace are ye saved through faith"),
             "003": ("Book of Abraham", "In the beginning was the Word",
                     "beside me there is no God", "In thee shall all nations be blessed"),
+            "004": ("Doctrine and Covenants", "partakers of the divine nature",
+                    "before me there was no God formed", "For by grace are ye saved through faith"),
         }.items():
             discuss = Document(reader_html(href, "discuss", case_id=id)).text
             for phrase in phrases:
                 self.assertIn(phrase, discuss, (id, phrase))
 
     def test_unchanged_cases_and_legacy_bookmarks(self):
-        for id in ("004", "005", "006", "007", "008", "009", "010", "011", "012", "conversation"):
+        for id in ("005", "006", "007", "008", "009", "010", "011", "012", "conversation"):
             case = CASE_FILES[id]
             sections = manuscript_sections(id)
             chapters = {h for _, _, names in case["chapters"] for h in names}

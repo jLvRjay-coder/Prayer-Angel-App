@@ -195,9 +195,99 @@ The proposed ancient connection contains a real point of contact. Christian deif
 
 From this project's Christian perspective, the biblical promise is that God saves, adopts, transforms, and glorifies people through Christ. The claim that the Father became God through an earlier history, or that human intelligence is uncreated, requires support beyond the biblical promises reviewed here. Readers should recognize that this final conclusion is a theological assessment informed by the evidence, not an experimentally demonstrated account of heaven.
 
+## Biblical Verdict
+
+**What does this teaching claim?** LDS scripture and current Church teaching affirm that, through Jesus Christ, faithful people may receive exaltation and become like Heavenly Father. Doctrine and Covenants 76 and 132 speak of recipients of exaltation as gods, while section 93 describes intelligence and elements as eternal. Joseph Smith's late sermon reports also convey his teaching about the Father's earlier experience. These sources do not all have identical authority or recording histories; an individual Latter-day Saint should be allowed to describe what they mean by exaltation. [2-7, 12-14]
+
+**What does the New Testament teach?** Second Peter 1:4 calls believers participants in the divine nature; Romans 8:16–17 names them God's children and joint-heirs with Christ; and 1 John 3:2 anticipates their likeness to him. These promises are substantial, not mere figures of speech about being nicer people. John 1:1–3 and Colossians 1:16–17 also identify the Son with the work of the eternal Creator, while Ephesians 2:8–10 makes salvation a gift of grace that bears fruit in good works. This is the evangelical and Trinitarian Christian reading that guides Beyond the Message. [20, 22]
+
+**Where is the fundamental contradiction?** The mere promise of becoming like God is **not** the contradiction: historic Christians, including Athanasius, have spoken of genuine participation in divine life. The disagreement becomes fundamental where the teaching implies that God's own deity was attained through a former mortal history or that human intelligence exists as an uncreated reality alongside him. Under this ministry's Christian reading, the Father has always been God and creatures receive life and glory from the one eternal Creator. Similar words about glory and sonship do not resolve that difference. These are competing theological claims; the historical sermons establish that Smith taught them, not that their supernatural assertions have been independently proved. [3-4, 7-12, 15-20, 22]
+
+**Why does this matter for knowing Christ and salvation?** If the identity of God changes, the meaning of the Son, creation, and our hoped-for union with God also changes. The gospel calls us to trust the eternal Son who saves sinners and shares his inheritance with them; it does not make our acceptance with God depend on becoming a separate uncreated deity. Latter-day Saints affirm the necessity of Jesus and grace, so the real question is how exaltation, covenant ordinances, and eternal marriage relate to his saving work. Beyond the Message confesses salvation through Christ alone, by grace through faith, with obedience as its fruit. [2, 6, 14, 20, 22]
+
+**What should the reader investigate next?** Compare Doctrine and Covenants 76:50–70 and 93:19–35 with 2 Peter 1:3–11, Romans 8:14–30, Isaiah 43:10, and John 1:1–3. Read section 132:19–24 beside Ephesians 2:8–10 and Jesus' response about resurrection and marriage in Matthew 22:23–33. Then revisit the King Follett reports and Athanasius in their own contexts. The three guided comparisons below place the central biblical passages directly in front of you. [5-7, 15, 20, 22]
+
+**An invitation to examine Christ.** If you are a Latter-day Saint, we invite you to explain your understanding of becoming like Heavenly Father in your own words, and to examine these biblical passages with us. Our Christian conclusion is clear, but we do not presume to know your motives or deny your devotion to Jesus. The question we hope you will consider is whether the eternal Son revealed in the New Testament is himself enough to give you life, adoption, forgiveness, and the glory he promises.
+
 ## Read compare and discuss
 
-Read Doctrine and Covenants 76:50-70, 93:19-35, and 132:19-24 alongside 2 Peter 1:3-11, Romans 8:14-30, and John 1:1-18. Then compare a King Follett report with Athanasius, On the Incarnation, sections 3 and 54. Keep a separate list of shared words and distinct propositions. [6-7, 15, 20, 22]
+The key biblical texts are printed here in the **King James Version (KJV)**, with verse numbers, so you can examine them without leaving this page. **The LDS scriptures, the King Follett sermon accounts, and modern Church explanations are summarized in plain language rather than quoted verbatim.** Optional primary-source links remain in the source register. For each comparison, distinguish what a document records, what the religious teaching asserts, and the theological conclusion this ministry draws.
+
+### Comparison 01 — Does becoming like God mean becoming another eternal God?
+
+**What LDS sources teach — exaltation (plain-language summary).** Doctrine and Covenants 76:50–70 speaks of the faithful receiving glory, becoming sons and daughters of God, and being described as gods. Section 132 joins exaltation to enduring covenant relationships. The official Church essay *Becoming Like God* places that destiny through Jesus Christ and compares it with ancient Christian participation language. Athanasius likewise spoke strongly of human participation in God's life, but his account also taught that creation depends on the eternal Word. Similarity deserves to be acknowledged before the differences are evaluated. [2-3, 5-6, 15-19]
+
+**2 Peter 1:4 (KJV), complete verse.** [20]
+
+> 1:4 — Whereby are given unto us exceeding great and precious promises: that by these ye might be partakers of the divine nature, having escaped the corruption that is in the world through lust.
+
+**Romans 8:16–17 (KJV), complete verses.** [22]
+
+> 8:16 — The Spirit itself beareth witness with our spirit, that we are the children of God:
+> 8:17 — And if children, then heirs; heirs of God, and joint-heirs with Christ; if so be that we suffer with him, that we may be also glorified together.
+
+**1 John 3:2 (KJV), complete verse.** [22]
+
+> 3:2 — Beloved, now are we the sons of God, and it doth not yet appear what we shall be: but we know that, when he shall appear, we shall be like him; for we shall see him as he is.
+
+**Understand the context.** Peter immediately connects this participation to escaping corruption and growing in godliness. Paul describes adoption, suffering with Christ, and future glory; John describes hope of likeness to Christ. The Christian promise is profound, not simply improved behavior. None of these verses, however, narrates a prior mortal history of the Father or says believers become independent, uncreated Creators.
+
+**Examine the difference.** LDS and traditional Christian teaching share the language of family, glory, and transformation. Their accounts diverge when the additional claim concerns God's own origin and what kind of divine status humans receive. The fact that Athanasius used deification language does not establish agreement on these additional claims.
+
+**The biblical connection.** Believers are adopted and glorified **in Christ**. Beyond the Message receives the real promise of participation while affirming the permanent distinction between the eternal Creator and those he saves.
+
+**A question to consider.** Which of these promises describes what Christ gives his people, and what further evidence would be necessary to conclude that the Father once had to become God?
+
+### Comparison 02 — Has the Father always been God?
+
+**What LDS sources teach — eternal intelligence and late sermons (plain-language summary).** Doctrine and Covenants 93:29, 33 describes intelligence and the elements as uncreated or eternal. Multiple reports of Joseph Smith's 1844 King Follett discourse preserve his teaching about the Father's previous experience. Those reports are historical evidence for what Smith taught, with differences in reporting and transmission; they are not independent observations of divine history. Contemporary LDS interpretation and the authority assigned to each source must be considered separately. [4, 6-13]
+
+**Isaiah 43:10 (KJV), complete verse.** [22]
+
+> 43:10 — Ye are my witnesses, saith the LORD, and my servant whom I have chosen: that ye may know and believe me, and understand that I am he: before me there was no God formed, neither shall there be after me.
+
+**John 1:1–3 (KJV), complete verses.** [22]
+
+> 1:1 — In the beginning was the Word, and the Word was with God, and the Word was God.
+> 1:2 — The same was in the beginning with God.
+> 1:3 — All things were made by him; and without him was not any thing made that was made.
+
+**Colossians 1:17 (KJV), complete verse.** [22]
+
+> 1:17 — And he is before all things, and by him all things consist.
+
+**Understand the context.** Isaiah's declaration occurs in the LORD's claim to uniqueness against other supposed gods. John's prologue identifies the Word as divine and as the one through whom all created things came to be; Colossians places all things in relation to the preeminent Son. These are biblical and theological statements, not transcripts of what happened before the universe.
+
+**Examine the difference.** LDS proposals about eternal intelligence and the Father's past require an account of how they fit these claims. A historical record of Smith making a proposal does not by itself verify it. Conversely, quoting Isaiah without considering its context or the Christian doctrine of the Incarnation would oversimplify the debate.
+
+**The biblical connection.** Within the ministry's Trinitarian confession, the Son is eternal, shares the unique divine identity, and is the source of created life. People may receive glory from God without acquiring the Creator's own uncreated identity.
+
+**A question to consider.** Does the biblical promise that you will be like Christ say the same thing as the claim that God the Father once became God? Where would that additional claim need to come from?
+
+### Comparison 03 — Is exaltation secured by grace or an added covenant authority?
+
+**What LDS sources teach — grace, covenants, and eternal marriage (plain-language summary).** Doctrine and Covenants 132:19–24 connects exaltation with a continuing marriage covenant and promises of eternal increase. Current LDS teaching explicitly describes grace as God's gift made possible through Jesus Christ and treats covenant living as significant to exaltation. A fair comparison must not say that Latter-day Saints believe they can save themselves without Christ. It must instead ask how salvation, the highest degree of exaltation, and priesthood-authorized ordinances relate to his saving work. [5-6, 14]
+
+**Ephesians 2:8–10 (KJV), complete verses.** [22]
+
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+> 2:9 — Not of works, lest any man should boast.
+> 2:10 — For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.
+
+**Matthew 22:30 (KJV), complete verse.** [22]
+
+> 22:30 — For in the resurrection they neither marry, nor are given in marriage, but are as the angels of God in heaven.
+
+**Understand the context.** Ephesians distinguishes the gift of salvation from the good works for which believers are created. In Matthew, Jesus answers a Sadducean question about successive husbands and marriage in the resurrection. LDS readers distinguish marriages entered into after resurrection from covenant sealings made before it; traditional Christian critics dispute whether that distinction follows from Jesus' answer. The verse should not be made to settle the dispute without hearing the response.
+
+**Examine the difference.** Both traditions can affirm grace and obedience. The doctrinal test concerns whether eternal covenant ordinances are conditions for a higher saving status that the apostolic gospel does not require, and how Jesus' resurrection teaching is interpreted. Merely noting that both use the words grace and covenant is not enough to establish agreement.
+
+**The biblical connection.** Beyond the Message teaches that our standing with God rests in Christ's finished saving work, and that obedience flows from grace rather than purchasing it. The church's ordinances and the hope of family must be evaluated by the New Testament witness to Christ.
+
+**A question to consider.** When you ask how you are accepted by God and share Christ's inheritance, what does the New Testament place at the center of your confidence?
+
+**For deeper verification, if you choose.** The full LDS passages, the individual sermon reports, Athanasius's text, and complete KJV chapters are linked below. Those links are optional; the central comparison has been given here.
+
 
 1. Which source establishes that Smith taught an idea, and which source is offered to establish that the idea is true?
 2. What does becoming like God mean in each text: transformed character, shared life, divine glory, eternal family, uncreated identity, or something else?
@@ -210,6 +300,7 @@ Read Doctrine and Covenants 76:50-70, 93:19-35, and 132:19-24 alongside 2 Peter 
 For a conversation with an LDS friend, begin with a question: "When you say we can become like Heavenly Father, what do you understand that to include?" Listen before selecting a passage. A useful follow-up is: "How do you distinguish sharing God's life and glory from the question of whether God has always been God?" Explain your Christian conviction in ordinary language and allow the person to describe their own understanding.
 
 For group or family study, have one person summarize the strongest LDS interpretation and another summarize the Christian assessment. Each should check with the other that the summary is fair before discussing the disagreement. The aim is a clearer understanding of the claim and an honest explanation of the gospel, without turning a friend into a debate exercise.
+
 
 ## Accuracy notes and further research
 
