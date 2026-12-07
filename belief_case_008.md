@@ -234,7 +234,109 @@ The historical blood-atonement teaching also creates a direct theological issue.
 
 These conclusions do not prove every religious claim true or false. They do require us to test authority, refuse collective guilt, honor the victims, and speak accurately even where an exaggerated accusation would make our argument easier.
 
+## Biblical Verdict
+
+**What does this teaching claim?** This is not one uniform LDS doctrine. The historical record includes documented persecution of Latter-day Saints, episodes of LDS retaliation, published nineteenth-century preaching that associated an offender's spilled blood with forgiveness, and the Mountain Meadows Massacre carried out under local LDS leadership. The present Church condemns the massacre and rejects blood atonement as doctrine. A September 10, 1857, reply attributed to Brigham Young counseled peaceful passage, but arrived too late to stop the massacre; this review does not establish an authenticated direct order from Young to kill the emigrants. Documented local responsibility must not be displaced onto Paiute people collectively. The evidence is strong for some events and limited for particular chains of command and motives. [2, 4-16]
+
+**What does the New Testament teach?** Jesus blesses peacemakers and commands love even toward enemies (Matthew 5:9, 44). Romans 12:17–21 forbids personal vengeance, while Romans 13 treats legitimate authority as accountable to doing good rather than immune from moral judgment. Hebrews 10:10–18 presents Christ's sacrificial offering as decisive; 1 John 1:7 places cleansing from sin in his blood. James 3:1, 17 sets a higher standard for teachers and calls wisdom peaceable and merciful. These are the evangelical Christian standards applied here, not a reconstruction of who signed a nineteenth-century order. [18-21]
+
+**Where is the fundamental contradiction?** The existence of persecution or violence by a professing Christian **does not by itself establish that the profession's gospel is false**. The direct theological contradiction arises when religious leaders suggest that shedding an offender's blood supplies a saving atonement additional to Christ's sufficient offering. This ministry rejects that proposal under Hebrews 10 and 1 John 1. Deceiving and murdering people who had been promised safety also contradicts Jesus' commands of neighbor-love and peace, regardless of the perpetrators' church membership. A further historical question concerns how leaders' words, institutional power, and individual actions interacted. The present Church's rejection of blood atonement must be acknowledged without erasing the earlier sermon. [8-11, 18-21]
+
+**Why does this matter for knowing Christ and salvation?** The gospel of Jesus Christ is not a license to sacrifice others to redeem them, or to justify killing by invoking a leader's authority. Forgiveness rests on the saving work of the crucified and risen Christ; repentance and truthful accountability are not substitutes for his sacrifice. For those harmed, their descendants, and those examining a religious movement, honesty about victims and leadership matters. Latter-day Saints are not personally guilty of ancestral crimes, and neither are other Christians exempt from examining failures within their own traditions. Our invitation is to look at the character and finished work of Christ rather than demand allegiance to a flawed leader. [16, 18-22]
+
+**What should the reader investigate next?** Compare the dated 1838 Missouri order and Hawn's Mill account with the record of LDS responses. Evaluate the September 1856 reported sermon alongside the present Church's explicit rejection of blood atonement. Read the Mountain Meadows evidence, including the September 10 letter, archival legal records, Paiute oral testimony, and the Church's later acknowledgment, without collapsing these sources into one kind of evidence. Then examine Matthew 5:9, 44; Romans 12:17–21; Hebrews 10:10–14; 1 John 1:7; and James 3:1, 17. The central passages and source-grounded summaries are immediately below. [4-22]
+
+**An invitation to examine Christ.** If this history is part of your religious or family story, we invite you to speak about it without being asked to defend wrongdoing or surrender your dignity. We can condemn atrocities, honor victims, and examine sources honestly while making no assumptions about a living person's motives. We invite you to consider Jesus Christ—his command to love, his mercy, and the sufficiency of his sacrifice for sin. The disagreement should end with a clearer view of him, not with another person's suffering used to win an argument.
+
 ## Read compare and discuss
+
+The principal New Testament passages are printed here in the **King James Version (KJV)** with verse numbers. **The 1838–1857 documents, reported sermons, LDS institutional statements, and Paiute oral testimony are presented as clearly labeled, source-grounded summaries—not fabricated verbatim quotations.** The original records and full chapters are linked in the source register for optional verification. These comparisons do not require you to leave the page to understand the main argument.
+
+### Comparison 01 — Can persecution justify violence against others?
+
+**What the historical sources establish (plain-language summary).** Latter-day Saints faced actual violence in Missouri; the 1838 executive order and the account of deaths at Hawn's Mill document grave persecution. A separate history of Danite organization and later LDS militia authority requires attention to dates, source transmission, and disputed leadership approval. Later frontier fear may explain escalating tensions but does not excuse deception or the killing of surrendered civilians. In the Mountain Meadows case, evidence supports deliberate killings under local LDS leadership. It does not establish that Paiutes collectively committed the crime or that a direct murder order from Brigham Young has been proved. [4-7, 11-17]
+
+**Matthew 5:9 (KJV), complete verse.** [18]
+
+> 5:9 — Blessed are the peacemakers: for they shall be called the children of God.
+
+**Matthew 5:44 (KJV), complete verse.** [18]
+
+> 5:44 — But I say unto you, Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you;
+
+**Romans 12:19 (KJV), complete verse.** [19]
+
+> 12:19 — Dearly beloved, avenge not yourselves, but rather give place unto wrath: for it is written, Vengeance is mine; I will repay, saith the Lord.
+
+**Romans 12:21 (KJV), complete verse.** [19]
+
+> 12:21 — Be not overcome of evil, but overcome evil with good.
+
+**Understand the context.** Jesus addresses his disciples' conduct toward adversaries, not just peaceful relations with friends. Paul's instruction prohibits personal vengeance; Romans 13 also discusses the lawful responsibilities of authorities. Christian traditions disagree about defensive force, but neither passage legitimizes a false promise of safety followed by murder.
+
+**Examine the difference.** A community's prior suffering is a relevant historical cause of fear, but it is not moral permission to harm uninvolved travelers or Native neighbors. Christian accountability includes distinguishing lawful defense from retaliation, and a documented perpetrator from a whole population unjustly blamed.
+
+**The biblical connection.** Beyond the Message measures religious conduct by Jesus' command to love enemies, refusing to allow historical victimhood or a leader's office to make cruelty righteous.
+
+**A question to consider.** How can we acknowledge persecution fully while holding each later act of violence to the same biblical standard?
+
+### Comparison 02 — Can anyone's death add to Christ's saving atonement?
+
+**What the sources say — blood-atonement preaching and current teaching (plain-language summary).** A sermon attributed to Brigham Young and published in the *Journal of Discourses* connects the shedding of certain sinners' blood with forgiveness. It must be treated as a historical reported sermon, not an audio transcript, and it does not by itself prove any particular execution or establish why the Mountain Meadows killers acted. The modern Church explains the limits of the sermon collection and explicitly rejects blood atonement as present doctrine, locating redemption in Jesus Christ. A fair comparison preserves both the earlier teaching and the current rejection. [8-10]
+
+**Hebrews 10:10 (KJV), complete verse.** [20]
+
+> 10:10 — By the which will we are sanctified through the offering of the body of Jesus Christ once for all.
+
+**Hebrews 10:12 (KJV), complete verse.** [20]
+
+> 10:12 — But this man, after he had offered one sacrifice for sins for ever, sat down on the right hand of God;
+
+**Hebrews 10:14 (KJV), complete verse.** [20]
+
+> 10:14 — For by one offering he hath perfected for ever them that are sanctified.
+
+**1 John 1:7 (KJV), complete verse.** [20]
+
+> 1:7 — But if we walk in the light, as he is in the light, we have fellowship one with another, and the blood of Jesus Christ his Son cleanseth us from all sin.
+
+**Understand the context.** Hebrews contrasts repeated priestly sacrifices with Christ's decisive offering, while still warning about judgment and the seriousness of sin. First John connects forgiveness and cleansing to Christ's blood. These passages do not erase legal accountability, but neither do they authorize believers to devise another redemptive sacrifice using an offender's body.
+
+**Examine the difference.** Civil punishment, repentance, and Christ's saving atonement are separate questions. The theological objection is not merely that a sermon sounds violent; it is that a purported saving need for someone else's blood conflicts with the apostolic account of Christ's sufficient offering.
+
+**The biblical connection.** Beyond the Message affirms that Christ's sacrifice for sin is enough. No church officer, congregation, or offender may supply a further blood sacrifice to complete what he has done.
+
+**A question to consider.** If Hebrews calls Christ's offering once for all, what could justify assigning another person's blood an additional saving role?
+
+### Comparison 03 — What responsibility do leaders and witnesses bear for violence?
+
+**What the historical sources report — Mountain Meadows, records, and later acknowledgment (plain-language summary).** In September 1857 local LDS leaders directed the murder of emigrants after an initial attack and a false promise of safe passage. About 120 people died, while seventeen children survived in the accounts reviewed. Young's September 10 message counseling peaceful passage is a relevant document, but its reported late arrival limits what it proves about the decisions taken earlier. A deposition and trial records address parts of the communication and legal history; they do not give us an exhaustive reconstruction of every person's knowledge. Recorded Paiute testimony challenges attempts to assign collective Native blame. The Church's 2007 acknowledgment identifies local LDS responsibility and condemns the atrocity. [11-17]
+
+**James 3:1 (KJV), complete verse.** [21]
+
+> 3:1 — My brethren, be not many masters, knowing that we shall receive the greater condemnation.
+
+**James 3:17 (KJV), complete verse.** [21]
+
+> 3:17 — But the wisdom that is from above is first pure, then peaceable, gentle, and easy to be intreated, full of mercy and good fruits, without partiality, and without hypocrisy.
+
+**Romans 13:10 (KJV), complete verse.** [19]
+
+> 13:10 — Love worketh no ill to his neighbour: therefore love is the fulfilling of the law.
+
+**1 Peter 3:15 (KJV), complete verse.** [22]
+
+> 3:15 — But sanctify the Lord God in your hearts: and be ready always to give an answer to every man that asketh you a reason of the hope that is in you with meekness and fear:
+
+**Understand the context.** James warns teachers about stricter judgment and contrasts dangerous speech with peaceful wisdom. Romans connects love to how neighbors are treated; Peter speaks to the manner of Christian testimony. These verses supply a moral and spiritual standard, not previously unavailable eyewitness evidence identifying who gave a particular order.
+
+**Examine the difference.** Responsibility for dangerous rhetoric, participation in a crime, supervision, an instruction to kill, and concealment are different allegations requiring distinct proof. The absence of a demonstrated order from Young does not eliminate established local responsibility, and no Native community or present-day believer inherits collective criminal guilt.
+
+**The biblical connection.** Christian teachers must be accountable for their words and actions. Biblical witness calls for truth, peacemaking, and repentance while honoring the suffering of victims rather than treating it as a talking point.
+
+**A question to consider.** What would faithful accountability look like when a community must acknowledge confirmed crimes while still distinguishing unresolved allegations from documented facts?
+
+**For deeper verification, if you choose.** The early orders, sermon transcription, Young correspondence, legal and Native testimonies, institutional acknowledgments, and full KJV chapters remain linked below. They permit further scrutiny; the central readings and explanations are already provided here.
 
 ### Questions for a group or family
 
@@ -256,6 +358,7 @@ Start with a source you can both inspect. A useful question is: How do you disti
 For the theological conversation, you might ask: Could we read Hebrews 10 together and talk about what Christ's sacrifice accomplishes? Explain positively why you trust Jesus for forgiveness. Do not require your friend to defend every historical leader before allowing that person to speak about faith.
 
 If you discuss Mountain Meadows, acknowledge LDS persecution without bargaining away the emigrants' deaths or Native suffering. State plainly what the evidence supports, say when something is unresolved, and recognize current condemnation where it exists. A friend may know this history well, may be learning it, or may find it painful. Respectful witness makes room for an honest response.
+
 
 ## Accuracy notes and further research
 
