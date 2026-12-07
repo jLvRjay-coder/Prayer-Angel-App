@@ -251,6 +251,27 @@ The theological disagreement ultimately concerns whether Jesus is the divine Son
 
 **What does the New Testament teach?** John calls Jesus the divine Word become flesh and records Thomas addressing him as Lord and God. Mark narrates his Roman crucifixion and death; Paul says that Christ died for sins, was buried, rose, and was seen by named people and groups; Matthew narrates an empty-tomb announcement. The texts preserve Christian claims and deserve historical examination. Beyond the Message affirms that they testify truthfully to the eternal Son who saves through death and resurrection. The essential KJV passages appear directly in the comparisons below. [B1; B3-B5]
 
+**The Scripture in context — read here (KJV).**
+
+**John 1:1 (KJV), complete verse.**
+
+> 1:1 — In the beginning was the Word, and the Word was with God, and the Word was God.
+
+**John 20:28 (KJV), complete verse.**
+
+> 20:28 — And Thomas answered and said unto him, My Lord and my God.
+
+**Mark 15:37 (KJV), complete verse.**
+
+> 15:37 — And Jesus cried with a loud voice, and gave up the ghost.
+
+**1 Corinthians 15:3–4 (KJV), complete verses.**
+
+> 15:3 — For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;
+> 15:4 — And that he was buried, and that he rose again the third day according to the scriptures:
+
+**Understand the connection.** John's account concerns Jesus' identity; Mark narrates his death and Paul announces death, burial and resurrection as the gospel. These are early Christian textual claims. Roman crucifixion has strong historical support, while the further conclusion that God bodily raised Jesus remains the Christian faith claim being examined. The Islamic material is summarized above and in the subsequent guided comparisons.
+
 **Where is the fundamental contradiction?** **Muslim and historic Trinitarian Christian teaching cannot both be right about Jesus' divine Sonship and saving crucifixion in the same sense.** The usual Islamic reading denies Jesus' execution, while a substantial body of earlier historical evidence supports Roman crucifixion; it also rejects identifying Jesus as the eternal divine Son. The Christian conclusion is not that the Qur'an fails to honor Jesus or that all Muslim commentators have one interpretation. Rather, this ministry cannot accept a later religious claim as a divine correction of the apostolic proclamation that Jesus died for sins and rose. [Q5-Q9; B1; B3-B6; M1-M5]
 
 **Why does this matter for knowing Christ and salvation?** The Christian gospel is not only an inspiring message about a respected teacher. It announces the identity and saving work of Jesus Christ, his death for sins, and God's vindication of him in resurrection. If these are removed, the relationship between God's mercy, sin, reconciliation and eternal life is interpreted differently. Christian confidence rests in Christ, not in the impossibility of historical debate. A Muslim reader deserves a fair explanation of the disagreement and an invitation to examine its grounds without coercion or misrepresentation. [B1; B4-B6]

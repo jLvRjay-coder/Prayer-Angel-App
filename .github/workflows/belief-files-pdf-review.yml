@@ -1,4 +1,4 @@
-name: Verify Islam 00–004 inline readings and PDF parity
+name: Verify self-contained Islam 00–004 Biblical Verdicts and PDF parity
 
 on:
   push:
@@ -7,6 +7,7 @@ on:
       - 'editorial/islam-case-002-*'
       - 'editorial/islam-case-003-*'
       - 'editorial/islam-case-004-*'
+      - 'editorial/islam-verdict-inline-*'
     paths:
       - .github/workflows/belief-files-pdf-review.yml
       - scripts/build_islam_intro_pdf.py
@@ -59,6 +60,10 @@ jobs:
           ):
               markdown = Path(name + ".md").read_text(encoding="utf-8")
               assert markdown.count("## Biblical Verdict") == 1, name + ": missing or duplicate verdict"
+              verdict = markdown.split("## Biblical Verdict", 1)[1].split("## Read compare and discuss", 1)[0]
+              assert verdict.count("\n> ") >= 3, (name, "Verdict missing direct KJV")
+              assert "**Understand the connection.**" in verdict, (name, "Verdict lacks context")
+              assert "](https://www.biblegateway.com" not in verdict, (name, "External required reading")
               pdf = fitz.open(name + ".pdf")
               pages = [page.get_text() for page in pdf]
               full = "\n".join(pages)
@@ -67,6 +72,8 @@ jobs:
               assert "Biblical Verdict" in full, name + ": missing verdict in PDF"
               assert "What does this teaching claim?" in full, name + ": missing first verdict question"
               assert "What does the New Testament teach?" in full, name + ": missing NT standard"
+              assert "The Scripture in context" in full, name + ": missing on-page KJV heading"
+              assert "Understand the connection" in full, name + ": missing on-page explanation"
               assert "Where is the fundamental contradiction?" in full, name + ": missing contradiction"
               assert "What should the reader investigate next?" in full, name + ": missing invitation to examine"
               assert "Sources and reading" in full, name + ": missing bibliography"

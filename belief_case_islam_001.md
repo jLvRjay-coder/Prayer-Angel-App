@@ -329,9 +329,36 @@ The investigation of motive reaches a bounded result. Specific privileges and re
 
 **What does the New Testament teach?** Galatians 1:6–12 warns against a different gospel even when extraordinary authority is claimed. Hebrews 1:1–4 identifies the Son's unique divine identity and revelatory role. First Corinthians 15:1–19 declares Christ's death for our sins, burial, and resurrection at the center of apostolic proclamation. These are not incidental details that a later claimant may discard while retaining the same Christian gospel. [B1; B4; B7]
 
+**The Scripture in context — read here (KJV).**
+
+**Galatians 1:8 (KJV), complete verse.**
+
+> 1:8 — But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed.
+
+**Hebrews 1:2 (KJV), complete verse.**
+
+> 1:2 — Hath in these last days spoken unto us by his Son, whom he hath appointed heir of all things, by whom also he made the worlds;
+
+**1 Corinthians 15:3–4 (KJV), complete verses.**
+
+> 15:3 — For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;
+> 15:4 — And that he was buried, and that he rose again the third day according to the scriptures:
+
+**Understand the connection.** Paul calls believers to test later claims against the apostolic gospel, and Hebrews presents God's revelation in his Son. These passages are the stated Christian standard for evaluating the content of a claimed prophetic revelation; they do not prove what Muhammad privately experienced. The Islamic teaching and historical claims are summarized above; the guided comparisons below develop the differences further.
+
 **Where is the fundamental contradiction?** On the evangelical and Trinitarian Christian reading adopted by Beyond the Message, the ordinary Islamic denial of Jesus' crucifixion and rejection of divine sonship conflicts with the New Testament's proclamation of the divine Son's saving death and resurrection. Both messages cannot be authoritative corrections of each other in the same respect. **Our Biblical Verdict is that Muhammad's claimed prophetic authority cannot be accepted as a divine correction of the apostolic gospel**, because the resulting teaching contradicts that gospel on the identity and saving work of Christ. This is a Christian theological rejection of a religious claim, not a historical finding that Muhammad knowingly fabricated it or a claim to know the source of a private experience. [Q17; Q18; B1; B4; B7]
 
-**Why does this matter for knowing Christ and salvation?** Christianity does not merely offer a different account of religious leadership; it announces reconciliation with God through Jesus' death and resurrection. Our conviction that salvation is found in Jesus Christ alone is expressed in [John 14:6](https://www.biblegateway.com/passage/?search=John+14%3A6&version=KJV) and [Acts 4:12](https://www.biblegateway.com/passage/?search=Acts+4%3A12&version=KJV). If Jesus' identity and saving work are revised, the gospel itself is at stake. Recognizing that theological consequence does not authorize contempt for Muslims or an unsupported verdict about anyone's sincerity. [B7; B10]
+**Why does this matter for knowing Christ and salvation?** Christianity does not merely offer a different account of religious leadership; it announces reconciliation with God through Jesus' death and resurrection. The biblical claim that salvation is through Jesus Christ alone is expressed here:
+
+**John 14:6 (KJV), complete verse.**
+
+> 14:6 — Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.
+
+**Acts 4:12 (KJV), complete verse.**
+
+> 4:12 — Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.
+
+**The biblical connection.** Jesus' claim concerns access to the Father and Peter's proclamation locates salvation in Jesus' name. This is a Christian teaching, not a shortcut to judging a person's sincerity. If Jesus' identity and saving work are revised, the gospel itself is at stake. Recognizing that theological consequence does not authorize contempt for Muslims or an unsupported verdict about anyone's sincerity. [B7; B10]
 
 **What should the reader investigate next?** Compare Qur'an 33:40 and 2:97 with Galatians 1:6–12; compare Qur'an 4:171 and 4:157–158 with Hebrews 1:1–4 and 1 Corinthians 15:1–19. Examine what the earlier Christian texts actually say, what the later claims dispute, and what historical reasons each tradition offers. Continue with the source-linked accounts and their limitations before deciding whether the proposed correction is credible. [Q1; Q19; Q17; Q18; B1; B4; B7]
 

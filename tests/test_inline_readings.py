@@ -15,6 +15,25 @@ class InlineReadingTests(unittest.TestCase):
     def test_primary_text_passages_are_rendered_as_accessible_quotes(self):
         for case_id in ("00", "001", "002", "003", "004"):
             sections = manuscript_sections(case_id, collection="islam")
+            verdict = sections["Biblical Verdict"]
+            self.assertIn("**The Scripture in context — read here (KJV).**", verdict)
+            self.assertIn("**Understand the connection.**", verdict)
+            self.assertGreaterEqual(verdict.count("\n> "), 3, case_id)
+            self.assertNotIn("](https://www.biblegateway.com", verdict, case_id)
+            if case_id in ("00", "001"):
+                for verse in ("John 14:6 (KJV)", "Acts 4:12 (KJV)",
+                              "I am the way, the truth, and the life",
+                              "Neither is there salvation in any other"):
+                    self.assertIn(verse, verdict, (case_id, verse))
+            rendered_verdict = Document(
+                reader_html(href, "verdict", case_id=case_id, collection="islam")
+            )
+            on_page_quotes = [attrs for tag, attrs in rendered_verdict.elements
+                              if tag == "blockquote"]
+            self.assertGreaterEqual(len(on_page_quotes), 2, case_id)
+            self.assertTrue(all(attrs.get("class") == "bf-reading"
+                                for attrs in on_page_quotes))
+            self.assertIn("Understand the connection", rendered_verdict.text)
             discussion = sections["Read compare and discuss"]
             self.assertEqual(discussion.count("### Comparison "), 3, case_id)
             self.assertIn("**The biblical connection.**", discussion, case_id)
