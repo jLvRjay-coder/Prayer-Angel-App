@@ -339,20 +339,95 @@ The investigation of motive reaches a bounded result. Specific privileges and re
 
 ## Read compare and discuss
 
-Begin with Qur'an 33:40 and 2:97, then compare Bukhari 3 with the selected Ibn Ishaq calling account. Read Qur'an 29:48 to 51 before discussing the proposed sign. For motives, place 8:41 and 33:50 to 51 beside Bukhari 1043, 4461, 6459, and 4788. Finish with Galatians 1:6 to 12 and 1 Corinthians 15:1 to 19.
+The central passages are included here so you can evaluate the claims without leaving the reader. The Qur'anic passages reproduce Marmaduke Pickthall's 1930 English translation of the meaning; the biblical passages use the KJV. The source register remains available for further investigation and to check the wider contexts. The brief hadith summaries below are explicitly paraphrases, not quotations or independent eyewitness records.
 
-1. Which proposition is being tested: existence, reported experience, transmission, divine identity, or final authority?
-2. Which participant is represented as observing something, and which is interpreting another person's report?
-3. What would make two accounts independent for the particular fact under discussion?
-4. Which proposed sign supplies the strongest Muslim argument, and what criteria would let an outsider assess it?
-5. What evidence links a benefit to an intention rather than simply identifying a result?
-6. Which counterexample would the preferred explanation need to accommodate?
-7. What would cause the group to revise its present historical assessment?
-8. Can the Christian conclusion be stated clearly without inflating Christian witness numbers or alleging an unproved motive?
+### Comparison 01 — What does the claim of prophetic authority actually say?
 
-A useful opening with a Muslim friend is: What most convinces you that Muhammad was commissioned by God? Follow the answer actually given. If it concerns the Qur'an, examine that argument; if it concerns character, examine the relevant reports. Explain the Christian difficulty in terms of Jesus and the gospel, and allow the same questions about Christian sources in return. First Peter 3 connects giving reasons with the manner of giving them. [B10]
+**Qur'an 33:40 — Pickthall, complete verse.** [Q1]
 
-For a study group, assign one participant to state the strongest defense and another to identify its unresolved inference. Then reverse roles with a Christian historical claim. Record the source, observation, inference, and remaining question in separate sentences. The purpose is a clearer judgment, not a competitive tally of objections.
+> Muhammad is not the father of any man among you, but he is the messenger of Allah and the Seal of the Prophets; and Allah is ever Aware of all things.
+
+**Qur'an 2:97 — Pickthall, complete verse.** [Q19]
+
+> Say (O Muhammad, to mankind): Who is an enemy to Gabriel! For he it is who hath revealed (this Scripture) to thy heart by Allah's leave, confirming that which was (revealed) before it, and a guidance and glad tidings to believers;
+
+**Galatians 1:8 (KJV), complete verse.** [B1]
+
+> But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed.
+
+**Hebrews 1:1–2 (KJV), complete verses.** [B4]
+
+> 1:1 — God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets,
+> 1:2 — Hath in these last days spoken unto us by his Son, whom he hath appointed heir of all things, by whom also he made the worlds;
+
+**Understand the context.** The Qur'anic passages assert Muhammad's prophetic role and identify Gabriel with revelation. Galatians warns Christian communities against an alternative gospel even when extraordinary credentials are claimed. Hebrews emphasizes God's decisive revelation through his Son. Galatians is not a verse that names Muhammad, and a claim to an angel does not by itself settle the source of a private experience.
+
+**Examine the evidence.** Sahih al-Bukhari 3 preserves a later transmitted report attributed to Aisha about Muhammad's initial calling, fear, reassurance, and interpretation of the event. That is an accessible summary of the report, not a quotation or a contemporary transcript. The historical question is what the report establishes; the Christian theological question is whether the resulting message agrees with the apostolic gospel. [H1; A5]
+
+**The biblical connection.** From this ministry's evangelical perspective, the apostolic gospel cannot be overturned by a later messenger, whatever authority that messenger claims. The test concerns the content of the teaching about Christ, not personal contempt for people who accept the Qur'an.
+
+**A question to consider.** When a later message claims to confirm an earlier gospel but changes its account of Jesus, what would justify accepting the change?
+
+### Comparison 02 — What does that message say about Jesus?
+
+**Qur'an 4:171 — Pickthall, complete verse.** [Q17]
+
+> O People of the Scripture! Do not exaggerate in your religion nor utter aught concerning Allah save the truth. The Messiah, Jesus son of Mary, was only a messenger of Allah, and His word which He conveyed unto Mary, and a spirit from Him. So believe in Allah and His messengers, and say not "Three" - Cease! (it is) better for you! - Allah is only One Allah. Far is it removed from His Transcendent Majesty that He should have a son. His is all that is in the heavens and all that is in the earth. And Allah is sufficient as Defender.
+
+**Qur'an 4:157–158 — Pickthall, complete verses.** [Q18]
+
+> 4:157 — And because of their saying: We slew the Messiah, Jesus son of Mary, Allah's messenger - they slew him not nor crucified him, but it appeared so unto them; and lo! those who disagree concerning it are in doubt thereof; they have no knowledge thereof save pursuit of a conjecture; they slew him not for certain.
+> 4:158 — But Allah took him up unto Himself. Allah was ever Mighty, Wise.
+
+**Hebrews 1:3 (KJV), complete verse.** [B4]
+
+> Who being the brightness of his glory, and the express image of his person, and upholding all things by the word of his power, when he had by himself purged our sins, sat down on the right hand of the Majesty on high;
+
+**1 Corinthians 15:3–4 (KJV), complete verses.** [B7]
+
+> 15:3 — For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;
+> 15:4 — And that he was buried, and that he rose again the third day according to the scriptures:
+
+**Understand the context.** Qur'an 4:171 affirms important titles for Jesus while denying the Christian doctrine of divine sonship; 4:157–158 is ordinarily read in Islam as denying his crucifixion by his opponents. The Qur'anic wording does not name a substitute, and not every interpreter explains the verse identically. Hebrews presents the Son's divine identity and saving work. Paul places Christ's death, burial, and resurrection at the center of the gospel.
+
+**Examine the difference.** The disagreement is substantial, not cosmetic. The ordinary Islamic account and historic Trinitarian Christian confession cannot both be correct about Jesus' divine identity and saving death in the same sense. That theological contradiction does not establish whether a prophet or follower was sincere. [Q17; Q18; B4; B7]
+
+**The biblical connection.** The Christ proclaimed in these New Testament passages is God's eternal Son who gave himself for sinners and rose again. Our Christian verdict is that no later claimed revelation has authority to replace that gospel.
+
+**A question to consider.** Which account of Jesus best explains the earliest available Christian proclamation, and what would persuade you that it should be revised?
+
+### Comparison 03 — What counts as evidence for a revelation?
+
+**Qur'an 29:48 — Pickthall, complete verse.** [Q5]
+
+> And thou (O Muhammad) wast not a reader of any scripture before it, nor didst thou write it with thy right hand, for then might those have doubted, who follow falsehood.
+
+**Qur'an 29:50–51 — Pickthall, complete verses.** [Q8]
+
+> 29:50 — And they say: Why are not portents sent down upon him from his Lord? Say: Portents are with Allah only, and I am but a plain warner.
+> 29:51 — Is it not enough for them that We have sent down unto thee the Scripture which is read unto them? Lo! herein verily is mercy, and a reminder for folk who believe.
+
+**1 John 4:1 (KJV), complete verse.** [B12]
+
+> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
+
+**Understand the context.** Qur'an 29 raises the place of scripture, the prophet's prior relationship to written texts, and demands for signs. A believing Muslim may see the Qur'an's message and literary qualities as confirming prophethood. The historian still needs to distinguish a text's assertion of divine origin from independent authentication of that origin. First John tells Christians to test spiritual teaching rather than assume that a claimed spiritual origin is enough.
+
+**Examine the historical claims without skipping the evidence.** Qur'an 8:41 and 33:50–51 contain provisions concerning resources and marriage; reports in Sahih al-Bukhari address hardship, conduct, and reactions to those provisions. The detailed exhibits above explain these materials and their evidential limitations. The source register gives the documents for verification, but you do not need to open them to understand the finding: a documented advantage is not proof of a private intent, and suffering is not proof that a message came from heaven. [Q14; Q95; H3; H4; H5; H95]
+
+**The biblical connection.** For this ministry, the decisive theological test is not whether a messenger had an unusual experience, possessed rhetorical gifts, or endured hardship. It is whether the message agrees with the apostolic testimony about the person and saving work of Jesus Christ. [B1; B4; B7; B12]
+
+**A question to consider.** What evidence would help distinguish a sincere religious experience from a divine commission, and how should the message about Jesus be tested?
+
+### Questions to discuss after reading these passages
+
+1. Which statements are direct words of a source, which are later reports, and which are our interpretations?
+2. Which evidence supports the existence of a historical person, and which could actually support divine authorization?
+3. Where do the claims about Jesus contradict each other, rather than simply use different terms?
+4. Can we affirm our Christian conviction without claiming knowledge of someone's unrecorded private motive?
+5. If you were to continue with one primary source, which would help you most, and why?
+
+**For deeper investigation, if you choose.** The source register provides the full texts, bibliographic information, and original contexts for the historical exhibits, including Bukhari 3, Ibn Ishaq, Qur'an 8:41 and 33:50–51, Galatians 1, Hebrews 1, and 1 Corinthians 15. Those links are for verification and further study, not prerequisites for understanding the argument above.
 
 ## Accuracy notes and further research
 

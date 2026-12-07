@@ -34,6 +34,9 @@ def build():
     small = ParagraphStyle("ReaderSmall", parent=body, fontSize=8.3, leading=12.3)
     cell = ParagraphStyle("ReaderCell", parent=body, fontSize=8.4, leading=12, spaceAfter=0)
     head_cell = ParagraphStyle("ReaderHeaderCell", parent=cell, fontName="BodyBold", textColor=colors.white)
+    passage = ParagraphStyle("ReaderPassage", parent=body, fontName="TitleSerif", fontSize=9.8, leading=16.5,
+                             leftIndent=14, rightIndent=10, backColor=colors.HexColor("#f6f2e9"),
+                             borderColor=gold, borderWidth=0.7, borderPadding=8, spaceAfter=5)
 
     def inline(text):
         text = escape(text)
@@ -60,6 +63,12 @@ def build():
                 story.append(PageBreak())
                 in_sources = True
             story.append(Paragraph(inline(text[3:]), heading))
+        elif text.startswith("> "):
+            while i < len(lines) and lines[i].strip().startswith("> "):
+                story.append(Paragraph(inline(lines[i].strip()[2:]), passage))
+                i += 1
+            story.append(Spacer(1, 8))
+            continue
         elif text.startswith("|"):
             rows = []
             while i < len(lines) and lines[i].strip().startswith("|"):
@@ -81,7 +90,7 @@ def build():
             continue
         else:
             paragraph = [text]
-            while i + 1 < len(lines) and lines[i + 1].strip() and not lines[i + 1].startswith(("#", "|")) and not re.match(r"^\d+\. ", lines[i + 1]):
+            while i + 1 < len(lines) and lines[i + 1].strip() and not lines[i + 1].startswith(("#", "|", "> ")) and not re.match(r"^\d+\. ", lines[i + 1]):
                 i += 1
                 paragraph.append(lines[i].strip())
             anchor = re.match(r"^\*\*([A-Z]+\d+)\*\*", text) if in_sources else None

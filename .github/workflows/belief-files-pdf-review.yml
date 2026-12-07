@@ -1,15 +1,17 @@
-name: Build & verify Islam Belief Files PDFs (editorial review)
+name: Verify inline readings and Islam PDF parity
 
 on:
   push:
     branches:
-      - editorial/biblical-verdict-islam-2026-12
+      - editorial/inline-scripture-islam-2026-12
     paths:
       - .github/workflows/belief-files-pdf-review.yml
       - scripts/build_islam_intro_pdf.py
       - scripts/build_islam_case_pdf.py
       - belief_case_islam_00.md
       - belief_case_islam_001.md
+      - belief_files.py
+      - tests/test_inline_readings.py
 
 permissions:
   contents: write
@@ -32,7 +34,7 @@ jobs:
         run: |
           python scripts/build_islam_intro_pdf.py
           python scripts/build_islam_case_pdf.py
-      - name: Confirm verdict, source text, and PDF page integrity
+      - name: Confirm verdict, inline primary texts and PDF page integrity
         run: |
           python - <<'PY'
           from pathlib import Path
@@ -55,6 +57,15 @@ jobs:
               assert "Where is the fundamental contradiction?" in full, name + ": missing contradiction"
               assert "What should the reader investigate next?" in full, name + ": missing invitation to examine"
               assert "Sources and reading" in full, name + ": missing bibliography"
+              plain = " ".join(full.split())
+              excerpts = (
+                  ("In the beginning was the Word", "For by grace are ye saved through faith")
+                  if name.endswith("_00") else
+                  ("the Seal of the Prophets", "Why are not portents sent down", "Christ died for our sins")
+              )
+              for excerpt in excerpts:
+                  assert excerpt in plain, (name, "missing reproduced text", excerpt)
+              assert "The biblical connection" in plain, name + ": missing interpretation"
               assert len(full) > minimum, (name, len(full))
               print(name, len(pages), "pages", len(full), "PDF text characters: VERIFIED")
           PY
@@ -65,6 +76,7 @@ jobs:
         run: |
           python -m pip install -r requirements.txt
           python -m unittest discover -s tests -p 'test_belief*.py' -v
+          python -m unittest discover -s tests -p 'test_inline_readings.py' -v
       - name: Commit reviewed PDF pair to draft branch only
         run: |
           git config user.name "github-actions[bot]"
@@ -73,6 +85,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "PDFs already match the current manuscripts."
           else
-            git commit -m "Regenerate both Islam PDFs with Biblical Verdict chapters"
-            git push origin HEAD:refs/heads/editorial/biblical-verdict-islam-2026-12
+            git commit -m "Regenerate Islam PDFs with inline Scripture and Qur\x27an readings"
+            git push origin HEAD:refs/heads/editorial/inline-scripture-islam-2026-12
           fi
