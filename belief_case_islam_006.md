@@ -273,6 +273,10 @@ The historical issue and Christian doctrinal issue must remain distinct. Histori
 > 15:3 — For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;
 > 15:4 — And that he was buried, and that he rose again the third day according to the scriptures:
 
+**Galatians 1:8 (KJV), complete verse.** [B1]
+
+> 1:8 — But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed.
+
 **Understand the context.** Hebrews points to the Son as the climax of revelation; Paul summarizes what the apostolic gospel proclaims about Jesus' saving work.
 
 **Examine the difference.** A historically authenticated later saying may still contradict the Christian message. To claim authority over the apostolic gospel requires more than proving that it circulated.
