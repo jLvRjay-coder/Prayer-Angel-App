@@ -1,0 +1,74 @@
+"""Inline reading contract for the first two Islam Belief Files.
+
+Readers must receive the cited primary passages and the interpretation without
+being required to open a second website or leave the app.
+"""
+from pathlib import Path
+import unittest
+
+from belief_files import manuscript_sections, reader_html
+from belief_islam import ISLAM_CASE_FILES
+from test_belief_files import Document, href
+
+
+class InlineReadingTests(unittest.TestCase):
+    def test_primary_text_passages_are_rendered_as_accessible_quotes(self):
+        for case_id in ("00", "001"):
+            sections = manuscript_sections(case_id, collection="islam")
+            discussion = sections["Read compare and discuss"]
+            self.assertEqual(discussion.count("### Comparison "), 3, case_id)
+            self.assertIn("**The biblical connection.**", discussion, case_id)
+            self.assertEqual(discussion.count("**A question to consider.**"), 3, case_id)
+            self.assertIn("Pickthall", discussion)
+            self.assertIn("KJV", discussion)
+            self.assertGreaterEqual(discussion.count("\n> "), 12, case_id)
+            content = reader_html(href, "discuss", case_id=case_id, collection="islam")
+            document = Document(content)
+            passages = [(tag, attrs) for tag, attrs in document.elements if tag == "blockquote"]
+            self.assertGreaterEqual(len(passages), 7, case_id)
+            self.assertTrue(all(attrs.get("class") == "bf-reading" for _, attrs in passages))
+            self.assertTrue(all(attrs.get("aria-label") == "Primary text excerpt" for _, attrs in passages))
+            self.assertIn("Read compare and discuss", document.text)
+            self.assertIn("biblical connection", document.text.lower())
+            self.assertNotIn("&gt;", document.text)
+            self.assertNotIn("&lt;script", document.text)
+
+    def test_islam_00_contains_three_self_contained_doctrinal_readings(self):
+        text = Document(reader_html(href, "discuss", case_id="00", collection="islam")).text
+        for anchor in (
+            "Say: He is Allah, the One!",
+            "the Word was with God, and the Word was God",
+            "they slew him not nor crucified him",
+            "Christ died for our sins",
+            "Despair not of the mercy of Allah",
+            "For by grace are ye saved through faith",
+        ):
+            self.assertIn(anchor, text)
+
+    def test_islam_001_contains_authority_christology_and_evidence_readings(self):
+        text = Document(reader_html(href, "discuss", case_id="001", collection="islam")).text
+        for anchor in (
+            "the Seal of the Prophets",
+            "Who is an enemy to Gabriel",
+            "an angel from heaven, preach any other gospel",
+            "The Messiah, Jesus son of Mary",
+            "they slew him not nor crucified him",
+            "Christ died for our sins",
+            "Why are not portents sent down",
+            "try the spirits whether they are of God",
+        ):
+            self.assertIn(anchor, text)
+
+    def test_existing_reader_chapters_sources_and_pdf_assets_are_kept(self):
+        for case_id, case in ISLAM_CASE_FILES.items():
+            sections = manuscript_sections(case_id, collection="islam")
+            mapped = [heading for _, _, names in case["chapters"] for heading in names]
+            self.assertEqual(set(mapped), set(sections) - {"Collection notes"})
+            self.assertIn("Biblical Verdict", sections)
+            self.assertIn("Sources and reading", sections)
+            self.assertTrue(case["pdf"].is_file())
+            self.assertTrue(case["pdf"].read_bytes().startswith(b"%PDF-"))
+
+
+if __name__ == "__main__":
+    unittest.main()
