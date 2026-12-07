@@ -23,6 +23,19 @@ class LdsVerdictAndReadingsTests(unittest.TestCase):
                 "An invitation to examine Christ.",
             ):
                 self.assertIn(question, verdict, (id, question))
+            # The Biblical Verdict is itself a complete reading experience:
+            # do not send readers away to find the essential passages.
+            self.assertIn("**The Scripture in context — read here (KJV).**", verdict, id)
+            self.assertIn("**Understand the connection.**", verdict, id)
+            self.assertGreaterEqual(verdict.count("\n> "), 3, id)
+            self.assertNotIn("](https://www.biblegateway.com", verdict, id)
+            if id in ("002", "003"):
+                for verse in ("John 14:6 (KJV)", "Acts 4:12 (KJV)",
+                              "I am the way, the truth, and the life",
+                              "Neither is there salvation in any other"):
+                    self.assertIn(verse, verdict, (id, verse))
+            if id == "002":
+                self.assertIn("Moroni 10:3–5 (LDS text, summarized)", verdict)
             discuss = sections["Read compare and discuss"]
             self.assertEqual(discuss.count("### Comparison "), 3, id)
             self.assertEqual(discuss.count("**The biblical connection.**"), 3, id)
@@ -46,6 +59,11 @@ class LdsVerdictAndReadingsTests(unittest.TestCase):
                 self.assertIn("id=\"belief-files\"", markup)
                 self.assertIn("Biblical Verdict", markup)
                 self.assertEqual(sum(attrs.get("aria-current") == "page" for _, attrs in doc.elements), 1)
+                if section == "verdict":
+                    excerpts = [attr for tag, attr in doc.elements if tag == "blockquote"]
+                    self.assertGreaterEqual(len(excerpts), 2, id)
+                    self.assertTrue(all(e.get("class") == "bf-reading" for e in excerpts))
+                    self.assertIn("Understand the connection", doc.text)
                 if section == "discuss":
                     excerpts = [attr for tag, attr in doc.elements if tag == "blockquote"]
                     self.assertGreaterEqual(len(excerpts), 5, id)
