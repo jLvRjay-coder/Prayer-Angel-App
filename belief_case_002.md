@@ -245,15 +245,46 @@ The resulting assessment is neither an authentication nor a finding of proven fr
 
 ## Biblical Verdict
 
-**What does this teaching claim?** The official LDS account attributes the Book of Mormon's English text to Joseph Smith's translation of an ancient record by divine power, and invites readers to seek confirmation from God. The original and printer's manuscripts, participant accounts, and the collective witness statements establish important features of the production and subsequent testimony; they do not themselves identify an independently examinable ancient-language source or prove its divine origin. Latter-day Saints sincerely affirm Jesus as Savior, and this case does not claim otherwise. [2, 4, 5, 13, 14, 18]
+**What does this teaching claim?** The official LDS account attributes the Book of Mormon's English text to Joseph Smith's translation of an ancient record by divine power, and invites readers to seek confirmation from God. **Moroni 10:3–5 (LDS text, summarized):** the reader is invited to remember God's mercy, ponder the record, and ask God sincerely with faith in Christ, with truth made known by the Holy Ghost. That appeal to spiritual confirmation is distinct from independent historical verification of an ancient-language source. The original and printer's manuscripts, participant accounts, and the collective witness statements establish important features of the production and subsequent testimony; they do not themselves identify an independently examinable ancient-language source or prove its divine origin. Latter-day Saints sincerely affirm Jesus as Savior, and this case does not claim otherwise. [2, 4, 5, 13, 14, 18]
 
 **What does the New Testament teach?** First Corinthians 15:3–4 summarizes the apostolic gospel of Christ's saving death, burial, and resurrection. Galatians 1:6–9 calls Christians to test a purportedly authoritative later message against that gospel, even when an angelic messenger is claimed. First John 4:1 commands spiritual discernment; Acts 17:11 commends examining teaching in the Scriptures. This is the openly stated evangelical and Trinitarian Christian standard of Beyond the Message. [21]
 
+**The Scripture in context — read here (KJV).**
+
+**1 Corinthians 15:3–4 (KJV), complete verses.**
+
+> 15:3 — For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;
+> 15:4 — And that he was buried, and that he rose again the third day according to the scriptures:
+
+**Galatians 1:8 (KJV), complete verse.**
+
+> 1:8 — But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed.
+
+**1 John 4:1 (KJV), complete verse.**
+
+> 4:1 — Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
+
+**Acts 17:11 (KJV), complete verse.**
+
+> 17:11 — These were more noble than those in Thessalonica, in that they received the word with all readiness of mind, and searched the scriptures daily, whether those things were so.
+
+**Understand the connection.** Paul's statement identifies the apostolic gospel of Jesus' death and resurrection; the other passages call believers to examine religious claims. They do not independently prove or disprove the historical production of the Book of Mormon, but they supply the Christian standard for assessing claimed revelation. The LDS claim is summarized above; these passages supply the ministry's Christian standard, and the three guided comparisons below develop the context further.
+
 **Where is the fundamental contradiction?** This investigation of translation does **not** by itself demonstrate that every teaching of the Book of Mormon contradicts the New Testament, nor that Joseph Smith consciously fabricated a text. The potential contradiction lies in treating a claimed later revelation and a restored authority as entitled to redefine the apostolic account of God, Christ, or salvation. Where an LDS doctrinal claim actually conflicts with that gospel, our Christian verdict is to reject that claim as authoritative. The historical gap in evidence for an ancient source is an additional reason not to grant the translation claim unquestioned authority; it is not a stand-alone proof of fraud. [2, 18, 21]
 
-**Why does this matter for knowing Christ and salvation?** Jesus is not merely a religious name shared by two communities. The question is whether the Son proclaimed in the New Testament—who died for our sins and rose again—remains the measure of every later message. Beyond the Message proclaims salvation through Jesus Christ alone, not through a new prophet's authority or a later text that displaces his gospel. Read [John 14:6 (KJV)](https://www.biblegateway.com/passage/?search=John+14%3A6&version=KJV) and [Acts 4:12 (KJV)](https://www.biblegateway.com/passage/?search=Acts+4%3A12&version=KJV) for that positive Christian claim. [21]
+**Why does this matter for knowing Christ and salvation?** Jesus is not merely a religious name shared by two communities. The question is whether the Son proclaimed in the New Testament—who died for our sins and rose again—remains the measure of every later message. Beyond the Message proclaims salvation through Jesus Christ alone, not through a new prophet's authority or a later text that displaces his gospel. John 14:6 and Acts 4:12 state that positive Christian claim directly: [21]
 
-**What should the reader investigate next?** Compare the specific witness claims and Moroni 10:3–5 with Galatians 1:6–9, 1 John 4:1, and Acts 17:11. Ask what each witness actually observed, what the claim asks you to believe beyond the observation, and whether the resulting teaching preserves the apostolic gospel. Then continue to Case 003, where a claimed translation can be compared with extant Egyptian evidence.
+**John 14:6 (KJV), complete verse.**
+
+> 14:6 — Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.
+
+**Acts 4:12 (KJV), complete verse.**
+
+> 4:12 — Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.
+
+**Why these words matter.** Jesus' claim concerns access to the Father, and Peter's proclamation locates salvation in the name of Jesus, not a later prophet's additional authority.
+
+**What should the reader investigate next?** Compare the witness evidence and summary of Moroni 10:3–5 above with the KJV passages supplied directly here and the fuller comparisons below. Ask what each witness actually observed, what the claim asks you to believe beyond the observation, and whether the resulting teaching preserves the apostolic gospel. Then continue to Case 003, where a claimed translation can be compared with extant Egyptian evidence.
 
 **An invitation to examine Christ.** If you are LDS, we invite you to bring your strongest evidence and your sincere testimony to this discussion. We want to hear it fairly. We also invite you to read the New Testament's account of Jesus, ask who he is and what he has accomplished, and examine any later claim in that light. Our Christian conviction is firm; our invitation is offered with respect and without presuming to know your heart.
 
