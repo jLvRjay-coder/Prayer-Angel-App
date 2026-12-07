@@ -39,6 +39,21 @@ Finish with a gentle, substantive invitation. A verdict may definitively reject 
 - **No false balance.** Accurately describe disagreement, then state which theological position Beyond the Message affirms and why.
 - **Source-register discipline.** Reuse valid case codes for supported claims. New assertions require a new citation or a clear indication of Christian theological interpretation.
 
+## Inline reading and comparison standard
+
+Do not tell a reader to leave the study to retrieve verses that are essential to the argument. For each central paired reading:
+
+1. **Read it here.** Print the complete short passage, or a clearly labeled, complete selection of key verses from a long chapter. Keep chapter and verse numbers visible. Do not misleadingly call an excerpt a complete chapter.
+2. **Name the translation.** Use a public-domain or explicitly licensed edition for reproduced texts, identify the edition clearly, and retain original-language/translation links for optional verification. When a source cannot be quoted legally, give an explicitly labeled *summary*, not a fabricated quotation.
+3. **Explain the context.** Describe what the source asserts and how its followers normally understand it, noting genuine interpretive disputes.
+4. **Examine the difference.** Identify the precise doctrinal or evidential disagreement without stereotypes or unsubstantiated motives.
+5. **Give the biblical connection.** Explain the New Testament testimony, why it matters for knowing Christ, and the ministry's explicit Christian conclusion.
+6. **Leave a reflective question.** Invite genuine examination without requiring a click, outside reading, or an argument with a religious adherent.
+
+For the Angel Chat reader, render primary-source quotations as accessible and responsive excerpts with optional source references. PDF downloads must reproduce those passages and explanatory sections accurately. For longer historical exhibits, readers receive the material facts and a source-grounded summary in the text; links to complete scholarly or religious source documents remain optional.
+
+**Copyright and global distribution:** Confirm rights for each reproduced translation, including differences between countries. King James Version (KJV) is public domain in the United States; usage in the United Kingdom has additional Crown/privileged publisher considerations. Marmaduke Pickthall's 1930 English Qur'an translation is a historical public-domain text in the United States and many other countries (author died 1936). Do not silently substitute a copyrighted modern translation, and preserve differences between a translation of meanings and the original-language scripture.
+
 ## Production requirements
 
 - Chapter navigation: each published case must include a distinct **Biblical Verdict** section in the Angel Chat reader.
