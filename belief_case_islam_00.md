@@ -72,9 +72,37 @@ Motives receive the same care. Documented authority, wealth, relationships, hard
 
 **What does the New Testament teach?** John 1:1–18 identifies the Word as God who became flesh; Hebrews 1:1–4 presents the Son's unique divine identity and revelatory role. First Corinthians 15:1–19 proclaims Christ's death for our sins, burial, and resurrection as central to the gospel. Ephesians 2:1–10 describes salvation by God's grace through faith and works that follow as its fruit. From our evangelical, Trinitarian confession, Jesus is not merely a messenger pointing away from himself: he is the incarnate Son and risen Savior. [B1; B2; B3; B5]
 
+**The Scripture in context — read here (KJV).**
+
+**John 1:1, 14 (KJV), complete verses.**
+
+> 1:1 — In the beginning was the Word, and the Word was with God, and the Word was God.
+> 1:1 — And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.
+
+**1 Corinthians 15:3–4 (KJV), complete verses.**
+
+> 15:3 — For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;
+> 15:4 — And that he was buried, and that he rose again the third day according to the scriptures:
+
+**Ephesians 2:8 (KJV), complete verse.**
+
+> 2:8 — For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+
+**Understand the connection.** John describes the divine Word who became flesh; Paul names Jesus' saving death and resurrection and God's grace as central. These passages state the Christian theological witness, not a finding about any Muslim's private religious experience. The Islamic teaching and historical claims are summarized above; the guided comparisons below develop the differences further.
+
 **Where is the fundamental contradiction?** These accounts cannot both describe Jesus' identity and saving work in the same sense. The New Testament announces the incarnate Son who died and rose for sinners; the ordinary Islamic account rejects central elements of that proclamation. Beyond the Message therefore does **not** regard the Islamic account as an interchangeable continuation of the apostolic gospel. Our Christian conclusion is that a later revelation contradicting these claims does not possess authority to replace them. Galatians 1:6–12 provides the governing Christian test; it is not a prediction naming Muhammad, and this judgment does not establish anyone's private motive. [Q3; Q4; B2; B4]
 
-**Why does this matter for knowing Christ and salvation?** The distinction is not merely how two traditions classify a prophet. If Jesus is the eternal Son whose death and resurrection reconcile sinners to God, then who he is and what he accomplished are indispensable to the gospel. Jesus' words in [John 14:6](https://www.biblegateway.com/passage/?search=John+14%3A6&version=KJV) and the apostolic witness in [Acts 4:12](https://www.biblegateway.com/passage/?search=Acts+4%3A12&version=KJV) anchor our conviction that salvation is through Christ alone. This is the clear Christian position of this ministry, not a historical inference that can be established simply by comparing two religious labels.
+**Why does this matter for knowing Christ and salvation?** The distinction is not merely how two traditions classify a prophet. If Jesus is the eternal Son whose death and resurrection reconcile sinners to God, then who he is and what he accomplished are indispensable to the gospel. The biblical claim that salvation is through Jesus Christ alone is expressed here:
+
+**John 14:6 (KJV), complete verse.**
+
+> 14:6 — Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.
+
+**Acts 4:12 (KJV), complete verse.**
+
+> 4:12 — Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.
+
+**The biblical connection.** Jesus' claim concerns access to the Father and Peter's proclamation locates salvation in Jesus' name. This is a Christian teaching, not a shortcut to judging a person's sincerity. This is the clear Christian position of this ministry, not a historical inference that can be established simply by comparing two religious labels.
 
 **What should the reader investigate next?** Read Qur'an 4:171 and 4:157–158 alongside John 1:1–18 and 1 Corinthians 15:1–19. Then examine the reasons offered for Muhammad's prophetic authority in Case File 001. Ask which message preserves the original apostolic proclamation about Jesus, and examine the sources on both sides rather than taking either claim on assertion alone. [Q3; Q4; B1; B2]
 
