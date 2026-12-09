@@ -1,0 +1,26 @@
+name: Verify Angel Chat multilingual branch
+on:
+  push:
+    branches: ['feature/angel-chat-i18n-de-*']
+    paths: ['app.py', 'angel_i18n.py', 'tests/test_angel_languages.py', '.github/workflows/angel-chat-i18n-review.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compile application and localization modules
+        run: python -m py_compile app.py angel_i18n.py
+      - name: Check language behavior and wiring
+        run: python -m unittest discover -s tests -p 'test_angel_languages.py' -v
+      - name: Run application regression suite
+        run: |
+          pip install -r requirements.txt
+          pip install reportlab==4.4.9 pymupdf==1.26.7
+          python -m unittest discover -s tests -v
