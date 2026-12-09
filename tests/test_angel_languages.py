@@ -24,6 +24,8 @@ class AngelLanguageTests(unittest.TestCase):
         self.assertTrue(all(tr("de", key) for key in tr_langs()["de"]))
     def test_app_wires_session_and_selected_language_into_model(self):
         source = Path("app.py").read_text(encoding="utf-8")
+        deploy = Path("deploy_space_preview.py").read_text(encoding="utf-8")
+        self.assertIn('"angel_i18n.py",', deploy)
         for expected in (
             '"angel_language": normalize_language(',
             'st.session_state.angel_language = normalize_language(payload.get(',
