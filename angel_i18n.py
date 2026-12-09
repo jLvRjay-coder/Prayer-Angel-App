@@ -78,7 +78,7 @@ STRINGS = {
 }
 
 def normalize_language(value):
-    return value if value in LANGUAGES else DEFAULT_LANGUAGE
+    return value if isinstance(value, str) and value in LANGUAGES else DEFAULT_LANGUAGE
 
 def tr(language, key):
     language = normalize_language(language)
