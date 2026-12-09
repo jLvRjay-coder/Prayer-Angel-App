@@ -15,6 +15,7 @@ import tempfile
 SPACE_ID = "lvRJay18950/Prayer-Angel"
 PREVIEW_FLAGS = ("EMAIL_SIGNUPS_ENABLED", "EMAIL_DELIVERY_ENABLED")
 RUNTIME_FILES = (
+    "angel_i18n.py",
     "belief_islam.py", "belief_case_islam_00.md", "belief_case_islam_00.pdf",
     "belief_case_islam_001.md", "belief_case_islam_001.pdf",
     "belief_case_islam_002.md", "belief_case_islam_002.pdf",

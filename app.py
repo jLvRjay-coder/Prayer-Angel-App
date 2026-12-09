@@ -32,6 +32,7 @@ from devotional_design import brand_header_html, devotional_markdown, reflection
 
 from home_hub import HOME_CSS, NAV_CSS, bottom_nav_html, home_html, utility_bar_html
 from belief_files import render_belief_files
+from angel_i18n import LANGUAGES, DEFAULT_LANGUAGE, normalize_language, tr, language_instruction
 
 import streamlit as st
 import streamlit.components.v1 as components
@@ -203,6 +204,7 @@ def _save_angel_state():
 
         payload = {
             "mode": st.session_state.get("mode", None),
+            "angel_language": normalize_language(st.session_state.get("angel_language", DEFAULT_LANGUAGE)),
             "chat": st.session_state.get("chat", []),
             "angel_share": st.session_state.get("angel_share", {"caption": "", "hashtags": "", "kjv_ref": ""}),
             "angel_prefill": st.session_state.get("angel_prefill", ""),
@@ -233,6 +235,7 @@ def _load_angel_state_if_any():
             payload = json.load(f) or {}
 
         st.session_state.mode = payload.get("mode", None)
+        st.session_state.angel_language = normalize_language(payload.get("angel_language", DEFAULT_LANGUAGE))
         st.session_state.chat = payload.get("chat", [])
         st.session_state.angel_share = payload.get("angel_share", {"caption": "", "hashtags": "", "kjv_ref": ""})
         st.session_state.angel_prefill = payload.get("angel_prefill", "")
@@ -3111,6 +3114,12 @@ def render_angel_chat():
 
     if "mode" not in st.session_state:
         st.session_state.mode = None
+    if "angel_language" not in st.session_state:
+        st.session_state.angel_language = DEFAULT_LANGUAGE
+    st.session_state.angel_language = normalize_language(st.session_state.angel_language)
+
+    def T(key):
+        return tr(st.session_state.angel_language, key)
     if "chat" not in st.session_state:
         st.session_state.chat = []
     if "last_user_text" not in st.session_state:
@@ -3165,11 +3174,11 @@ def render_angel_chat():
 
     def mode_label(mode_key: str) -> str:
         return {
-            "prayer": "Prayer",
-            "scripture": "Scripture",
-            "encouragement": "Encouragement",
-            "living": "Leadership & Living It Out",
-        }.get(mode_key, "Scripture")
+            "prayer": T("prayer"),
+            "scripture": T("scripture"),
+            "encouragement": "Ermutigung" if st.session_state.angel_language == "de" else "Encouragement",
+            "living": T("leadership"),
+        }.get(mode_key, T("scripture"))
 
     def build_system_prompt_for_mode(mode_key: str) -> str:
         # === FAITH-ORIENTED FRIEND ===
@@ -3203,6 +3212,8 @@ def render_angel_chat():
             "• If the person is in crisis, gently encourage them to also reach out to a trusted "
             "person or pastor in their life.\n"
         )
+
+        base += language_instruction(st.session_state.angel_language)
 
         daily_message = message_by_key(st.session_state.get("daily_chat_message_id", ""))
         if daily_message:
@@ -3287,7 +3298,7 @@ def render_angel_chat():
         if not st.session_state.chat:
             st.session_state.chat.append({
                 "role": "assistant",
-                "content": "I’m ready. Start with the passage you read today, or tap one of the quick starts below."
+                "content": T("ready")
             })
         _save_angel_state()
 
@@ -3351,6 +3362,22 @@ def render_angel_chat():
             "how do i", "at work", "my job", "boss", "career", "manage",
             "marriage", "parent", "parenting", "discipline",
         )
+        # German-specific signals are applied only for German sessions, so the
+        # existing English routing rules do not change.
+        if st.session_state.angel_language == "de":
+            german_prayer = ("gebet", "beten", "angst", "traurig", "einsam",
+                             "sorgen", "verzweifelt", "hilfe", "frieden", "trauer")
+            german_living = ("entscheidung", "führung", "führungskraft",
+                             "mein team", "meine arbeit", "beruf", "ehe", "eltern")
+            german_study = ("erkläre", "erklären", "bedeutet", "bibel",
+                            "bibelstelle", "kapitel", "vers ", "kontext",
+                            "hintergrund", "auslegung", "römer", "psalm")
+            if any(token in t for token in german_prayer):
+                return "prayer"
+            if any(token in t for token in german_living):
+                return "living"
+            if any(token in t for token in german_study):
+                return "scripture"
         if any(s in t for s in prayer_signals):
             return "prayer"
         if any(s in t for s in living_signals):
@@ -3417,7 +3444,7 @@ def render_angel_chat():
         _save_angel_state()
         st.rerun()
 
-    placeholder_text = "What’s on your heart? (e.g., I need peace today.)"
+    placeholder_text = T("placeholder")
 
     # ============================================================
     # CENTER-ANCHORED SANCTUARY COLUMN
@@ -3427,13 +3454,25 @@ def render_angel_chat():
     sanctuary_left, sanctuary_center, sanctuary_right = st.columns([1, 2, 1])
 
     with sanctuary_center:
+        selected_language = st.selectbox(
+            T("language"),
+            options=list(LANGUAGES),
+            index=list(LANGUAGES).index(st.session_state.angel_language),
+            format_func=lambda code: LANGUAGES[code],
+            key="angel_language_selector",
+        )
+        if selected_language != st.session_state.angel_language:
+            st.session_state.angel_language = normalize_language(selected_language)
+            _save_angel_state()
+            st.rerun()
+
         # Quiet hero — no kicker chip, no "AI companion" framing.
         st.markdown(
-            """
+            f"""
             <div class="btm-sanctuary-angel-hero">
               <div class="btm-sanctuary-ornament">✦</div>
-              <h1 class="btm-sanctuary-angel-title">A quiet place in Scripture</h1>
-              <p class="btm-sanctuary-angel-sub">Bring what is on your heart. The Word will meet you here.</p>
+              <h1 class="btm-sanctuary-angel-title">{html.escape(T("hero_title"))}</h1>
+              <p class="btm-sanctuary-angel-sub">{html.escape(T("hero_subtitle"))}</p>
             </div>
             """,
             unsafe_allow_html=True,
@@ -3442,25 +3481,25 @@ def render_angel_chat():
         # Privacy acknowledgement — softened.
         daily_message = message_by_key(st.session_state.get("daily_chat_message_id", ""))
         if daily_message:
-            st.info(f"Exploring: {daily_message['title']} • {daily_message['reference']}")
-            if st.button("Return to this encouragement", key="angel_back_daily", use_container_width=True):
+            st.info(f"{T('exploring')}: {daily_message['title']} • {daily_message['reference']}")
+            if st.button(T("back_daily"), key="angel_back_daily", use_container_width=True):
                 st.query_params["message"] = daily_message["id"]
                 goto("daily")
         else:
-            if st.button("Read Daily Encouragement", key="angel_open_daily", use_container_width=True):
+            if st.button(T("daily"), key="angel_open_daily", use_container_width=True):
                 goto("daily")
 
         if not st.session_state.get("privacy_ack", False):
             st.markdown(
-                """
+                f"""
                 <div class="btm-privacy btm-sanctuary-privacy">
-                  <div class="title">A quiet promise</div>
-                  <p class="line">Conversation state is saved on our server to restore this session after a reload. Your messages are sent to OpenAI to generate replies. New conversation clears the saved conversation for this session. Keep your session link private and avoid sensitive personal details.</p>
+                  <div class="title">{html.escape(T("privacy_title"))}</div>
+                  <p class="line">{html.escape(T("privacy"))}</p>
                 </div>
                 """,
                 unsafe_allow_html=True,
             )
-            if st.button("Continue", use_container_width=True, key="privacy_ack_btn", type="primary"):
+            if st.button(T("continue"), use_container_width=True, key="privacy_ack_btn", type="primary"):
                 st.session_state.privacy_ack = True
                 _save_angel_state()
                 st.rerun()
@@ -3486,9 +3525,9 @@ def render_angel_chat():
                     f"""
                     <div class="btm-scripture-anchor btm-illuminated">
                       <div class="btm-illuminated-rule"></div>
-                      <div class="label">Scripture Anchor</div>
+                      <div class="label">{html.escape(T("anchor"))}</div>
                       <div class="ref"><span class="btm-dropcap">&#10023;</span>{detected_ref}</div>
-                      <div class="btm-illuminated-sub">Verily, the Word is a lamp.</div>
+                      <div class="btm-illuminated-sub">{html.escape(T("anchor_subtitle"))}</div>
                       <div class="btm-illuminated-rule"></div>
                     </div>
                     """,
@@ -3514,85 +3553,85 @@ def render_angel_chat():
         # QUIET "MORE" DRAWER — mode pinning + quick starts + deeper tools
         # Everything that was a persistent button is now one collapse away.
         # ============================================================
-        with st.expander("More prompts", expanded=False):
+        with st.expander(T("more"), expanded=False):
             st.markdown(
-                '<div class="btm-quiet-menu-intro">The companion senses your intent. These are here if you want to steer it yourself.</div>',
+                f'<div class="btm-quiet-menu-intro">{html.escape(T("more_intro"))}</div>',
                 unsafe_allow_html=True,
             )
 
-            st.markdown("**Pin a mode** (optional)")
+            st.markdown(f'**{T("pin_mode")}**')
             pin_cols = st.columns(4)
             with pin_cols[0]:
-                if st.button("Auto-sense", use_container_width=True, key="pin_auto", type="secondary"):
+                if st.button(T("auto"), use_container_width=True, key="pin_auto", type="secondary"):
                     st.session_state.mode_pinned = False
                     st.session_state.mode = None
                     _save_angel_state()
                     st.rerun()
             with pin_cols[1]:
-                if st.button("Scripture", use_container_width=True, key="pin_scripture", type="secondary"):
+                if st.button(T("scripture"), use_container_width=True, key="pin_scripture", type="secondary"):
                     st.session_state.mode_pinned = True
                     set_mode("scripture")
                     st.rerun()
             with pin_cols[2]:
-                if st.button("Prayer", use_container_width=True, key="pin_prayer", type="secondary"):
+                if st.button(T("prayer"), use_container_width=True, key="pin_prayer", type="secondary"):
                     st.session_state.mode_pinned = True
                     set_mode("prayer")
                     st.rerun()
             with pin_cols[3]:
-                if st.button("Leadership", use_container_width=True, key="pin_living", type="secondary"):
+                if st.button(T("leadership"), use_container_width=True, key="pin_living", type="secondary"):
                     st.session_state.mode_pinned = True
                     set_mode("living")
                     st.rerun()
 
             if st.session_state.get("mode_pinned"):
-                st.caption(f"Currently pinned: **{mode_label(st.session_state.mode)}**")
+                st.caption(f"{T('pinned')}: **{mode_label(st.session_state.mode)}**")
             else:
-                st.caption("Auto-sensing mode from what you share.")
+                st.caption(T("auto_note"))
 
             st.markdown("---")
-            st.markdown("**Quick starts**")
+            st.markdown(f'**{T("quick")}**')
             q1, q2 = st.columns(2)
             with q1:
-                if st.button("Context of what I read", use_container_width=True, disabled=st.session_state.busy, key="qs_context", type="secondary"):
+                if st.button(T("context"), use_container_width=True, disabled=st.session_state.busy, key="qs_context", type="secondary"):
                     run_quick_start("Give me the context of the chapter I read today — what is happening, who is involved, and why it matters.")
-                if st.button("7-Day plan from this passage", use_container_width=True, disabled=st.session_state.busy, key="qs_weekly_plan", type="secondary"):
+                if st.button(T("week_plan"), use_container_width=True, disabled=st.session_state.busy, key="qs_weekly_plan", type="secondary"):
                     run_quick_start("Create me a 7-day study plan from the passage I read today, anchored in KJV scripture.")
             with q2:
-                if st.button("Leadership lens", use_container_width=True, disabled=st.session_state.busy, key="qs_leadership", type="secondary"):
+                if st.button(T("leader_lens"), use_container_width=True, disabled=st.session_state.busy, key="qs_leadership", type="secondary"):
                     run_quick_start("Show me the leadership lens from the passage I read today and how I can apply it.")
-                if st.button("The person in this chapter", use_container_width=True, disabled=st.session_state.busy, key="qs_person", type="secondary"):
+                if st.button(T("person"), use_container_width=True, disabled=st.session_state.busy, key="qs_person", type="secondary"):
                     run_quick_start("Tell me about the main person in the passage I read today, including context, character, and what I can learn from them.")
 
             if latest:
                 st.markdown("---")
-                st.markdown("**Go deeper with the last response**")
+                st.markdown(f'**{T("go_deeper")}**')
                 d1, d2, d3 = st.columns(3)
                 with d1:
-                    if st.button("Deeper into this chapter", use_container_width=True, key="deeper_chapter", type="secondary"):
+                    if st.button(T("deeper_chapter"), use_container_width=True, key="deeper_chapter", type="secondary"):
                         run_quick_start("Go deeper into the same chapter and help me see more of the context, structure, and main ideas.")
                 with d2:
-                    if st.button("Build a weekly plan", use_container_width=True, key="deeper_plan", type="secondary"):
+                    if st.button(T("build_plan"), use_container_width=True, key="deeper_plan", type="secondary"):
                         run_quick_start("Take this response and turn it into a 7-day Bible study plan with KJV anchors for each day.")
                 with d3:
-                    if st.button("Leadership lens", use_container_width=True, key="deeper_leadership", type="secondary"):
+                    if st.button(T("leader_lens"), use_container_width=True, key="deeper_leadership", type="secondary"):
                         run_quick_start("Take this same passage and teach it through a leadership lens with clear application.")
 
                 st.markdown("---")
-                st.markdown("**Share**")
+                st.markdown(f'**{T("share")}**')
                 cA, cB, cC = st.columns([1, 1, 1])
                 with cA:
-                    if st.button("Create Share Card", use_container_width=True, disabled=st.session_state.busy or (not latest), key="angel_make_share", type="primary"):
+                    if st.button(T("share_card"), use_container_width=True, disabled=st.session_state.busy or (not latest), key="angel_make_share", type="primary"):
                         with st.spinner("Creating…"):
                             st.session_state.angel_share = build_angel_share_card_from_text(latest)
                         _save_angel_state()
                 with cB:
-                    if st.button("Regenerate", use_container_width=True, disabled=st.session_state.busy or (not latest), key="angel_regen_share", type="secondary"):
+                    if st.button(T("regenerate"), use_container_width=True, disabled=st.session_state.busy or (not latest), key="angel_regen_share", type="secondary"):
                         with st.spinner("Regenerating…"):
                             st.session_state.angel_share = build_angel_share_card_from_text(latest)
                         _save_angel_state()
                 with cC:
                     share_url = f"https://angel.beyondthemessage.org/?v=angel&theme={_get_theme()}"
-                    st.link_button("Share with a Friend", share_url, use_container_width=True)
+                    st.link_button(T("share_friend"), share_url, use_container_width=True)
 
                 a = st.session_state.angel_share
                 a_caption = (a.get("caption") or "").strip()
