@@ -3349,18 +3349,24 @@ def render_angel_chat():
             "broken", "lost", "grief", "grieving", "depressed", "sad", "weary",
             "burden", "burdened", "overwhelm", "i can't", "i cant", "give up",
             "heart is heavy", "need peace", "need help", "help me",
+            "gebet", "beten", "beten für", "angst", "traurig", "einsam",
+            "sorgen", "verzweifelt", "hilfe", "frieden", "trauer",
         )
         # Scripture/study: explanation, context, who/what
         scripture_signals = (
             "explain", "what does", "what is", "who is", "context", "background",
             "meaning of", "study", "teach me", "tell me about", "history of",
             "verse", "chapter", "book of", "translation", "interpret",
+            "erkläre", "erklären", "bedeutet", "bibel", "bibelstelle", "kapitel",
+            "vers", "kontext", "hintergrund", "auslegung", "römer", "psalm",
         )
         # Living/leadership: decisions, team, action
         living_signals = (
             "lead", "leader", "leadership", "team", "decision", "should i",
             "how do i", "at work", "my job", "boss", "career", "manage",
             "marriage", "parent", "parenting", "discipline",
+            "entscheidung", "führung", "führungskraft", "mein team",
+            "meine arbeit", "beruf", "ehe", "eltern",
         )
         if any(s in t for s in prayer_signals):
             return "prayer"
