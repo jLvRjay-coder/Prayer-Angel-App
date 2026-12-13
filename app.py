@@ -2273,7 +2273,7 @@ def build_angel_share_card_from_text(angel_text: str, language: str = DEFAULT_LA
         ref = _angel_card_text(data.get("kjv_ref"), 60)
         if ref and ref.casefold() not in angel_text.casefold():
             ref = ""
-        return {"title": title, "caption": caption, "hashtags": " ".join(tags[:5]), "kjv_ref": ref}
+        return {"title": title, "caption": caption, "hashtags": " ".join(tags[:5]), "kjv_ref": ref, "language": language}
     except Exception:
         # Do not expose raw conversation text in fallback public cards.
         st.warning("Die Karte konnte nicht erstellt werden. Bitte versuche es erneut." if language == "de" else "Unable to create a share card. Please try again.")
@@ -3730,7 +3730,7 @@ def render_angel_chat():
                     st.link_button(T("share_friend"), share_url, use_container_width=True)
 
                 a = st.session_state.angel_share
-                card_language = st.session_state.angel_language
+                card_language = normalize_language(a.get("language", st.session_state.angel_language))
                 a_title = _angel_card_text(a.get("title"), 55)
                 a_caption = _angel_card_text(a.get("caption"), 240)
                 a_tags = (a.get("hashtags") or "").strip()
@@ -3739,6 +3739,7 @@ def render_angel_chat():
                     st.caption("Bitte erstelle die Karte erneut." if card_language == "de" else "Regenerate to use the new share-card format.")
                 if a_caption and a_title:
                     render_angel_share_card_preview(a_title, a_caption, a_ref, card_language)
+                    st.caption("Prüfe die Karte vor dem Teilen auf persönliche Angaben." if card_language == "de" else "Review the card for personal details before sharing.")
                     if a_ref:
                         st.caption(f"Anchor verse: {a_ref}")
                     if a_tags:
@@ -3746,12 +3747,14 @@ def render_angel_chat():
                     png_bytes = build_angel_share_image_png(a_title, a_caption, a_ref, card_language)
                     if png_bytes:
                         st.download_button(
-                            "Download Share Image (PNG)",
+                            "Karte herunterladen (PNG)" if card_language == "de" else "Download Share Image (PNG)",
                             data=png_bytes,
                             file_name="angel.share.png",
                             mime="image/png",
                             use_container_width=True,
                         )
+                    else:
+                        st.caption("Du kannst stattdessen einen Screenshot der Karte machen." if card_language == "de" else "Image export unavailable; you can screenshot the card instead.")
 
             st.markdown("---")
             st.markdown("**Other ways in**")
